@@ -20,3 +20,31 @@ ignored `debug/inner-pour-gerber/` copy holds the pre-fix `test.failing`, real
 Circuit JSON and genuine SVG snapshots. The failure was reproduced before the
 patch; the fixed CLI passes the normal test. Rendering is unchanged. No upstream
 PR was opened and no fabrication/order request was made.
+
+## Reserved plane via sites
+
+The `capacity-autorouter@0.0.1176` patch changes only the via-site pad predicate
+in `createViaSiteSampler` (`isViaClearOfPads`):
+
+```diff
+ (obstacle) =>
++  !obstacle.isCopperPour &&
+   getSegmentToObstacleDistance({ start: point, end: point, obstacle }) < padReach - 1e-9
+```
+
+The documented `unbroken` plane property reserves the layer against unrelated
+wires, while allowing through vias with antipads. Treating that reservation as
+a physical pad marks every via site unavailable once fixed traces are present.
+Physical pads/holes and fixed trace copper still constrain via placement; the
+plane still excludes wires. No DRC rule or clearance value changes.
+
+`tests/plane-via.test.ts` runs the native CLI on a four-resistor reproduction,
+checks zero build errors and interior vias, then runs the independent shorts
+check against actual Gerber copper. The identical reproduction failed without
+the predicate change and passed with it. It does not prove that the complete
+pump board is routed. A different no-fixed-trace reproduction still exposes
+an unrelated native board-edge routing issue and is retained only under debug/.
+
+The upstream package is minified on one long line, so Bun's patch file is large.
+The readable semantic change above and the executable regression are the review
+surface. The patch pins the exact package version. No upstream PR was opened.
