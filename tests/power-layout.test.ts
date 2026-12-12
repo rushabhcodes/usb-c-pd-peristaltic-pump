@@ -78,6 +78,9 @@ test('motor and protected supply feeds retain deliberate power widths',()=>{
   ['MOTOR_A_POWER','bottom',1.5,30],['MOTOR_B_POWER','top',1.5,12],
   ['PD_CONTACT_JOIN','bottom',1.5,6],['PD_CONNECTOR_POWER','bottom',1.5,15],
   ['PD_CONTACT_A','top',.6,2],['PD_CONTACT_B','top',.6,2],['PD_FUSE_FEED','top',.6,2],['PD_FUSE_NECK','bottom',.6,5],
+  ['FUSED_INPUT_NECK','top',.8,4],['FUSED_INPUT_POWER','inner2',1.5,28],
+  ['RAW_TVS_FEED','top',1.5,3],['RAW_TVS_POWER','inner2',1.5,8],
+  ['INPUT_TVS_RETURN','top',1.5,3],['REGEN_TVS_RETURN','top',1.5,3],
   ['PROTECTED_POWER','inner2',1.5,15],['MOTOR_RAIL_POWER','inner2',1.5,22],
   ['BUCK_INPUT_POWER_NECK','top',.6,2],['BUCK_OUTPUT_POWER_NECK','top',.8,3.5],['DRIVER_INPUT_POWER_NECK','top',.6,2],
  ]

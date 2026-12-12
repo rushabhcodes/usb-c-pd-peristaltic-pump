@@ -2,7 +2,7 @@ import { McuDecoupling } from './src/mcu-decoupling'
 import { UsbRouting } from './src/usb-routing'
 import { QspiEscape } from './src/qspi-escape'
 import { PowerLayout } from './src/power-layout'
-import { routingPhases } from './src/routing-phases'
+import { ImportedRoutingVias, importActualRoutes } from './src/routing-import'
 import { A_25SVPF100M } from './imports/A_25SVPF100M'
 import { Protection, HardwareStop, ProtectedAdc } from './src/protection'
 import { Fragment } from 'react'
@@ -49,7 +49,7 @@ const sheets = [
   ['ADC','Powered-off protected analog telemetry'],
 ]
 export default () => (
-  <board autorouterVersion="beta_pipeline9" autorouterEffortLevel="5x" routeRemaining={true} width="60mm" height="60mm" thickness="1.6mm" layers={4}
+  <board autorouter={{local:true,algorithmFn:importActualRoutes}} autorouterVersion="beta_pipeline9" autorouterEffortLevel="5x" routeRemaining={true} width="60mm" height="60mm" thickness="1.6mm" layers={4}
     title="USB-C PD Pump A1 — fabrication candidate" minTraceWidth="0.2mm"
     schTraceAutoLabelEnabled minBoardEdgeClearance="0.3mm" minTraceToPadEdgeClearance="0.15mm" minPadEdgeToPadEdgeClearance="0.15mm" defaultTraceWidth="0.2mm" defaultViaTenting="top_and_bottom_tented" pcbStyle={{viaHoleDiameter:'0.2mm',viaPadDiameter:'0.5mm'}}>
     <copperpour name="GND_PLANE" connectsTo="net.GND" layer="inner1" unbroken coveredWithSolderMask clearance="0.2mm" boardEdgeMargin="0.3mm" />
@@ -178,7 +178,7 @@ export default () => (
     <SRP7028A_100M name="L1" pcbRotation={270} pcbX={-10} pcbY={14} schX={7} schY={3}
       schSheetName="BUCK" schSectionName="BUCKSection" connections={pins({pin1:'BUCK_SW',pin2:'MOTOR_12V'})} />
     {/* SRP7028A-100M: 3.5 A Irms, 6 A Isat (20% drop); thermal qualification pending. */}
-    <R name="R_FB_TOP" value="100k" a="MOTOR_12V" b="BUCK_FB" pcbX={-6} pcbY={3} schX={1} schY={1} sheet="BUCK" />
+    <R name="R_FB_TOP" pcbRotation={180} value="100k" a="MOTOR_12V" b="BUCK_FB" pcbX={-6} pcbY={3} schX={1} schY={1} sheet="BUCK" />
     <R name="R_FB_BOTTOM" value="9.1k" a="BUCK_FB" pcbX={-6} pcbY={0} schX={1} schY={-3} sheet="BUCK" />
     <C name="C_BUCK_OUT1" value="22uF" a="MOTOR_12V" rating="25V" footprint="1210" pcbX={-13.5} pcbY={22} schX={11} schY={2} sheet="BUCK" pcbRotation={90} />
     <C name="C_BUCK_OUT2" value="22uF" a="MOTOR_12V" rating="25V" footprint="1210" pcbX={-16.5} pcbY={16.5} schX={11} schY={-3} sheet="BUCK" pcbRotation={180} />
@@ -195,7 +195,7 @@ export default () => (
     <R name="R_IN1" value="100k" a="PWM_FORWARD" pcbX={-2} pcbY={19} schX={-10} schY={-2} sheet="MOTOR" />
     <R name="R_IN2" value="100k" a="PWM_REVERSE" pcbX={-2} pcbY={22} schX={-10} schY={-6} sheet="MOTOR" />
     <R name="R_FAULT" value="10k" a="HOST_3V3" b="DRV_FAULT_N" pcbX={8} pcbY={12} schX={-6} schY={-2} sheet="MOTOR" />
-    <R name="R_VREF_TOP" value="12k" a="HOST_3V3" b="DRV_VREF" pcbX={10} pcbY={22} schX={-6} schY={-6} sheet="MOTOR" />
+    <R name="R_VREF_TOP" pcbRotation={180} value="12k" a="HOST_3V3" b="DRV_VREF" pcbX={10} pcbY={22} schX={-6} schY={-6} sheet="MOTOR" />
     <R name="R_VREF_BOTTOM" value="10k" a="DRV_VREF" pcbX={10} pcbY={19} schX={-2} schY={-6} sheet="MOTOR" />
     <R name="R_IPROPI" value="1k" a="IPROPI_LOCAL" pcbX={10} pcbY={16} schX={2} schY={-6} sheet="MOTOR" />
     <C name="C_IPROPI" value="10nF" a="IPROPI_LOCAL" layer="bottom" pcbX={13} pcbY={17} schX={6} schY={-6} sheet="MOTOR" />
@@ -242,10 +242,8 @@ export default () => (
     <trace name="CLOCK_OUT" from="R_XOUT.pin2" to="Y1.pin3" thickness="0.2mm" pcbPath={[{x:1.35,y:0}]} />
     <trace name="CLOCK_LOAD_IN" from="Y1.pin1" to="C_XIN.pin1" thickness="0.2mm" pcbPath={[{x:-2.1,y:-1}]} />
     <trace name="CLOCK_LOAD_OUT" from="Y1.pin3" to="C_XOUT.pin1" thickness="0.2mm" pcbPath={[{x:2.1,y:1}]} />
-    {routingPhases.map(([name,...connections],i)=><Fragment key={name}>
-      <autoroutingphase name={`ROUTE_${name}`} phaseIndex={i} connections={connections} />
-    </Fragment>)}
     <PowerLayout /><Protection /><HardwareStop /><ProtectedAdc />
     <silkscreentext text="A1 PROTOTYPE" pcbX={-9} pcbY={-0.5} fontSize={0.8} />
+    <ImportedRoutingVias />
   </board>
 )

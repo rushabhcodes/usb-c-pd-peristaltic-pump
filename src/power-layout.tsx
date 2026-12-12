@@ -25,6 +25,24 @@ export function PowerLayout() {
       pcbPath={local(-14.4,-26.545,[[-16,-26.545],[-16.5,-27.045]])} />
     <trace name="PD_CONNECTOR_POWER" from="V_PD_MAIN.bottom" to="V_PD_B.bottom" thickness="1.5mm"
       pcbPath={local(-16.5,-28.5,[[-16.5,-22.5],[-14.2,-20.2],[-12.05,-20.2]])} />
+    <via name="V_RAW_FUSE" pcbX={-17} pcbY={-20.8} holeDiameter={0.4} outerDiameter={0.8}
+      fromLayer="top" toLayer="bottom" connectsTo="net.PD_RAW" tented />
+    <via name="V_RAW_TVS" pcbX={-23.060676} pcbY={-23.8} holeDiameter={0.4} outerDiameter={0.8}
+      fromLayer="top" toLayer="bottom" connectsTo="net.PD_RAW" tented />
+    <trace name="FUSED_INPUT_NECK" from="F_INPUT.pin2" to="V_RAW_FUSE.top" thickness="0.8mm"
+      pcbPath={[{x:2.745,y:1.3}]} />
+    <trace name="FUSED_INPUT_POWER" from="V_RAW_FUSE.inner2" to="V_EFUSE_INPUT.inner2" thickness="1.5mm"
+      pcbPath={local(-17,-20.8,[[-26.4,-11.4]])} />
+    <trace name="RAW_TVS_FEED" from="D_INPUT.pin1" to="V_RAW_TVS.top" thickness="1.5mm" pcbPath={['V_RAW_TVS.top']} />
+    <trace name="RAW_TVS_POWER" from="V_RAW_TVS.inner2" to="V_RAW_FUSE.inner2" thickness="1.5mm"
+      pcbPath={local(-23.060676,-23.8,[[-20,-23.8]])} />
+    <via name="V_INPUT_TVS_GND" pcbX={-19.5} pcbY={-28.1} holeDiameter={0.4} outerDiameter={0.8}
+      fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented />
+    <trace name="INPUT_TVS_RETURN" from="D_INPUT.pin2" to="V_INPUT_TVS_GND.top" thickness="1.5mm"
+      pcbPath={local(-20.7,-26,[[-18.339324,-26.939324]])} />
+    <via name="V_REGEN_TVS_GND" pcbX={-11.7} pcbY={28.5} holeDiameter={0.4} outerDiameter={0.8}
+      fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented />
+    <trace name="REGEN_TVS_RETURN" from="D_REGEN.pin2" to="V_REGEN_TVS_GND.top" thickness="1.5mm" pcbPath={['V_REGEN_TVS_GND.top']} />
     <via name="V_EFUSE_RTN" pcbX={-21.7} pcbY={1.4} holeDiameter={0.3} outerDiameter={0.6}
       fromLayer="top" toLayer="bottom" connectsTo="net.GND" tented />
     <trace name="EFUSE_RTN_RETURN" from="U_EFUSE.pin8" to="V_EFUSE_RTN.top" thickness="0.4mm"
