@@ -38,10 +38,14 @@ yarn-error.log*
 firmware/build*/
 imports/**/*.obj
 imports/**/*.step
-checks/
+/checks/
 output/*.step
 output/*.glb
 output/*.gltf
 output/*.zip
 output/local-vendor-models/
 .tools/
+
+# Local upstream reproductions and validation lock
+debug/
+output/checks/.validation.lock

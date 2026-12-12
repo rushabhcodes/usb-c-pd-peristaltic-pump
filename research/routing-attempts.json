@@ -14,6 +14,22 @@
       "method": "six functional phases",
       "phase_timeout_s": 90,
       "result": "104 copper traces completed through phase 4; phase 5 control routing timed out during joint DRC repair; ground not routed"
+    },
+    {
+      "method": "six functional phases, 180 s per phase",
+      "result": "140 traces; 345 DRC errors, 88 detected shorts and 2 style issues; rejected. Widths/clearance rules retained. Moving to four layers with inner GND plane."
+    },
+    {
+      "method": "four layers and inner GND, joint routing",
+      "result": "221 traces, all nets routed, no detected shorts; 2 errors remained (crystal vias, one edge clearance)"
+    },
+    {
+      "method": "four layers with reserved manual clock paths and relocated driver bypass",
+      "result": "pipeline9 timed out during joint repair; pipeline7 completed with many clearance/short violations; rejected"
+    },
+    {
+      "method": "four layers, pipeline9, oscillator damping resistor rotated to face crystal",
+      "result": "current attempt; fabrication rules and clock constraints unchanged"
     }
   ],
   "discarded_reports": "Checks on a stale dist/index/circuit.json after the fatal timeout were discarded. validate_hardware.py now deletes prior build JSON before generation and requires fresh output."

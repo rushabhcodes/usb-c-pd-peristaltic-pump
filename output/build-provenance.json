@@ -1,0 +1,30 @@
+{
+  "status": "PRELIMINARY \u2014 DO NOT FABRICATE",
+  "tsci_version": "0.0.3341",
+  "circuit_json_sha256": "0bfad0b760ee2f2394eb729c5fe3711fb5cf6bac921791aa38a4974bce190ebd",
+  "source_sha256": {
+    "index.circuit.tsx": "70d6d4b698d2c6d27b1cee758236bb82e7e6a5e637f7b125d4faee6662fd9bbd",
+    "src/passives.tsx": "c2d92c0233fc3fdfb563e7326a6bbd0e41a4970475f5d3a66f27034858f58809",
+    "imports/AP2112K_3_3TRG1/AP2112K_3_3TRG1.tsx": "b0e6931854ea3d256cf8bc3a1859828bb4df0f1b6e799b74a8d3760862497cba",
+    "imports/A_19_217_G7C_AN1P2_6T/A_19_217_G7C_AN1P2_6T.tsx": "19879630d264de69b73ebf9c2f49ea0a28957745a06776287f2b32b0a873d781",
+    "imports/SRP7028A_100M/SRP7028A_100M.tsx": "92091c8e46ab180f03f9e01f3d54a63926fddf5e76a19663219c5b75d7c27847",
+    "imports/STUSB4500QTR/STUSB4500QTR.tsx": "b36b5ccb3e69d33dd0a08056ed6f40a33c22d2dee1dc102a4d49a768edff0807",
+    "imports/A_19_217_R6C_AL1M2VY_6T/A_19_217_R6C_AL1M2VY_6T.tsx": "43cf20fd5b97615dc87a3faff82e7e7438c7f983fab44b1370e9e488d1957b12",
+    "imports/DRV8876PWPR/DRV8876PWPR.tsx": "e87bdd1e69cfcd880a916d04c86c702010608a397fe310a420af830f1b501aa2",
+    "imports/RP2040/RP2040.tsx": "a4ad38743fd1a63eb27d89b820cec8562813986412689eecba50a75b6f47cb88",
+    "imports/TS_1088_AR02016/TS_1088_AR02016.tsx": "fbd665c08245246d12f14a5d7e5139ce563c1ca99f1888a32fd9ddf923ed314e",
+    "imports/USBLC6_2SC6/USBLC6_2SC6.tsx": "7743d1c1c3e641208dc522236ed8d517eacc1cd6a5ceaa04150ff29076d6f3a2",
+    "imports/W25Q16JVSSIQ/W25Q16JVSSIQ.tsx": "93b4f4e08f21f72838c1265aaa9852104a160a909bcee1b3e4dc2f925b270613",
+    "imports/USB4105_GF_A/USB4105_GF_A.tsx": "6f1d0698e01b0d1a9157ce29ce3562d58aea12e1926e554b58302556a2f3686d",
+    "imports/LMR33630ADDAR/LMR33630ADDAR.tsx": "d98dac77d9e1792f01524d096950f3d3aabd647631d31f7886a25e52fe276298"
+  },
+  "errors": [
+    {
+      "type": "source_runtime_error",
+      "source_runtime_error_id": "source_runtime_error_0",
+      "error_type": "source_runtime_error",
+      "phase_name": "PcbDesignRuleChecks",
+      "message": "DRC could not complete (routing): source_net_0_mst34_0: Cannot complete boolean operation"
+    }
+  ]
+}

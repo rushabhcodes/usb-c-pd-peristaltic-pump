@@ -1,5 +1,6 @@
 import { describe, test, expect } from 'bun:test'
 import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 
 type Item = { type: string; [key: string]: any }
 // Read ONLY real tsci output. This test does not construct or patch Circuit JSON.
@@ -36,6 +37,12 @@ const on = (name: string, pin: number, net: string) => expect(root(port(name,pin
 const separate = (a: string, b: string) => expect(root(netId(a))).not.toBe(root(netId(b)))
 
 describe('electrical review invariants (not a fabrication approval)', () => {
+  test('review JSON and source provenance are fresh', () => {
+    const provenance: {circuit_json_sha256: string; source_sha256: Record<string,string>} = JSON.parse(readFileSync('output/build-provenance.json','utf8'))
+    const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex')
+    expect(sha('dist/index/circuit.json')).toBe(provenance.circuit_json_sha256)
+    for (const [path,hash] of Object.entries(provenance.source_sha256)) expect(sha(path),path).toBe(hash)
+  })
   test('PD and host connector VBUS are separate domains in both cable orientations', () => {
     for (const pin of [7,8,17,18]) { on('J_PD',pin,'PD_RAW'); on('J_DATA',pin,'HOST_5V') }
     for (const a of ['PD_RAW','PD_PROTECTED','MOTOR_12V'])

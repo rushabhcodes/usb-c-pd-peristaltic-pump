@@ -1,6 +1,6 @@
 # USB-C PD Peristaltic Pump Controller
 
-A 40 × 50 mm tsCircuit development capture for one external 12 V brushed DC
+A 40 × 50 mm, four-layer tsCircuit development capture for one external 12 V brushed DC
 peristaltic pump, with separate USB-C PD power and USB CDC data ports.
 
 **A0 cannot drive a pump.** The protected PD power path is open, buck enable and
@@ -13,6 +13,7 @@ bun run typecheck
 bun run check:netlist
 bun run check:placement
 bun run build
+bun run review:export
 bun test tests
 bun run snapshot:test
 bun run dev
@@ -20,7 +21,8 @@ bun run dev
 
 The build and routing/release gate report real outstanding errors; see
 [validation](research/validation.md). Genuine schematic/PCB snapshots are in
-[`__snapshots__`](./__snapshots__). `tsci dev` provides local schematic, PCB and 3D
+[`output/__snapshots__`](./output/__snapshots__). Each schematic sheet is also
+rendered in [`output/schematic`](./output/schematic). `tsci dev` provides local schematic, PCB and 3D
 inspection. Supplier CAD URLs are retained in TSX; network access is required
 for supplier models. Their binary redistribution terms remain unverified.
 

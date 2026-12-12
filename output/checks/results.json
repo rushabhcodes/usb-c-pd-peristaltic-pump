@@ -1,0 +1,159 @@
+{
+  "checked_utc": "2026-12-12T14:04:56.518515+00:00",
+  "results": [
+    {
+      "name": "typecheck",
+      "command": [
+        "bun",
+        "run",
+        "typecheck"
+      ],
+      "exit_status": 0,
+      "seconds": 7.94,
+      "log": "output/checks/typecheck.log"
+    },
+    {
+      "name": "netlist",
+      "command": [
+        "tsci",
+        "check",
+        "netlist",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "seconds": 11.48,
+      "log": "output/checks/netlist.log"
+    },
+    {
+      "name": "schematic-placement",
+      "command": [
+        "tsci",
+        "check",
+        "schematic-placement",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "seconds": 11.12,
+      "log": "output/checks/schematic-placement.log"
+    },
+    {
+      "name": "placement",
+      "command": [
+        "tsci",
+        "check",
+        "placement",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "seconds": 18.08,
+      "log": "output/checks/placement.log"
+    },
+    {
+      "name": "build",
+      "command": [
+        "tsci",
+        "build",
+        "index.circuit.tsx",
+        "--pcb-png",
+        "--schematic-png",
+        "--autorouter-timeout",
+        "180s",
+        "--autorouter-debug"
+      ],
+      "exit_status": 1,
+      "seconds": 83.85,
+      "log": "output/checks/build.log"
+    },
+    {
+      "name": "review-export",
+      "command": [
+        "python3",
+        "scripts/export_review.py"
+      ],
+      "exit_status": 0,
+      "seconds": 0.11,
+      "log": "output/checks/review-export.log"
+    },
+    {
+      "name": "connectivity",
+      "command": [
+        "bun",
+        "test",
+        "tests"
+      ],
+      "exit_status": 0,
+      "seconds": 0.42,
+      "log": "output/checks/connectivity.log"
+    },
+    {
+      "name": "source",
+      "command": [
+        "tsci",
+        "check",
+        "source",
+        "dist/index/circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 3.37,
+      "log": "output/checks/source.log"
+    },
+    {
+      "name": "pins",
+      "command": [
+        "tsci",
+        "check",
+        "pin_specification",
+        "dist/index/circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 3.63,
+      "log": "output/checks/pins.log"
+    },
+    {
+      "name": "shorts",
+      "command": [
+        "tsci",
+        "check",
+        "shorts",
+        "dist/index/circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 9.27,
+      "log": "output/checks/shorts.log"
+    },
+    {
+      "name": "pcb-style",
+      "command": [
+        "tsci",
+        "check",
+        "pcb-style",
+        "dist/index/circuit.json"
+      ],
+      "exit_status": 1,
+      "seconds": 3.93,
+      "log": "output/checks/pcb-style.log"
+    },
+    {
+      "name": "routing-difficulty",
+      "command": [
+        "tsci",
+        "check",
+        "routing-difficulty",
+        "dist/index/circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 9.84,
+      "log": "output/checks/routing-difficulty.log"
+    },
+    {
+      "name": "manufacturing-gate",
+      "command": [
+        "python3",
+        "scripts/review_gate.py"
+      ],
+      "exit_status": 1,
+      "seconds": 0.03,
+      "log": "output/checks/manufacturing-gate.log"
+    }
+  ]
+}

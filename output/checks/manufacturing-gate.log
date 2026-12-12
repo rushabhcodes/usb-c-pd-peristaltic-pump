@@ -1,0 +1,16 @@
+{
+  "manufacturing_ready": false,
+  "blockers": [
+    {
+      "type": "source_runtime_error",
+      "source_runtime_error_id": "source_runtime_error_0",
+      "error_type": "source_runtime_error",
+      "phase_name": "PcbDesignRuleChecks",
+      "message": "DRC could not complete (routing): source_net_0_mst34_0: Cannot complete boolean operation"
+    },
+    {
+      "type": "a0_incomplete_power_interlock",
+      "message": "PD power path, hardware stop latch, analog isolation, regeneration and component qualification are incomplete"
+    }
+  ]
+}

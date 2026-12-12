@@ -12,14 +12,14 @@
   "scripts": {
     "dev": "tsci dev",
     "build": "tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 180s",
-    "snapshot": "tsci snapshot",
-    "snapshot:update": "tsci snapshot --update",
+    "snapshot": "tsci snapshot output/pump-controller.circuit.json",
+    "snapshot:update": "tsci snapshot --update output/pump-controller.circuit.json",
     "start": "tsci dev",
     "typecheck": "tsc --noEmit",
     "test": "bun test tests",
     "check:netlist": "tsci check netlist index.circuit.tsx",
     "check:placement": "tsci check placement index.circuit.tsx",
-    "snapshot:test": "tsci snapshot --test index.circuit.tsx",
+    "snapshot:test": "tsci snapshot --test output/pump-controller.circuit.json",
     "review:export": "python3 scripts/export_review.py",
     "review:gate": "python3 scripts/review_gate.py",
     "review:sheets": "bun scripts/export_sheets.ts"

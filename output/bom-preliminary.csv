@@ -1,0 +1,80 @@
+reference,mpn,supplier,qualification
+J_DATA,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",UNQUALIFIED — do not order
+R_CC1,UNSELECTED,"{""jlcpcb"": [""C23186"", ""C122969"", ""C123727""]}",UNQUALIFIED — do not order
+R_CC2,UNSELECTED,"{""jlcpcb"": [""C23186"", ""C122969"", ""C123727""]}",UNQUALIFIED — do not order
+U_ESD,USBLC6-2SC6,"{""jlcpcb"": [""C7519""]}",UNQUALIFIED — do not order
+C_ESD,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+R_DP,UNSELECTED,"{""jlcpcb"": [""C25190"", ""C137639"", ""C192531""]}",UNQUALIFIED — do not order
+R_DM,UNSELECTED,"{""jlcpcb"": [""C25190"", ""C137639"", ""C192531""]}",UNQUALIFIED — do not order
+U_LDO,AP2112K-3.3TRG1,"{""jlcpcb"": [""C51118""]}",UNQUALIFIED — do not order
+C_LDO_IN,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_LDO_OUT,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+U_MCU,RP2040,"{""jlcpcb"": [""C2040""]}",UNQUALIFIED — do not order
+U_FLASH,W25Q16JVSSIQ,"{""jlcpcb"": [""C131025""]}",UNQUALIFIED — do not order
+C_FLASH,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+R_CS,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_BOOT,UNSELECTED,"{""jlcpcb"": [""C21190"", ""C118155"", ""C177649""]}",UNQUALIFIED — do not order
+SW_BOOT,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
+R_RUN,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+SW_RESET,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
+Y1,ABM8-272-T3,"{""jlcpcb"": []}",UNQUALIFIED — do not order
+R_XOUT,UNSELECTED,"{""jlcpcb"": [""C21190"", ""C118155"", ""C177649""]}",UNQUALIFIED — do not order
+C_XIN,UNSELECTED,"{""jlcpcb"": [""C1644"", ""C2168373"", ""C71651""]}",UNQUALIFIED — do not order
+C_XOUT,UNSELECTED,"{""jlcpcb"": [""C1644"", ""C2168373"", ""C71651""]}",UNQUALIFIED — do not order
+C_IO1,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_IO10,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_IO22,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_IO33,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_IO42,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_ADC,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_USB,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_IO49,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_VREG_IN,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_VREG_OUT,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_DVDD23,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_DVDD50,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+J_SWD,UNSELECTED,"{""jlcpcb"": [""C2937625"", ""C49257"", ""C27985188""]}",UNQUALIFIED — do not order
+J_PD,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",UNQUALIFIED — do not order
+U_PD,STUSB4500QTR,"{""jlcpcb"": [""C2678061""]}",UNQUALIFIED — do not order
+C_PD_IN,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_PD_1V2,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_PD_2V7,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+R_PD_SENSE,UNSELECTED,"{""jlcpcb"": [""C4410"", ""C1469"", ""C102268""]}",UNQUALIFIED — do not order
+R_PD_DISCH,UNSELECTED,"{""jlcpcb"": [""C17948"", ""C525570"", ""C26038""]}",UNQUALIFIED — do not order
+J_PD_PROG,UNSELECTED,"{""jlcpcb"": [""C124378"", ""C492403"", ""C160338""]}",UNQUALIFIED — do not order
+R_PD_SCL,UNSELECTED,"{""jlcpcb"": [""C23162"", ""C99782"", ""C105428""]}",UNQUALIFIED — do not order
+R_PD_SDA,UNSELECTED,"{""jlcpcb"": [""C23162"", ""C99782"", ""C105428""]}",UNQUALIFIED — do not order
+U_BUCK,LMR33630ADDAR,"{""jlcpcb"": [""C841384""]}",UNQUALIFIED — do not order
+R_BUCK_EN,UNSELECTED,"{""jlcpcb"": [""C25803"", ""C177608"", ""C5139538""]}",UNQUALIFIED — do not order
+R_BUCK_PG,UNSELECTED,"{""jlcpcb"": [""C25803"", ""C177608"", ""C5139538""]}",UNQUALIFIED — do not order
+C_BUCK_IN,UNSELECTED,"{""jlcpcb"": [""C92799"", ""C386166"", ""C126612""]}",UNQUALIFIED — do not order
+C_BUCK_HF,UNSELECTED,"{""jlcpcb"": [""C21120"", ""C107083"", ""C36911431""]}",UNQUALIFIED — do not order
+C_BUCK_VCC,UNSELECTED,"{""jlcpcb"": [""C15849"", ""C5199872"", ""C59782""]}",UNQUALIFIED — do not order
+C_BOOT,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+L1,SRP7028A-100M,"{""jlcpcb"": [""C2687402""]}",UNQUALIFIED — do not order
+R_FB_TOP,UNSELECTED,"{""jlcpcb"": [""C25803"", ""C177608"", ""C5139538""]}",UNQUALIFIED — do not order
+R_FB_BOTTOM,UNSELECTED,"{""jlcpcb"": [""C23125"", ""C101229"", ""C103863""]}",UNQUALIFIED — do not order
+C_BUCK_OUT1,UNSELECTED,"{""jlcpcb"": [""C2918511"", ""C49118556"", ""C55530""]}",UNQUALIFIED — do not order
+C_BUCK_OUT2,UNSELECTED,"{""jlcpcb"": [""C2918511"", ""C49118556"", ""C55530""]}",UNQUALIFIED — do not order
+U_DRV,DRV8876PWPR,"{""jlcpcb"": [""C575551""]}",UNQUALIFIED — do not order
+R_SLEEP,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_IN1,UNSELECTED,"{""jlcpcb"": [""C25803"", ""C177608"", ""C5139538""]}",UNQUALIFIED — do not order
+R_IN2,UNSELECTED,"{""jlcpcb"": [""C25803"", ""C177608"", ""C5139538""]}",UNQUALIFIED — do not order
+R_FAULT,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_VREF_TOP,UNSELECTED,"{""jlcpcb"": [""C22790"", ""C144702"", ""C136933""]}",UNQUALIFIED — do not order
+R_VREF_BOTTOM,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_IPROPI,UNSELECTED,"{""jlcpcb"": [""C21190"", ""C118155"", ""C177649""]}",UNQUALIFIED — do not order
+C_IPROPI,UNSELECTED,"{""jlcpcb"": [""C57112"", ""C149618"", ""C128615""]}",UNQUALIFIED — do not order
+C_DRV_CP,UNSELECTED,"{""jlcpcb"": [""C21122"", ""C77056"", ""C161116""]}",UNQUALIFIED — do not order
+C_DRV_VCP,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_DRV_HF,UNSELECTED,"{""jlcpcb"": [""C14663"", ""C149620"", ""C91183""]}",UNQUALIFIED — do not order
+C_DRV_BULK,UNSELECTED,"{""jlcpcb"": [""C5440143"", ""C5189825"", ""C2932477""]}",UNQUALIFIED — do not order
+J_MOTOR,B2B-PH-K-S(LF)(SN),"{""jlcpcb"": [""C131337""]}",UNQUALIFIED — do not order
+SW_STOP,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
+R_STOP,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_PD_SAFE,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_ADC_SAFE,UNSELECTED,"{""jlcpcb"": [""C25804"", ""C2906982"", ""C15401""]}",UNQUALIFIED — do not order
+R_LED_READY,UNSELECTED,"{""jlcpcb"": [""C21190"", ""C118155"", ""C177649""]}",UNQUALIFIED — do not order
+LED_READY,19-217/G7C-AN1P2/6T,"{""jlcpcb"": [""C2986030""]}",UNQUALIFIED — do not order
+R_LED_STATUS,UNSELECTED,"{""jlcpcb"": [""C21190"", ""C118155"", ""C177649""]}",UNQUALIFIED — do not order
+LED_STATUS,19-217/R6C-AL1M2VY/6T,"{""jlcpcb"": [""C2986060""]}",UNQUALIFIED — do not order

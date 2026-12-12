@@ -1,0 +1,14 @@
+bun test v1.4.5 (a7733435c)
+
+tests/connectivity.test.ts:
+(pass) electrical review invariants (not a fabrication approval) > review JSON and source provenance are fresh [4.65ms]
+(pass) electrical review invariants (not a fabrication approval) > PD and host connector VBUS are separate domains in both cable orientations [43.51ms]
+(pass) electrical review invariants (not a fabrication approval) > RP2040 power, core regulator, TESTEN and QSPI match manufacturer pin numbers [79.28ms]
+(pass) electrical review invariants (not a fabrication approval) > PD dead-battery connections have no parallel discrete Rd resistors [77.87ms]
+(pass) electrical review invariants (not a fabrication approval) > A0 deliberately cannot energize the motor or feed an unpowered ADC [118.75ms]
+(pass) electrical review invariants (not a fabrication approval) > every connected source pin has a real pad or plated hole, including exposed pads [42.58ms]
+
+ 6 pass
+ 0 fail
+ 659 expect() calls
+Ran 6 tests across 1 file. [394.00ms]

@@ -45,7 +45,10 @@ still requires a quote.
 Core ICs use `tsci import --use-exact-footprint` after the automatic footprinter
 conversion emitted numbered-pad mismatch warnings. The DRV import's four
 unfilled vias inside the exposed pad were removed, retaining its numbered pads;
-thermal stitching/heat spreading still needs a reviewed layout. No via-in-pad
+thermal stitching/heat spreading still needs a reviewed layout. Driver bypass
+and charge-pump capacitors were moved adjacent to the exact package power pins;
+loop geometry and return paths still require manufacturer-layout review. Mounting-hole drill clearance
+is captured; screw-head, standoff and enclosure clearances are not qualified. No via-in-pad
 fabrication allowance was silently enabled. USB receptacles are represented as connectors; missing VM/ESD power and driver
 EP attributes were added from the manufacturer pin tables. Bare copper test
 points are marked not for assembly. Generic 0603/1210 footprints are
@@ -79,8 +82,11 @@ Netlist and independent pin/domain tests do not establish a routed or safe PCB.
 See `validation.md` for actual command outcomes. Unrouted nets, copper shorts,
 clearance/style violations, USB geometry, power/return placement, component
 ratings, mechanical fit and every unfinished protection function block release.
-Two layers and 40 × 50 mm are starting constraints; change the stackup if power,
-USB return or routing cannot meet the actual fabrication rules.
+The two-layer routing attempts failed, including shorts in staged copper. A0 now
+uses four layers with an inner GND pour to improve return-path continuity and
+breakout room; 40 × 50 mm is retained. Four layers do not by themselves qualify
+power/thermal layout, USB impedance or the assembly process. Driver charge-pump
+and bypass placement still require manufacturer-layout review.
 
 No assembly/manufacturing quote is meaningful yet. Quantities 2/5/10/20/50/200
 remain unquoted, with fabrication, assembly, programming/test, shipping and taxes

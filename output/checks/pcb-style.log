@@ -1,0 +1,14 @@
+Detected 6 PCB style issues in circuit.json
+PcbTraceSegmentOddAngle: source_net_15_0 segment 13 on inner1 is 6.859 mm long (threshold 5 mm) and at 187.539°; nearest allowed direction 180° (deviation 7.539°, tolerance 4°)
+  Trace source_net_15_0, layer inner1, circuit JSON index 3266, route 13 -> 14
+PcbTraceSegmentOddAngle: source_net_6_mst4_0 segment 17 on inner2 is 5.763 mm long (threshold 5 mm) and at 128.660°; nearest allowed direction 135° (deviation 6.340°, tolerance 4°)
+  Trace source_net_6_mst4_0, layer inner2, circuit JSON index 3287, route 17 -> 18
+PcbTraceSegmentOddAngle: source_net_53_mst0_0 run 15 → 17 on inner2 is 8.873 mm long (threshold 5 mm) and at 189.247°; nearest allowed direction 180° (deviation 9.247°, tolerance 4°, approximation allowance 0.009°)
+  Trace source_net_53_mst0_0, layer inner2, circuit JSON index 3220, route 15 -> 17
+PcbTraceSegmentOddAngle: source_net_49_0 run 10 → 12 on top is 6.809 mm long (threshold 5 mm) and at 195.630°; nearest allowed direction 180° (deviation 15.630°, tolerance 4°, approximation allowance 0.031°)
+  Trace source_net_49_0, layer top, circuit JSON index 3226, route 10 -> 12
+PcbTraceSegmentOddAngle: source_net_48_mst1_0 run 25 → 27 on top is 5.198 mm long (threshold 5 mm) and at 144.988°; nearest allowed direction 135° (deviation 9.988°, tolerance 4°, approximation allowance 0.019°)
+  Trace source_net_48_mst1_0, layer top, circuit JSON index 3228, route 25 -> 27
+PcbTraceSegmentOddAngle: source_net_47_mst1_0 run 22 → 26 on top is 5.883 mm long (threshold 5 mm) and at 140.108°; nearest allowed direction 135° (deviation 5.108°, tolerance 4°, approximation allowance 0.311°)
+  Trace source_net_47_mst1_0, layer top, circuit JSON index 3230, route 22 -> 26
+PCB style overview written to /workspace/usb-c-pd-peristaltic-pump/checks/check-pcb-style/pcb.svg

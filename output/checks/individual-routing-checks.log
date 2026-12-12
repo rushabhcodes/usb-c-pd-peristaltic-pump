@@ -1,0 +1,10 @@
+checkEachPcbPortConnectedToPcbTraces 0
+checkSourceTracesHavePcbTraces 0
+checkPcbTraceLengths 0
+checkPcbTraceViaCounts 1
+checkEachPcbTraceNonOverlapping 0
+checkCopperPourShorts THREW Error: source_net_0_mst34_0: Cannot complete boolean operation
+checkPadTraceClearance 0
+checkViaTraceClearance 0
+checkTracesAreContiguous 0
+checkPcbTracesOutOfBoard 0

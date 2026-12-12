@@ -1,0 +1,99 @@
+placement summary: no placement issues
+
+board top-layer utilization:
+- occupied: 40.539% (810.77mm^2 of 2000mm^2)
+- empty spaces over 5% of board area:
+  - 5.561% (111.219mm^2); bounds=(minX=-7.4mm, maxX=2.72mm, minY=-8.3mm, maxY=2.69mm)
+
+board-edge status:
+- J_DATA: 2.464mm inside bottom edge
+- R_CC1: 7.525mm inside bottom edge
+- R_CC2: 4.525mm inside bottom edge
+- U_ESD: 9.784mm inside right edge
+- C_ESD: 6.275mm inside right edge
+- R_DP: 9.775mm inside right edge
+- R_DM: 6.775mm inside right edge
+- U_LDO: 2.739mm inside right edge
+- C_LDO_IN: 1.775mm inside right edge
+- C_LDO_OUT: 1.775mm inside right edge
+- U_MCU: 8.15mm inside right edge
+- U_FLASH: 4.78mm inside right edge
+- C_FLASH: 0.775mm inside right edge
+- R_CS: 1.775mm inside right edge
+- R_BOOT: 3.775mm inside right edge
+- SW_BOOT: 0.7mm inside right edge
+- R_RUN: 16.775mm inside right edge
+- SW_RESET: 14.07mm inside bottom edge
+- Y1: 10.05mm inside right edge
+- R_XOUT: 6.775mm inside right edge
+- C_XIN: 14.575mm inside right edge
+- C_XOUT: 6.775mm inside right edge
+- C_IO1: 15.775mm inside right edge
+- C_IO10: 15.775mm inside right edge
+- C_IO22: 15.775mm inside right edge
+- C_IO33: 12.775mm inside right edge
+- C_IO42: 7.775mm inside right edge
+- C_ADC: 4.775mm inside right edge
+- C_USB: 5.775mm inside right edge
+- C_IO49: 8.775mm inside right edge
+- C_VREG_IN: 2.775mm inside right edge
+- C_VREG_OUT: 2.775mm inside right edge
+- C_DVDD23: 12.775mm inside right edge
+- C_DVDD50: 5.775mm inside right edge
+- J_SWD: 14.71mm inside top edge
+- J_PD: 2.464mm inside bottom edge
+- U_PD: 7.65mm inside left edge
+- C_PD_IN: 4.775mm inside left edge
+- C_PD_1V2: 4.775mm inside left edge
+- C_PD_2V7: 4.775mm inside left edge
+- R_PD_SENSE: 10.925mm inside bottom edge
+- R_PD_DISCH: 7.975mm inside left edge
+- J_PD_PROG: 2.25mm inside left edge
+- R_PD_SCL: 0.775mm inside left edge
+- R_PD_SDA: 0.775mm inside left edge
+- U_BUCK: 5.65mm inside left edge
+- R_BUCK_EN: 2.775mm inside left edge
+- R_BUCK_PG: 1.775mm inside left edge
+- C_BUCK_IN: 7.975mm inside left edge
+- C_BUCK_HF: 5.775mm inside left edge
+- C_BUCK_VCC: 12.775mm inside left edge
+- C_BOOT: 13.275mm inside left edge
+- L1: 6.01mm inside top edge
+- R_FB_TOP: 12.775mm inside left edge
+- R_FB_BOTTOM: 12.775mm inside left edge
+- C_BUCK_OUT1: 1.975mm inside left edge
+- C_BUCK_OUT2: 1.975mm inside left edge
+- U_DRV: 4.253mm inside top edge
+- R_SLEEP: 8.525mm inside top edge
+- R_IN1: 5.525mm inside top edge
+- R_IN2: 2.525mm inside top edge
+- R_FAULT: 10.775mm inside right edge
+- R_VREF_TOP: 3.525mm inside top edge
+- R_VREF_BOTTOM: 5.525mm inside top edge
+- R_IPROPI: 8.525mm inside top edge
+- C_IPROPI: 5.775mm inside right edge
+- C_DRV_CP: 1.175mm inside top edge
+- C_DRV_VCP: 1.175mm inside top edge
+- C_DRV_HF: 1.175mm inside top edge
+- C_DRV_BULK: 2.675mm inside top edge
+- J_MOTOR: 3.125mm inside top edge
+- SW_STOP: 1.07mm inside top edge
+- R_STOP: 5.525mm inside top edge
+- R_PD_SAFE: 14.525mm inside bottom edge
+- R_ADC_SAFE: 1.775mm inside right edge
+- TP_PD: 2.5mm inside left edge
+- TP_PROT: 2.5mm inside left edge
+- TP_12V: 1.5mm inside left edge
+- TP_3V3: 2.5mm inside right edge
+- TP_GND: 2.5mm inside right edge
+- TP_CURRENT: 2.5mm inside right edge
+- TP_ENABLE: 10.5mm inside bottom edge
+- TP_PGOOD: 2.5mm inside left edge
+- R_LED_READY: 0.775mm inside left edge
+- LED_READY: 0.7mm inside left edge
+- R_LED_STATUS: 0.775mm inside left edge
+- LED_STATUS: 0.749mm inside left edge
+
+placement drc:
+Errors: 0
+Warnings: 0

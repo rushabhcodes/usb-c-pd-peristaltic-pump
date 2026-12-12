@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
 """Record actual CLI results, including nonzero exits. Does not waive DRC."""
+import fcntl
 import datetime
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
 import time
+# Prefer the exact CLI locked by this repository over a global installation.
+os.environ['PATH']=str(Path('node_modules/.bin').resolve())+os.pathsep+os.environ['PATH']
 out=Path('output/checks');out.mkdir(parents=True,exist_ok=True)
+lock=(out/'.validation.lock').open('w')
+try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+except BlockingIOError:raise SystemExit('Another hardware validation is already running')
 for old in out.glob('*.log'):old.unlink()
 results=[]
 def run(name,args,timeout=300):
