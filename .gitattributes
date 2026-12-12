@@ -1,2 +1,3 @@
 # Preserve native exporter bytes, including its whitespace, for comparisons.
 output/** linguist-generated=true -whitespace
+firmware/licenses/** -whitespace

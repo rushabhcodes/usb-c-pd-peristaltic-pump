@@ -1,0 +1,56 @@
+{
+  "checked_utc": "2026-12-12T14:17:45.569883+00:00",
+  "native_sanitizer_tests": {
+    "command": "./firmware/tests/run.sh",
+    "result": "passed; boundary/interlock/replay/parser and 2000 binary streams",
+    "log": "output/native-tests.log"
+  },
+  "host_tests": {
+    "command": ".venv/bin/python -m unittest discover -s host/tests -v",
+    "passed": 16,
+    "log": "output/host-tests.log"
+  },
+  "mass_demo": {
+    "simulation": true,
+    "target_g": 50,
+    "measured_g": 50,
+    "total_run_ms": 5000
+  },
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "tinyusb_commit": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47",
+  "compiler": "xPack ARM GCC 15.2.1-1.1",
+  "default_uf2": {
+    "path": "output/firmware/pump-a0-no-usb.uf2",
+    "bytes": 39936,
+    "sha256": "2182dca6b265ca93b757162439e9a1ac6215679ac35f24764ed151b5779b0004",
+    "usb_identity": "none; USB disconnected",
+    "actuation": "permanently disabled for A0"
+  },
+  "source_sha256": {
+    "firmware/src/board.h": "483f136a790d8577c5ef68f82ad9a8d7a12919f02aff38905f5dc05d92ba140c",
+    "firmware/src/main.c": "056a589a79ebdbf2b192fc6e2211e33dc0ccaffa2a17d8c8004f44a7d690ebfb",
+    "firmware/src/pump.c": "54db78f4e3158950870f448ef2e871d56eff55652b86d877f42fe65d5ed4b382",
+    "firmware/src/pump.h": "17fe23141ebbf65ca0465798cbbc6b43de40aabb87197032a3d2aa6b121902b7",
+    "firmware/src/tusb_config.h": "93a748c0a97899bbbed95489e82fe349877c33f1aa6de6a73a9b5f1746a075c5",
+    "firmware/src/usb_descriptors.c": "cd8f8a90298109ff338578dbfd21aeb1347f42e9655946e56a23d579f54e67b9",
+    "host/pumpctl/__init__.py": "22c96c18444d098d82e51b313e346d3411b449acfdc5a8f86804fb8dbbd15ca2",
+    "host/pumpctl/calibration.py": "85f4a78c3ea53b4c7819a4eaec001246984bcd08bbb63960444f8df05175530a",
+    "host/pumpctl/cli.py": "4906addab52cde62ba3119836c7e9fdfdefcf3bd2c649188f40b8e2c94546c84",
+    "host/pumpctl/client.py": "2559a6a05c072faec9f94e2196ff1e16fa7269bc155d548dd8df1c34f069230d",
+    "host/pumpctl/companion.py": "ef555af9785d2fb2cf5caef4d7e6d25d8c0d0bbe08ae6f965c4d54afbe3dfd6b",
+    "host/pumpctl/mass.py": "65bfeab141979573d1f7deaf79767446cc8a49274fb1cdd15305a54aa2afd312"
+  },
+  "hardware_validation": "not performed",
+  "companion_protocol_commit": "cfc676dcc947cdb352d09067daaf5fc1d4779da3",
+  "builds": {
+    "default": {
+      "exit_status": 0,
+      "log": "output/firmware-build-default.log"
+    },
+    "private_test": {
+      "exit_status": 0,
+      "log": "output/firmware-build-private.log",
+      "binary": "not redistributed"
+    }
+  }
+}

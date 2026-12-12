@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usb-pd-pumpctl"
+version = "0.1.0"
+description = "Bounded USB CDC interface for the USB-C PD pump development board"
+requires-python = ">=3.11"
+dependencies = ["pyserial==3.5"]
+
+[project.scripts]
+pumpctl = "pumpctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pumpctl*"]
