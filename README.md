@@ -1,48 +1,48 @@
 # USB-C PD Peristaltic Pump Controller
 
-A 40 × 50 mm, four-layer tsCircuit development capture for one external 12 V brushed DC
-peristaltic pump, with separate USB-C PD power and USB CDC data ports.
+A1 is a 60 x 60 mm, four-layer tsCircuit development candidate for one external
+12 V brushed-DC peristaltic pump. It has separate USB-C PD power and USB CDC data,
+RP2040, STUSB4500, TPS26600 protection, LMR33630 buck, DRV8876, a hardware
+stop/rearm latch and powered-off ADC isolation.
 
-**A0 cannot drive a pump.** The protected PD power path is open, buck enable and
-driver sleep are held low, and telemetry qualification is absent. It is a
-schematic/placement review, not a manufacturing release. No hardware was built.
+**A1 is not fabrication ready.** Routing remains incomplete. USB/return geometry,
+local bypass layout, component/footprint ratings, NVM programming and manufacturing
+review are unfinished. Default firmware keeps actuation disabled and USB
+disconnected pending qualification and a legitimate production USB identity.
+No assembled hardware or physical dosing was validated.
+
+Editable source is [index.circuit.tsx](index.circuit.tsx), with helpers under src/.
+Genuine CLI snapshots are in [output/__snapshots__](output/__snapshots__); all eight
+schematic sheets are in [output/schematic](output/schematic). These are review
+artifacts, not production files.
+
+Read [the A1 engineering review](research/a1-design-review.md) and
+[actual A1 validation](output/a1-validation.json). Earlier A0 decisions/checks are
+historical; A0 had an open power path.
+
+Bun 1.4.5 and tscircuit 0.0.3341 are pinned:
 
 ```sh
 bun install --frozen-lockfile
 bun run typecheck
 bun run check:netlist
 bun run check:placement
-bun run build
+bun run build                 # currently nonzero: routing is incomplete
 bun run review:export
 bun test tests
 bun run snapshot:test
-bun run dev
 ```
 
-The build and routing/release gate report real outstanding errors; see
-[validation](research/validation.md). Genuine schematic/PCB snapshots are in
-[`output/__snapshots__`](./output/__snapshots__). Each schematic sheet is also
-rendered in [`output/schematic`](./output/schematic). `tsci dev` provides local schematic, PCB and 3D
-inspection. Supplier CAD URLs are retained in TSX; network access is required
-for supplier models. Their binary redistribution terms remain unverified.
+The CLI estimate correction is documented in [patches](patches/README.md).
+Source connectivity tests do not certify routed copper.
 
-Start review with [design decisions](research/design-decisions.md),
-[power calculations](research/power-budget.md), [BOM](research/bom.csv) and
-[firmware pin map](research/pin-net-table.md).
+Firmware build/protocol and Python CLI/calibration/companion integration are in
+[firmware](firmware/README.md) and [host](host/README.md). The companion adapter
+targets usb-c-load-cell PR #2 at cfc676dcc947cdb352d09067daaf5fc1d4779da3.
 
-The companion [load-cell controller](https://github.com/rushabhcodes/usb-c-load-cell)
-has an unmerged [firmware/host PR #2](https://github.com/rushabhcodes/usb-c-load-cell/pull/2).
-The optional Python adapter targets its V1 raw-count protocol and gram calibration
-format at commit `cfc676dcc947cdb352d09067daaf5fc1d4779da3`. Integration uses two
-USB devices; no electrical connection between boards is assumed. Physical mass dosing,
-flow accuracy, stall behavior and liquid compatibility remain unvalidated.
+The product proposal generator adds actual renders and batch estimates to the
+requested handbook form. Unit cost, target price and dependent profit fields
+remain blank. PDFs stay local for the user. Offline estimates are not supplier
+quotations or purchasing approval.
 
-No components were ordered; no PRs are to be merged without owner instruction.
-
-Firmware and host commands, build/recovery instructions and protocol details are
-in [firmware](firmware/README.md) and [host](host/README.md). The A0 firmware
-compiles with actuation disabled. Its default UF2 keeps USB disconnected until a
-legitimate identity is configured; an explicitly selected private test build
-uses pid.codes' in-house-only test identity. Native sanitizer tests and 16 Python
-tests passed, including exchanges with the real C core and companion protocol
-fixtures. See [software validation](output/software-validation.json).
+No PR was merged, no components ordered, and no package or release published.

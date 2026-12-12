@@ -1,0 +1,115 @@
+{
+  "query": "0603 27 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 7496818,
+      "mfr": "F.0603.00025/P2-0603G1TS2-06T-002",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 2.6V~2.9V 230mcd 30mA 517nm 520nm~525nm 90mW Discrete Diode Emerald Green 0603 LED Indication - Discrete ROHS",
+      "stock": 3317244,
+      "price": 0.0043
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2907020,
+      "mfr": "FRC0603F2700TS",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 270Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 1493170,
+      "price": 0.0016
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2907008,
+      "mfr": "FRC0603F2701TS",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 2.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 1457402,
+      "price": 0.0019
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 25190,
+      "mfr": "0603WAF270JT5E",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "-55℃~+155℃ 100mW 27Ω 75V Thick Film Resistor ±1% ±200ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 622694,
+      "price": 0.0021
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22967,
+      "mfr": "0603WAF2702T5E",
+      "package": "0603",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 27kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 553642,
+      "price": 0.0047
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 114614,
+      "mfr": "RC0603FR-0727KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 27kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 548193,
+      "price": 0.0062
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 90208,
+      "mfr": "VHF160808H27NJT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.7GHz 12@100MHz 27nH 300mA 800mΩ Multilayer inductor、High-frequency inductor ±5% 0603 Inductors (SMD) ROHS",
+      "stock": 279237,
+      "price": 0.0113
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 107045,
+      "mfr": "CC0603JRNPO9BN270",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "27pF 50V NP0 ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 270387,
+      "price": 0.0043
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22371297,
+      "mfr": "PSC-1608U52GC-G4",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 10mA 130° 3.1V 517nm~527nm 66mW 780mcd Discrete Diode Green Water Clear 0603 LED Indication - Discrete ROHS",
+      "stock": 242093,
+      "price": 0.0148
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7429915,
+      "mfr": "NCD0603B5",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-30℃~+85℃ 140° 2.6V~3.6V 20mA 465nm 466nm~478nm 72mW 80mcd Blue Discrete Diode 0603 LED Indication - Discrete ROHS",
+      "stock": 238526,
+      "price": 0.0079
+    }
+  ]
+}

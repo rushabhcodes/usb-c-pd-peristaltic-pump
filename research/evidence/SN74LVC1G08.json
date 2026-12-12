@@ -1,0 +1,115 @@
+{
+  "query": "SN74LVC1G08",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 7666,
+      "mfr": "SN74LVC1G08DBVR",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.3V、3.8V 1.65V~5.5V 1.7V、2V 10uA 2 300mV、450mV、550mV 32mA 32mA 4ns@5V,50pF 700mV、800mV 74LVC Series AND Gate Overvoltage-tolerant input、Rear drive protection、Level shifting、Local shutdown mode、Live insertion protection SOT-23-5 Logic Gates ROHS",
+      "stock": 205331,
+      "price": 0.0451
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7832,
+      "mfr": "SN74LVC1G08DCKR",
+      "package": "SC-70-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.65V~5.5V 1.7V、2V 10uA 2 2.3V 24mA 3.6ns@3.3V 32mA 550mV 700mV、800mV 74LVC Series AND Gate Overvoltage-tolerant input、Rear drive protection、Local shutdown mode、Live insertion protection SC-70-5 Logic Gates ROHS",
+      "stock": 76474,
+      "price": 0.0532
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 434068,
+      "mfr": "SN74LVC1G08DBVR(UMW)",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.65V~5.5V 1.7V 10ns@5V,15pF 10uA 2 32mA 32mA 74LVC Series AND Gate SOT-23-5 Logic Gates ROHS",
+      "stock": 67312,
+      "price": 0.0418
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49365293,
+      "mfr": "SN74LVC1G08DCKR-JSM",
+      "package": "SOT-353",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "SOT-353 Logic Gates ROHS",
+      "stock": 61966,
+      "price": 0.0492
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2983745,
+      "mfr": "SN74LVC1G08DCKR(UMW)",
+      "package": "SC-70-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.2V、1.9V、2.3V、2.4V、3.8V 1.65V~5.5V 1.7V 100mV、300mV、400mV、450mV、550mV、550mV 10ns@5V,15pF 10uA 2 32mA 32mA 74LVC Series AND Gate SC-70-5 Logic Gates ROHS",
+      "stock": 32992,
+      "price": 0.0461
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 19829629,
+      "mfr": "SN74LVC1G08DCKR",
+      "package": "SOT-353",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 100mV、300mV、400mV、450mV、550mV 10uA 2 24mA 74LVC AND Gate SOT-353 Logic Gates ROHS",
+      "stock": 25569,
+      "price": 0.0602
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 840098,
+      "mfr": "SN74LVC1G08QDBVRQ1",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.3V、3.8V 1.65V~5.5V 10uA 2 300mV、400mV、450mV、550mV 32mA 32mA 6ns@5V,50pF 74LVC Series AND Gate SOT-23-5 Logic Gates ROHS",
+      "stock": 8455,
+      "price": 0.2305
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 19829660,
+      "mfr": "SN74LVC1G08DBVR",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.65V~5.5V 10uA 2 2 24mA 24mA 74LVC AND Gate SOT-23-5 Logic Gates ROHS",
+      "stock": 5677,
+      "price": 0.0414
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22396399,
+      "mfr": "HSN74LVC1G08DBVR",
+      "package": "SOT-23-5L",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 1.47V、1.64V、2.15V、2.73V、4V 1.65V~5.5V 10mV、110mV、110mV、200mV、350mV 10ns@5V,15pF 10uA 2 32mA 32mA 74LVC AND Gate SOT-23-5L Logic Gates ROHS",
+      "stock": 4991,
+      "price": 0.0538
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7598676,
+      "mfr": "SN74LVC1G08DRYR(UMW)",
+      "package": "DFN-6(1x1.5)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 100mV、300mV、400mV、450mV、550mV 10uA 2 2 32mA 32mA 74LVC AND Gate DFN-6(1x1.5) Logic Gates ROHS",
+      "stock": 3502,
+      "price": 0.0566
+    }
+  ]
+}

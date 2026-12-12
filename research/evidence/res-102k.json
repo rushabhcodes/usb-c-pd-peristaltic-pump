@@ -1,0 +1,60 @@
+{
+  "query": "0603 102k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 99917,
+      "mfr": "0603B102K500CT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 332260,
+      "price": 0.0094
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 153291,
+      "mfr": "CL10B102KC8NNNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100V 1nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 73942,
+      "price": 0.0131
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 141069,
+      "mfr": "C0603C102K5RACAUTO",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 500,
+      "price": 0.013
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 153794,
+      "mfr": "VJ0603Y102KXACW1BC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 59,
+      "price": 0.0215
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49215567,
+      "mfr": "CT4-0603B102K500F3-Y",
+      "package": "插件,P=5.08mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 27,
+      "price": 0.0169
+    }
+  ]
+}

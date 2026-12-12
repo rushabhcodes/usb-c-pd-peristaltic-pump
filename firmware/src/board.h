@@ -7,10 +7,11 @@
 #define PIN_STOP_N 17
 #define PIN_FAULT_N 18
 #define PIN_PD_QUALIFIED 19
+#define PIN_ARM_LATCH 20
 #define PIN_CURRENT_ADC 26
 #define PIN_STATUS_LED 25
-// There is no qualified power path or analog isolation in A0. Never assert drive.
-// A later reviewed hardware revision needs a new board definition and bench tests.
+// A1 has a captured protection/latch/ADC path. Qualification remains false until
+// the revised layout and physical fault/feedback tests are completed.
 #define BOARD_ACTUATION_QUALIFIED 0
 #define BOARD_FEEDBACK_QUALIFIED 0
 #endif

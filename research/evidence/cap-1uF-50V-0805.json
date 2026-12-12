@@ -1,0 +1,115 @@
+{
+  "query": "1uF 50V 0805",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 126592,
+      "mfr": "GCM21BR71H105KA03L",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 84263,
+      "price": 0.1072
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 307362,
+      "mfr": "CL21B105KBFVPNE",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 58154,
+      "price": 0.0654
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 215803,
+      "mfr": "0805B105K500NT",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 32074,
+      "price": 0.0458
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 94708,
+      "mfr": "CT4-0805B105K500F3",
+      "package": "插件,P=5.08mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 5.08mm 50V X7R ±10% 插件,P=5.08mm Multilayer Ceramic Capacitors MLCC - Leaded ROHS",
+      "stock": 21636,
+      "price": 0.0902
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 3011704,
+      "mfr": "GCM21BR71H104KA37K",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 9762,
+      "price": 0.4475
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 282737,
+      "mfr": "TCC0805X7R105K500FTA",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 8685,
+      "price": 0.0309
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 141981,
+      "mfr": "CT4G-0805-2X1-50V-0.1uF-K",
+      "package": "插件,P=5.08mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 5.08mm 50V ±10% 插件,P=5.08mm Multilayer Ceramic Capacitors MLCC - Leaded ROHS",
+      "stock": 5157,
+      "price": 0.05
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 454414,
+      "mfr": "CC4-0805-CG-50V-0.01uF-J",
+      "package": "插件,P=5.08mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10nF 5.08mm 50V ±5% 插件,P=5.08mm Multilayer Ceramic Capacitors MLCC - Leaded ROHS",
+      "stock": 4660,
+      "price": 0.1294
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 48533501,
+      "mfr": "CT40805B105K500F3",
+      "package": "插件,P=5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1619,
+      "price": 0.0399
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 169113,
+      "mfr": "CT4-0805B105K500F1",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 2.54mm 50V X7R ±10% 插件,P=2.54mm Multilayer Ceramic Capacitors MLCC - Leaded ROHS",
+      "stock": 1269,
+      "price": 0.0915
+    }
+  ]
+}

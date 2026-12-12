@@ -1,0 +1,116 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+Wrote debug artifact: debug/a1-testen-escape/placement-unrouted.png
+Autorouting <board#1622 /> phase 1/3 "GROUND" start: connections=1, obstacles=488, previous_traces=6, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/44d6ff1f
+  connections: 
+Wrote debug artifact: debug/a1-testen-escape/phase-0.input.simple-route.json
+  phase 1/3 "GROUND" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=216 elapsed=28.5s
+  phase 1/3 "GROUND" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=10 progress=57% iterations_per_second=64317 elapsed=39.1s
+  phase 1/3 "GROUND" done: routed_traces=127, jumpers=0, errors=0, elapsed=45.6s
+Wrote debug artifact: debug/a1-testen-escape/phase-0.output.traces.json
+Wrote debug artifact: debug/a1-testen-escape/phase-0-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: [
+  {
+    "code": "custom",
+    "message": "A fanout trace path must have continuous layers",
+    "path": []
+  }
+]
+Autorouting <board#1622 /> phase 2/3 "POWER" start: connections=9, obstacles=488, previous_traces=127, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/eeba341f
+  connections: net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.MOTOR_A, net.MOTOR_B, net.PD_CONNECTOR
+Wrote debug artifact: debug/a1-testen-escape/phase-1.input.simple-route.json
+  phase 2/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=368 elapsed=2.8s
+Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
+Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
+Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
+Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
+  phase 2/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=edgeSolver steps=11 progress=32% iterations_per_second=34342 elapsed=15.7s
+  phase 2/3 "POWER" error after 17.4s: No path for 21 (net.HOST_3V3_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+Wrote debug artifact: debug/a1-testen-escape/phase-1.input.simple-route.json
+Wrote debug artifact: debug/a1-testen-escape/phase-1.error.json
+Async effect error in PcbTraceRender "autorouting":
+AutorouterError: No path for 21 (source_net_5_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+    at runThreadedSolver (/workspace/usb-c-pd-peristaltic-pump/node_modules/@tscircuit/core/dist/index.js:171924:20)
+Wrote debug artifact: debug/a1-testen-escape/board.meta.json
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "RP2040, QSPI and clock" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+The "F" prefix is being used with a <chip />, try using it with a <fuse />
+Port SBU1 on J_DATA is missing a trace
+Port SBU2 on J_DATA is missing a trace
+Port SBU1 on J_PD is missing a trace
+Port DP2 on J_PD is missing a trace
+Port DN1 on J_PD is missing a trace
+Port DP1 on J_PD is missing a trace
+Port DN2 on J_PD is missing a trace
+Port SBU2 on J_PD is missing a trace
+F_INPUT has no pin with requires_power=true
+F_INPUT has no pin with requires_ground=true
+All pins on F_INPUT are underspecified (no pinAttributes set)
+D_INPUT has no pin with requires_power=true
+D_INPUT has no pin with requires_ground=true
+All pins on D_INPUT are underspecified (no pinAttributes set)
+U_CONTRACT has no pin with requires_power=true
+U_CONTRACT has no pin with requires_ground=true
+All pins on U_CONTRACT are underspecified (no pinAttributes set)
+U_ATTACH has no pin with requires_power=true
+U_ATTACH has no pin with requires_ground=true
+All pins on U_ATTACH are underspecified (no pinAttributes set)
+U_EFUSE has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_ground=true
+All pins on U_POWER_GOOD are underspecified (no pinAttributes set)
+D_REGEN has no pin with requires_power=true
+D_REGEN has no pin with requires_ground=true
+All pins on D_REGEN are underspecified (no pinAttributes set)
+R_DP may not have availability from jlcpcb (C25190).
+R_DM may not have availability from jlcpcb (C25190).
+R_FUSE_OV_TOP may not have availability from jlcpcb (C22795).
+R_FB_BOTTOM may not have availability from jlcpcb (C23260).
+C_LDO_IN may not have availability from jlcpcb (C15849).
+C_LDO_OUT may not have availability from jlcpcb (C15849).
+C_VREG_IN may not have availability from jlcpcb (C15849).
+C_VREG_OUT may not have availability from jlcpcb (C15849).
+C_PD_IN may not have availability from jlcpcb (C15849).
+C_PD_1V2 may not have availability from jlcpcb (C15849).
+chip "U_MCU": the courtyard has 3.32 mm² less area than the RP2040 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+pushbutton "SW_RESET": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+pushbutton "SW_BOOT": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+chip "U_PD": the courtyard could not be checked because numbered pad positions do not match the STUSB4500QTR reference footprint. Check the selected package and pin layout.
+chip "U_FLASH": the courtyard could not be checked because numbered pad positions do not match the W25Q16JVSSIQ reference footprint. Check the selected package and pin layout.
+capacitor "C_IO22": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+capacitor "C_DVDD23": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+capacitor "C_BUCK_HF": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+capacitor "C_ADC": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+Datasheet information for chip "U_CONTRACT" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
+Datasheet information for chip "U_ATTACH" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
+Datasheet information for chip "U_POWER_GOOD" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
+Datasheet information for chip "U_ADC_ISOLATION" could not be fetched: Datasheet lookup failed (500) for tmux1511pwr. Pin attributes may not be populated.
+… 84 more source_component_availability_warning not shown
+… 90 more supplier_footprint_mismatch_warning not shown
+No path for 21 (source_net_5_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+Port [R_FB_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.
+Port [J_DATA.VBUS1] is not connected to net [HOST_5V] by a PCB trace.
+Port [J_DATA.VBUS2] is not connected to net [HOST_5V] by a PCB trace.
+Port [J_DATA.VBUS3] is not connected to net [HOST_5V] by a PCB trace.
+Port [J_DATA.VBUS4] is not connected to net [HOST_5V] by a PCB trace.
+Port [J_DATA.CC2] is not connected to net [DATA_CC2] by a PCB trace.
+Port [J_DATA.CC1] is not connected to net [DATA_CC1] by a PCB trace.
+Port [J_DATA.DP2] is not connected to net [USB_DP] by a PCB trace.
+Port [J_DATA.DP1] is not connected to net [USB_DP] by a PCB trace.
+Port [J_DATA.DN1] is not connected to net [USB_DM] by a PCB trace.
+Trace [.R_FB_BOTTOM > .pin2 to net.GND] has dangling endpoint at (-8.75, -6.20)
+… 281 more pcb_port_not_connected_error not shown
+293 error(s), all written to dist/index/errors.json:
+  291  pcb_port_not_connected_error
+    1  pcb_autorouting_error
+    1  pcb_trace_error
+
+Build complete
+  Circuits  0 passed 1 failed
+  Options   autorouter-debug, autorouter-timeout, autorouter-dump-srj
+  Output    dist
+
+⚠ Build completed with errors
+Build exiting with code 1: circuit build errors occurred

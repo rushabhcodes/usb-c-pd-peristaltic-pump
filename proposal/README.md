@@ -1,0 +1,14 @@
+# Proposal artifacts
+
+`engineering-status.json` and `batch-estimates.json` describe the unfinished A1
+candidate. The raw `a1-cost-estimate-*.json` files are genuine offline tsci model
+outputs, not supplier quotations. Shipping/tax defaults in those raw files are
+not the user's destination; the appendix excludes them.
+
+Refresh the batch model with `python3 scripts/estimate_batches.py`. Install
+`requirements.txt`, then run `python3 scripts/build_proposal.py` to fill the
+owner-supplied handbook form with current native tsci renders. The generator
+checks the template SHA256 and reads the finished PDF back to assert all twelve
+unit-cost, target-price and dependent calculation fields are blank. It downloads
+the public template only if the local file is missing. PDFs and review PNGs stay
+local. No submission, purchase or publication is performed.

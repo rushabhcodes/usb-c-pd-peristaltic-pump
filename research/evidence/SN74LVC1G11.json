@@ -1,0 +1,115 @@
+{
+  "query": "SN74LVC1G11",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22046,
+      "mfr": "SN74LVC1G11DBVR",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.3V、3.8V 1.65V~5.5V 1.7V~2V 10uA 3.5ns@5V,50pF 300mV、450mV、550mV 32mA 32mA 700mV~800mV 74LVC Series AND Gate Local shutdown mode SOT-23-6 Logic Gates ROHS",
+      "stock": 26237,
+      "price": 0.221
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 529281,
+      "mfr": "SN74LVC1G11DCKR",
+      "package": "SC-70-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.65V~5.5V 1.7V~2V 10uA 3 3.5ns@5V,50pF 3.8V 32mA 32mA 550mV 700mV~800mV 74LVC Series AND Gate Overvoltage-tolerant input、Local shutdown mode SC-70-6 Logic Gates ROHS",
+      "stock": 8535,
+      "price": 0.1553
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2682084,
+      "mfr": "SN74LVC1G11DSFR",
+      "package": "USON-6(1x1.5)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.3V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 3 3.5ns@5V,50pF 300mV、400mV、450mV、550mV 32mA 32mA 700mV~800mV 74LVC Series AND Gate Overvoltage-tolerant input、Local shutdown mode USON-6(1x1.5) Logic Gates ROHS",
+      "stock": 3006,
+      "price": 0.3869
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22469916,
+      "mfr": "SN74LVC1G11DB(LX)",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.65V~5.5V 1.7V、2V 13.5ns@5.5V,50pF 2.3V、3.8V 3 32mA 32mA 4uA 550mV 700mV、800mV 74LVC Series AND Gate SOT-23-6 Logic Gates ROHS",
+      "stock": 2852,
+      "price": 0.0595
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 51939610,
+      "mfr": "SN74LVC1G11DBVR-TP",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.2V、1.9V、2.3V、2.4V、3.8V 1.65V~5.5V 1.7V、2V 10uA 24mA 24mA 3 300mV、400mV、450mV、550mV 4.1ns@3.3V,15pF 700mV、800mV 74LVC AND Gate SOT-23-6 Logic Gates ROHS",
+      "stock": 2215,
+      "price": 0.0446
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22469915,
+      "mfr": "SN74LVC1G11DC(LX)",
+      "package": "SOT-363",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.65V~5.5V 1.7V、2V 13.5ns@5.5V,50pF 2.3V~2.62V 24mA 3 330mV~550mV 4uA 700mV、800mV 74LVC Series AND Gate SOT-363 Logic Gates ROHS",
+      "stock": 2038,
+      "price": 0.0505
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2872421,
+      "mfr": "SN74LVC1G11DRYR",
+      "package": "SON-6(1x1.5)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.65V~5.5V 1.7V~2V 10uA 2.4V、3.8V 3 3.5ns@5V,50pF 32mA 32mA 400mV、550mV 700mV~800mV 74LVC Series AND Gate SON-6(1x1.5) Logic Gates ROHS",
+      "stock": 210,
+      "price": 0.2253
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2863973,
+      "mfr": "SN74LVC1G11IDCKRQ1",
+      "package": "SC-70-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 1.2V、1.9V、2.3V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 3 3.5ns@5V,50pF 300mV、400mV、450mV、550mV、550mV 32mA 32mA 700mV~800mV 74LVC Series AND Gate SC-70-6 Logic Gates ROHS",
+      "stock": 166,
+      "price": 0.2618
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2872935,
+      "mfr": "SN74LVC1G11YZPR",
+      "package": "DSBGA-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 3 3.5ns@5V,50pF 300mV、400mV、450mV、550mV 32mA 32mA 74LVC Series AND Gate DSBGA-6 Logic Gates ROHS",
+      "stock": 47,
+      "price": 0.4754
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2868797,
+      "mfr": "SN74LVC1G11MDCKREP",
+      "package": "SC-70-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 1 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 3 300mV、400mV、450mV、550mV 32mA 32mA 5ns@5V,50pF 700mV~800mV 74LVC Series AND Gate Local shutdown mode SC-70-6 Logic Gates ROHS",
+      "stock": 7,
+      "price": 1.4752
+    }
+  ]
+}

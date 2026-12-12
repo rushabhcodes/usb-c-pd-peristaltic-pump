@@ -1,0 +1,18 @@
+{
+  "query": "C22843",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22843,
+      "mfr": "0603WAF1501T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 1.5kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.002,
+      "stock_checked_at": "2026-12-10T14:37:00.000Z"
+    }
+  ]
+}

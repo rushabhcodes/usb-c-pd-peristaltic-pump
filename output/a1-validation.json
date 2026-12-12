@@ -1,0 +1,124 @@
+{
+  "status": "A1 CANDIDATE - NOT FABRICATION READY",
+  "checked_utc": "2026-12-12T16:23:11.323245+00:00",
+  "circuit_json_sha256": "fa49f60e6d0f8b2be18fc31fa9919a71ac647b6e2ea7a3db795d012c105e990f",
+  "toolchain": {
+    "tscircuit": "0.0.3341",
+    "@tscircuit/cli": "0.1.2505",
+    "@tscircuit/core": "0.0.2526",
+    "@tscircuit/capacity-autorouter": "0.0.1176"
+  },
+  "build": {
+    "command": "bunx --no-install tsci build index.circuit.tsx --autorouter-timeout 220s --autorouter-debug --autorouter-dump-srj all",
+    "exit_status": 1,
+    "log": "output/checks/a1-build.log",
+    "errors_by_type": {
+      "pcb_autorouting_error": 1,
+      "pcb_port_not_connected_error": 291,
+      "pcb_trace_error": 1
+    }
+  },
+  "geometry": {
+    "pcb_trace": 127,
+    "pcb_via": 105,
+    "pcb_component": 151,
+    "pcb_copper_pour": 4
+  },
+  "preflight": [
+    {
+      "name": "netlist",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "netlist",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "log": "output/checks/a1-netlist.log"
+    },
+    {
+      "name": "schematic-placement",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "schematic-placement",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "log": "output/checks/a1-schematic-placement.log"
+    },
+    {
+      "name": "placement",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "placement",
+        "index.circuit.tsx"
+      ],
+      "exit_status": 0,
+      "log": "output/checks/a1-placement.log"
+    }
+  ],
+  "checks": {
+    "shorts": {
+      "command": "bunx --no-install tsci check shorts output/pump-controller.circuit.json",
+      "exit_status": 0,
+      "log": "output/checks/a1-shorts.log",
+      "note": "Independent Gerber-derived check; latest TESTEN escape fixed the earlier clock-to-ground short."
+    },
+    "pcb_style": {
+      "exit_status": 0,
+      "log": "output/checks/a1-pcb-style.log"
+    },
+    "circuit_tests": {
+      "passed": 10,
+      "assertions": 1037,
+      "log": "output/checks/a1-circuit-tests.log",
+      "scope": "source connectivity, genuine pads/vias, provenance, native plane regression and offline quote; not physical routing approval"
+    },
+    "snapshots": {
+      "exit_status": 0,
+      "log": "output/checks/a1-snapshot-test.log",
+      "scope": "PCB, schematic and native 3D snapshots match"
+    },
+    "typecheck": {
+      "exit_status": 0,
+      "log": "output/checks/a1-typecheck.log"
+    }
+  },
+  "fabrication_review_gates": [
+    {
+      "name": "complete_routing",
+      "passed": false,
+      "remaining": "Native POWER stage fails at HOST_3V3_mst21; 291 port errors plus a dangling ground endpoint remain."
+    },
+    {
+      "name": "usb_clock_geometry",
+      "passed": false,
+      "remaining": "Complete USB geometry/skew and return paths against an actual fabricator stackup."
+    },
+    {
+      "name": "power_bypass_layout",
+      "passed": false,
+      "remaining": "Audit RP2040 bypass positions against physical pins and review buck/driver high-current loops and thermal returns."
+    },
+    {
+      "name": "assembly_components",
+      "passed": false,
+      "remaining": "Pin header MPNs, crystal assembly sourcing, every footprint/rotation and mechanical keepout need final review."
+    },
+    {
+      "name": "manufacturing_outputs",
+      "passed": false,
+      "remaining": "Final BOM/CPL and Gerber/drill/stackup DFM review are not released."
+    }
+  ],
+  "prototype_qualification": "Not performed; USB/PD/backfeed/STOP/watchdog/stall/regen/thermal and dosing validation follow prototype assembly.",
+  "orders_or_merges": false
+}

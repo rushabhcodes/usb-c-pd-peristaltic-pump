@@ -1,0 +1,71 @@
+{
+  "query": "SN74LVC1G74",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 70285,
+      "mfr": "SN74LVC1G74DCUR",
+      "package": "VSSOP-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1 1.1ns 1.65V~5.5V 10uA 200MHz 32mA 32mA 500ps 5pF 6.4ns@5V,50pF 74LVC Series Complementary D-Type Rising Edge Set and Reset VSSOP-8 Flip Flops ROHS",
+      "stock": 8409,
+      "price": 0.298
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 840104,
+      "mfr": "SN74LVC1G74DCTR",
+      "package": "MSOP-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1 1.1ns 1.65V~5.5V 10uA 200MHz 32mA 32mA 500ps 5pF 6.4ns@5V,50pF 74LVC Series Complementary D-Type Rising Edge Set and Reset MSOP-8 Flip Flops ROHS",
+      "stock": 1912,
+      "price": 0.8376
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 82608,
+      "mfr": "SN74LVC1G74DCUT",
+      "package": "VSSOP-8-0.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1 1.2ns 1.3ns 1.65V~5.5V 10uA 200MHz 32mA 32mA 4.4ns@5V,50pF 5pF 74LVC Series Asynchronous D-Type Rising Edge Set and Reset VSSOP-8-0.5mm Flip Flops ROHS",
+      "stock": 296,
+      "price": 0.2561
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2870716,
+      "mfr": "SN74LVC1G74DQER",
+      "package": "X2-SON-8(1x1.4)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1 1.1ns 1.65V~5.5V 10uA 16mA 16mA 2.6ns@3.3V,30pF 200MHz 500ps 5pF 74LVC Asynchronous D-Type Rising Edge Set and Reset X2-SON-8(1x1.4) Flip Flops ROHS",
+      "stock": 218,
+      "price": 0.368
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 717743,
+      "mfr": "SN74LVC1G74RSER",
+      "package": "UQFN-8(1.5x1.5)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 1 1.65V~5.5V 10uA 200MHz 32mA 32mA 4.4ns@5V,50pF 5pF 74LVC Series Complementary type D-Type Rising Edge Set and Reset UQFN-8(1.5x1.5) Flip Flops ROHS",
+      "stock": 101,
+      "price": 0.3623
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2870722,
+      "mfr": "SN74LVC1G74RSE2",
+      "package": "UQFN-8(1.5x1.5)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 1 1.3ns 1.65V~5.5V 10uA 200MHz 32mA 32mA 4.4ns@5V,50pF 500ps 5pF 74LVC Series Asynchronous Complementary type D-Type Rising Edge Set and Reset UQFN-8(1.5x1.5) Flip Flops ROHS",
+      "stock": 55,
+      "price": 0.7245
+    }
+  ]
+}

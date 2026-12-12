@@ -1,10 +1,12 @@
-# Preliminary review artifacts — do not fabricate
+# A1 preliminary review artifacts - do not fabricate
 
-These are genuine tsCircuit build/export/snapshot results from the editable TSX.
-The build has an unresolved DRC exception, one independently observed via-count
-violation and six style findings. A0's incomplete power/interlock path is disabled.
-See [validation](../research/validation.md) and [provenance](build-provenance.json).
+Current JSON, native snapshots and eight sheets are genuine tsCircuit results.
+Routing remains incomplete. See a1-validation.json and ../research/a1-design-review.md.
 
-`schematic/` renders all five sheets. `__snapshots__/` contains the CLI schematic,
-PCB and 3D snapshots. The BOM and component placements are preliminary review
-data, with unqualified passives, coordinates, rotations and assembly sourcing.
+Earlier A0 check logs remain for history. Current A1 logs use the a1- prefix.
+BOM/CPL data is preliminary; no fabrication Gerbers are released. The A1 default
+UF2 keeps actuation and USB disabled. The old A0 UF2 is historical.
+
+The current routed subset passes the independent Gerber shorts and PCB style
+checks. It is still incomplete: see a1-validation.json for the actual error
+counts. These checks do not qualify unrouted connections.

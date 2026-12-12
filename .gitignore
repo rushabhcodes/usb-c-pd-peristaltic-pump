@@ -49,3 +49,7 @@ output/local-vendor-models/
 # Local upstream reproductions and validation lock
 debug/
 output/checks/.validation.lock
+
+# User-delivered proposal PDFs and local visual review pages
+proposal/*.pdf
+proposal/review-page-*.png
