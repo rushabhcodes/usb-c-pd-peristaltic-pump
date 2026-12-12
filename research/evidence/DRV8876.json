@@ -1,0 +1,49 @@
+{
+  "query": "DRV8876",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 575551,
+      "mfr": "DRV8876PWPR",
+      "package": "HTSSOP-16-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 3.5A 700mΩ 750nA Yes HTSSOP-16-EP Brushed DC Motor Drivers ROHS",
+      "stock": 28760,
+      "price": 0.6606
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1849483,
+      "mfr": "DRV8876NPWPR",
+      "package": "HTSSOP-16-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 3.5A 350mΩ 4.5V~37V 750nA Yes HTSSOP-16-EP Brushed DC Motor Drivers ROHS",
+      "stock": 878,
+      "price": 1.2474
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1852100,
+      "mfr": "DRV8876RGTR",
+      "package": "VFQFN-16-EP(3x3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1uA 3.5A 350mΩ Yes VFQFN-16-EP(3x3) Brushed DC Motor Drivers ROHS",
+      "stock": 451,
+      "price": 1.4064
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2860987,
+      "mfr": "DRV8876QPWPRQ1",
+      "package": "HTSSOP-16-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 3.5A 350mΩ 4.5V~37V 750nA Yes HTSSOP-16-EP Brushed DC Motor Drivers ROHS",
+      "stock": 35,
+      "price": 2.8243
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+type PassiveProps = {
+  name: string; value: string; a: string; b?: string;
+  pcbX: number; pcbY: number; schX: number; schY: number;
+  sheet: string; pcbRotation?: number; schRotation?: number; layer?: "top" | "bottom"; footprint?: string; rating?: string;
+}
+export function R(p: PassiveProps) {
+  return <resistor layer={p.layer ?? "bottom"} name={p.name} resistance={p.value} footprint={p.footprint ?? '0603'}
+    pcbRotation={p.pcbRotation} pcbX={p.pcbX} pcbY={p.pcbY} schX={p.schX} schY={p.schY} schRotation={p.schRotation ?? 270}
+    schSheetName={p.sheet} schSectionName={`${p.sheet}Section`}
+    connections={{pin1: `net.${p.a}`, pin2: `net.${p.b ?? 'GND'}`}} />
+}
+export function C(p: PassiveProps) {
+  return <capacitor layer={p.layer ?? "top"} name={p.name} capacitance={p.value} footprint={p.footprint ?? '0603'}
+    maxVoltageRating={p.rating ?? '16V'} schShowRatings
+    pcbRotation={p.pcbRotation} pcbX={p.pcbX} pcbY={p.pcbY} schX={p.schX} schY={p.schY} schRotation={p.schRotation ?? 270}
+    schSheetName={p.sheet} schSectionName={`${p.sheet}Section`}
+    connections={{pin1: `net.${p.a}`, pin2: `net.${p.b ?? 'GND'}`}} />
+}
+export function pins(mapping: Record<string, string>) {
+  return Object.fromEntries(Object.entries(mapping).map(([pin, net]) => [pin, `net.${net}`]))
+}

@@ -1,0 +1,20 @@
+{
+  "status": "development attempts, not release acceptance",
+  "attempts": [
+    {
+      "method": "single two-layer routing pass",
+      "result": "completed copper but 11 DRC errors: 7 dangling unimplemented PD status nets, clock length/via constraints, edge clearance"
+    },
+    {
+      "method": "clock-first then all remaining nets",
+      "phase_timeout_s": 90,
+      "result": "remaining phase timed out"
+    },
+    {
+      "method": "six functional phases",
+      "phase_timeout_s": 90,
+      "result": "104 copper traces completed through phase 4; phase 5 control routing timed out during joint DRC repair; ground not routed"
+    }
+  ],
+  "discarded_reports": "Checks on a stale dist/index/circuit.json after the fatal timeout were discarded. validate_hardware.py now deletes prior build JSON before generation and requires fresh output."
+}

@@ -1,0 +1,49 @@
+{
+  "query": "USBLC6-2SC6",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2827654,
+      "mfr": "USBLC6-2SC6",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 0.35pF 12V 150W 2 5V 6A 6V 80nA ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 176153,
+      "price": 0.045
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5180249,
+      "mfr": "USBLC6-2SC6-ES",
+      "package": "SOT-23-6L",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 0.6pF 15V 1uA 2 4.5A 5V 6V 70W@8/20us ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 97917,
+      "price": 0.0279
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 48971164,
+      "mfr": "USBLC6-2SC6",
+      "package": "SOT-23-6L",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 9525,
+      "price": 0.0364
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5250994,
+      "mfr": "USBLC6-2SC6",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 0.35pF、0.8pF 100nA 150W 15V 5V 6A 9V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 3068,
+      "price": 0.0905
+    }
+  ]
+}

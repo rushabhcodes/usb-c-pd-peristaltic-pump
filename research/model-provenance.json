@@ -1,0 +1,146 @@
+[
+  {
+    "part": "AP2112K_3_3TRG1",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C51118.obj?uuid=6d166d1d6c064b99aa79465714e989c1",
+    "sha256": "eb127b906ef40edef8f59c34b5c4180cf650cbf0613ebcce87fef61d5d032de0"
+  },
+  {
+    "part": "AP2112K_3_3TRG1",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C51118.step?uuid=6d166d1d6c064b99aa79465714e989c1",
+    "sha256": "a8bf5d0024beecf11f31f714af44e7ca14d8b36d24cb3fd2769f3a96fdeef7b4"
+  },
+  {
+    "part": "SRP7028A_100M",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2687402.obj?uuid=fd41bc67ad4c4c5f978bcfd3746341ff",
+    "sha256": "9a48c9dbbaf4cd0ae57b91ad215a8bd7c5012388ca37509527ba350212fccaa7"
+  },
+  {
+    "part": "SRP7028A_100M",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2687402.step?uuid=fd41bc67ad4c4c5f978bcfd3746341ff",
+    "sha256": "21a80efb51d75fd9c8d526a12ac5e95294ebe53735fb3010cd055c5d8a2b5f4a"
+  },
+  {
+    "part": "STUSB4500QTR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2678061.obj?uuid=f4a3249710724deb990f62f343cd4553",
+    "sha256": "9b98ac8ce94b7b8cb64bca363dd638dbc5a3ef9641bd176f62fef17645b69883"
+  },
+  {
+    "part": "STUSB4500QTR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2678061.step?uuid=f4a3249710724deb990f62f343cd4553",
+    "sha256": "356258af4ccb3230644ca08a5d2dbc242e15022c10613c2b1720e7c7a3ae6acb"
+  },
+  {
+    "part": "DRV8876PWPR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C575551.obj?uuid=89f85af05c9045c798a6d7a53851085c",
+    "sha256": "ccf2306fca396c9f2053e2eb4aa973a7a70a5edec70f7faee8ae9e5d330e6871"
+  },
+  {
+    "part": "DRV8876PWPR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C575551.step?uuid=89f85af05c9045c798a6d7a53851085c",
+    "sha256": "d62d6056181974e386222af78ed3dee35ccd311bfeb3948a1d59423e70956f24"
+  },
+  {
+    "part": "RP2040",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2040.obj?uuid=76b360a9d4c54384a4e47d7e5af156df",
+    "sha256": "a3a668d5b1ab3b8962838676908b1a52503a1374525738f51d09eef15bbcd39e"
+  },
+  {
+    "part": "RP2040",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2040.step?uuid=76b360a9d4c54384a4e47d7e5af156df",
+    "sha256": "174a866c06fe9b824f197259a77cb3b39625ba986ddd7214fb32f0d873eb4bbd"
+  },
+  {
+    "part": "TS_1088_AR02016",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C720477.obj?uuid=2e35dca8e7854ed683469f8d54d1ef17",
+    "sha256": "e290b99323b27ea3a978d1bab337b011f8ebb976a5fe78e69abaed2155129ef3"
+  },
+  {
+    "part": "TS_1088_AR02016",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C720477.step?uuid=2e35dca8e7854ed683469f8d54d1ef17",
+    "sha256": "0710ea85fe7be5edf4184520da5a649283d542cde68c9fa3f486ac53ec4b1313"
+  },
+  {
+    "part": "USBLC6_2SC6",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7519.obj?uuid=229b69761e2c45dba6a83d8866dec72d",
+    "sha256": "b4a68fd1399fd2ab9e7baf51fd4bb6dd8b2a8be45c2b632e1f2c84723c5d7e45"
+  },
+  {
+    "part": "USBLC6_2SC6",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C7519.step?uuid=229b69761e2c45dba6a83d8866dec72d",
+    "sha256": "53901e8dbe77366e4c00f90fd3613933fd2db1f1453ddc9eee51d8a18d44dbff"
+  },
+  {
+    "part": "W25Q16JVSSIQ",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C131025.obj?uuid=4652e19b90fa4dbb8662aa4cba61a532",
+    "sha256": "d4b38ace1c41e2db92b9549d5e4f24ddb55b3b667d90422128f25738b2533c28"
+  },
+  {
+    "part": "W25Q16JVSSIQ",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C131025.step?uuid=4652e19b90fa4dbb8662aa4cba61a532",
+    "sha256": "b25ef19a40b85dd9751285be5b5a2d18a6cb87678eca5c3795786936a2029d15"
+  },
+  {
+    "part": "USB4105_GF_A",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C3020560.obj?uuid=b568c80088e44e7787ac98e18b16aaa3",
+    "sha256": "ab4da05c082ac9a933c3dbce34c331ac192d7d003b17064f0243684612be15fd"
+  },
+  {
+    "part": "USB4105_GF_A",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C3020560.step?uuid=b568c80088e44e7787ac98e18b16aaa3",
+    "sha256": "f142328643e70e43fb47dd1a531fe7a3b86e39514b4310b12c85dd4e0e41c8ae"
+  },
+  {
+    "part": "LMR33630ADDAR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C841384.obj?uuid=f5377fc2ccbb41ff8aa998b5ab8a4f05",
+    "sha256": "265aae78913dae2715cb9e7214ca36e1df476ba200397c3b7e6908c7b4229720"
+  },
+  {
+    "part": "LMR33630ADDAR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C841384.step?uuid=f5377fc2ccbb41ff8aa998b5ab8a4f05",
+    "sha256": "352b77afb4e8a99c355fc7bd8dccbc8fa8824c42f87e8c382920c58a0636ae39"
+  },
+  {
+    "part": "A_19_217_G7C_AN1P2_6T",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2986030.obj?uuid=360da66ef6f244ab93e657a2a335fe09",
+    "sha256": "0e69f6b4f80d4c7835d740295da8a8bc77bedb070d29557aa4a733b907dda2f7"
+  },
+  {
+    "part": "A_19_217_G7C_AN1P2_6T",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2986030.step?uuid=360da66ef6f244ab93e657a2a335fe09",
+    "sha256": "9bcb10f9f411e7cb220072d699f817beb62d62f9c5dc8ea2db1011d6c042062b"
+  },
+  {
+    "part": "A_19_217_R6C_AL1M2VY_6T",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2986060.obj?uuid=5a35a09f1e9a4a79b96322f1882e949b",
+    "sha256": "aa38aca50b8eb535acbc1d66f713553c82a666d2060ac8563115ed5bdf4438b0"
+  },
+  {
+    "part": "A_19_217_R6C_AL1M2VY_6T",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2986060.step?uuid=5a35a09f1e9a4a79b96322f1882e949b",
+    "sha256": "cc7d86e20a2fac14158dca5c02072530afeac4fe520aa7b80de11d91c86f2a80"
+  }
+]

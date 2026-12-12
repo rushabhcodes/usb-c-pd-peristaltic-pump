@@ -1,0 +1,115 @@
+{
+  "query": "10uH",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 479906,
+      "mfr": "SCMI201209X100KT",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.15Ω 10uH 15mA ±10% 0805 Inductors (SMD) ROHS",
+      "stock": 394558,
+      "price": 0.0327
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 86083,
+      "mfr": "LQM18FN100M00D",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.17Ω 10uH 30MHz 50mA 50mA ±20% 0603 Inductors (SMD) ROHS",
+      "stock": 255733,
+      "price": 0.0933
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 177248,
+      "mfr": "FXL0530-100-M",
+      "package": "SMD,5.4x5.2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 125mΩ 3.2A 3.5A Molded Inductor ±20% SMD,5.4x5.2mm Power Inductors ROHS",
+      "stock": 253643,
+      "price": 0.1095
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 167879,
+      "mfr": "FNR4030S100MT",
+      "package": "SMD,4x4mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.6A 10uH 130mΩ 2.4A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+      "stock": 199969,
+      "price": 0.0514
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 281107,
+      "mfr": "MGFL1608F100MT-LF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 33MHz 400mA 550mΩ Multilayer inductor ±20% 0603 Inductors (SMD) ROHS",
+      "stock": 135678,
+      "price": 0.0422
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1051,
+      "mfr": "CMI321609X100KT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "10uH 24MHz 25mA 35@2MHz 800mΩ ±10% 1206 Inductors (SMD) ROHS",
+      "stock": 130721,
+      "price": 0.0441
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 6808014,
+      "mfr": "AHW1608FE100KTF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 14 2.4Ω 280mA 36MHz Wire-wound chip inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 93815,
+      "price": 0.0474
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 6364790,
+      "mfr": "ANR3015T100M",
+      "package": "SMD,3x3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 900mA 920mA Magnetic Shielded Inductor ±20% SMD,3x3mm Power Inductors ROHS",
+      "stock": 93060,
+      "price": 0.0402
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 99366,
+      "mfr": "CMI201209X100KT",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.15Ω 10uH 15mA 24MHz 30@2MHz ±10% 0805 Inductors (SMD) ROHS",
+      "stock": 80260,
+      "price": 0.0312
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 88182,
+      "mfr": "MLZ2012N100LT000",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 110mA 2MHz 300mΩ 500mA Multilayer inductor ±20% 0805 Inductors (SMD) ROHS",
+      "stock": 74346,
+      "price": 0.0579
+    }
+  ]
+}

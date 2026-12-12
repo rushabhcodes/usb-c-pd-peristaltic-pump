@@ -1,0 +1,115 @@
+{
+  "query": "B2B-PH",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 131337,
+      "mfr": "B2B-PH-K-S(LF)(SN)",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 223119,
+      "price": 0.0356
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 160352,
+      "mfr": "B2B-PH-SM4-TB(LF)(SN)",
+      "package": "SMD,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 6.6mm 7.95mm 7mm Auxiliary Solder Pin Beige Copper alloy PA PH Surface Mount,Vertical Tin UL94V-0 SMD,P=2mm Wire To Board Connector ROHS",
+      "stock": 122082,
+      "price": 0.2056
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5251182,
+      "mfr": "B2B-PH-K-S-GW",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 30273,
+      "price": 0.1484
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2683610,
+      "mfr": "B2B-PH-KL(LF)(SN)",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Copper alloy Gray K Pin PA66 PH Through Hole Tin UL94V-0 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 25428,
+      "price": 0.0912
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 565957,
+      "mfr": "B2B-PH-TW-S(LF)(SN)",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm PH UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 22850,
+      "price": 0.2051
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 594142,
+      "mfr": "B2B-PH-K-E(LF)(SN)",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Blue Brass K Pin PA66 PH Through Hole Tin UL94V-0 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 19804,
+      "price": 0.0502
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5305734,
+      "mfr": "B2B-PH-K(LF)(SN)",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+105℃、-55℃~+125℃、-40℃~+105℃、-25℃~+85℃、-25℃~+85℃ -、2.54mm 1mm、2mm、2.54mm 1x2P 2 2A、3A 2P、40P 2、1 4.5mm 5.9mm 63V、63V、100V 6mm Brass、Copper alloy、Copper alloy K Pin PA66 PH Through Hole、Through Hole、Surface Mount, Right Angle Tin、Gold、Tin UL94V-0 White、Black 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 18421,
+      "price": 0.0668
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 51940125,
+      "mfr": "XY-B2B-PH-K-S",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 1x2P 2 250V 2A 2P 2mm Brass PA66 Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 9144,
+      "price": 0.0086
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 265003,
+      "mfr": "B2B-PH-SM4-TBT(LF)(SN)",
+      "package": "SMD,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 6.6mm 7.95mm 7mm Auxiliary Solder Pin Beige Copper alloy PA PH Surface Mount,Vertical Tin UL94V-0 SMD,P=2mm Wire To Board Connector ROHS",
+      "stock": 5624,
+      "price": 0.4492
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 964780,
+      "mfr": "BS-08-B2BA004",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25~85℃ Battery base CR2032 Phosphor bronze - ROHS",
+      "stock": 3085,
+      "price": 0.4065
+    }
+  ]
+}

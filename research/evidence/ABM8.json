@@ -1,0 +1,38 @@
+{
+  "query": "ABM8",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 596904,
+      "mfr": "ABM8G-12.000MHZ-18-D2Y-T",
+      "package": "SMD3225-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120Ω 12MHz ±20ppm ±30ppm SMD3225-4P Ceramic Resonators ROHS",
+      "stock": 3812,
+      "price": 0.4819
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 596897,
+      "mfr": "ABM8-24.000MHZ-B2-T",
+      "package": "SMD3225-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-20℃~+70℃ 18pF 24MHz 50Ω Crystal Oscillator ±20ppm ±50ppm SMD3225-4P Crystals ROHS",
+      "stock": 3323,
+      "price": 0.4082
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 596906,
+      "mfr": "ABM8G-12.288MHZ-18-D2Y-T",
+      "package": "SMD3225-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 12.288MHz 18pF 80Ω Crystal Oscillator ±20ppm ±30ppm SMD3225-4P Crystals ROHS",
+      "stock": 838,
+      "price": 0.7704
+    }
+  ]
+}

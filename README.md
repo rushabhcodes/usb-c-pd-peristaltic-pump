@@ -1,7 +1,37 @@
 # USB-C PD Peristaltic Pump Controller
 
-Development of a host-controlled, 12 V brushed DC pump controller using tsCircuit.
-Separate USB-C PD power and USB CDC data ports; companion load-cell integration
-will use a second USB device on the host.
+A 40 × 50 mm tsCircuit development capture for one external 12 V brushed DC
+peristaltic pump, with separate USB-C PD power and USB CDC data ports.
 
-Prototype design in progress. No hardware has been assembled or validated.
+**A0 cannot drive a pump.** The protected PD power path is open, buck enable and
+driver sleep are held low, and telemetry qualification is absent. It is a
+schematic/placement review, not a manufacturing release. No hardware was built.
+
+```sh
+bun install --frozen-lockfile
+bun run typecheck
+bun run check:netlist
+bun run check:placement
+bun run build
+bun test tests
+bun run snapshot:test
+bun run dev
+```
+
+The build and routing/release gate report real outstanding errors; see
+[validation](research/validation.md). Genuine schematic/PCB snapshots are in
+[`__snapshots__`](./__snapshots__). `tsci dev` provides local schematic, PCB and 3D
+inspection. Supplier CAD URLs are retained in TSX; network access is required
+for supplier models. Their binary redistribution terms remain unverified.
+
+Start review with [design decisions](research/design-decisions.md),
+[power calculations](research/power-budget.md), [BOM](research/bom.csv) and
+[firmware pin map](research/pin-net-table.md).
+
+The companion [load-cell controller](https://github.com/rushabhcodes/usb-c-load-cell)
+has an unmerged [firmware/host PR #2](https://github.com/rushabhcodes/usb-c-load-cell/pull/2).
+Integration uses two USB devices with host-side calibration; firmware and host
+implementation follows in a separate stacked review. Physical mass dosing,
+flow accuracy, stall behavior and liquid compatibility remain unvalidated.
+
+No components were ordered; no PRs are to be merged without owner instruction.

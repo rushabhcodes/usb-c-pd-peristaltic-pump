@@ -1,0 +1,16 @@
+{
+  "query": "SRP7050",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 19269753,
+      "mfr": "SRP7050WA-680M",
+      "package": "SMD,7.9x7.3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "2.7A 218mΩ 3A 68uH ±20% SMD,7.9x7.3mm Power Inductors ROHS",
+      "stock": 28,
+      "price": 2.0981
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "query": "TS-1088",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 720477,
+      "mfr": "TS-1088-AR02016",
+      "package": "SMD,4x3mm",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+      "stock": 720005,
+      "price": 0.0528
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 455280,
+      "mfr": "TS-1088R-02026",
+      "package": "SMD,4x3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100,000 cycles 12V 2.6N 2.93mm 2mm 3.9mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+      "stock": 177724,
+      "price": 0.0559
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 277682,
+      "mfr": "8650804",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.57mm 22~30 Phosphor bronze Tin - Housing Contact ROHS",
+      "stock": 61920,
+      "price": 0.0338
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 42371088,
+      "mfr": "TD-1210-X160-A1",
+      "package": "SMD,2.9x2.4mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.5mm 100,000 cycles 2.35mm 2.85mm SMD,2.9x2.4mm Vibration Sensors ROHS",
+      "stock": 11427,
+      "price": 0.1428
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 455281,
+      "mfr": "TS-1088R-02526",
+      "package": "SMD,4x3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100,000 cycles 12V 2.5mm 2.6N 2.93mm 3.9mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+      "stock": 11244,
+      "price": 0.0722
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2923,
+      "mfr": "IRFP4768PBF",
+      "package": "TO-247AC",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+175℃ 1 N-channel 10.88nF 17.5mΩ@10V 210pF 250V 270nC@10V 520W 5V 700pF 93A N-Channel TO-247AC MOSFETs ROHS",
+      "stock": 9761,
+      "price": 2.2325
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54740810,
+      "mfr": "LWP2006AD3",
+      "package": "PDFN-8L(3.3x3.3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "PDFN-8L(3.3x3.3) MOSFETs ROHS",
+      "stock": 4885,
+      "price": 0.279
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 720478,
+      "mfr": "TS-1088-AR02516",
+      "package": "SMD,4x3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-30℃~+80℃ 1.6N 100,000 cycles 12V 2.5mm 3mm 4mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+      "stock": 3732,
+      "price": 0.0822
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49260532,
+      "mfr": "AFC01-S40FCA-HF",
+      "package": "SMD,P=0.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 3396,
+      "price": 0.1595
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 455279,
+      "mfr": "TS-1088C-02526",
+      "package": "SMD,4x3mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100,000 cycles 12V 2.5mm 2.6N 2.9mm 4mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",
+      "stock": 2829,
+      "price": 0.0727
+    }
+  ]
+}

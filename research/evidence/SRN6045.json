@@ -1,0 +1,16 @@
+{
+  "query": "SRN6045",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 780210,
+      "mfr": "SRN6045-4R7Y",
+      "package": "SMD,6x6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "376mΩ 3A 4.7uH 4A ±30% SMD,6x6mm Power Inductors ROHS",
+      "stock": 1038,
+      "price": 0.5098
+    }
+  ]
+}

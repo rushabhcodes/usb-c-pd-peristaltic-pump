@@ -1,0 +1,45 @@
+{
+  "query": "SRP7050TA-100M",
+  "results": [
+    {
+      "digikey_product_number": "SRP7050TA-100MCT-ND",
+      "supplier_part_number": "SRP7050TA-100MCT-ND",
+      "mfr": "SRP7050TA-100M",
+      "manufacturer": "Bourns Inc.",
+      "package": "Nonstandard",
+      "description": "FIXED IND 10UH 4A 69 MOHM SMD",
+      "detailed_description": "10 µH Shielded Drum Core, Wirewound Inductor 4 A 69mOhm Max Nonstandard",
+      "stock": 385,
+      "price": 1.12,
+      "category": "Inductors, Coils, Chokes",
+      "subcategory": "Inductors, Coils, Chokes",
+      "product_url": "https://www.digikey.com/en/products/detail/bourns-inc/SRP7050TA-100M/5429679",
+      "datasheet_url": "https://www.bourns.com/docs/Product-Datasheets/SRP7050TA.pdf",
+      "photo_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/1062/MFG_SRP7050TA.jpg",
+      "normally_stocking": true,
+      "discontinued": false,
+      "marketplace": false,
+      "parameters": {
+        "Type": "Drum Core, Wirewound",
+        "Material - Core": "Carbonyl Powder",
+        "Inductance": "10 µH",
+        "Tolerance": "±20%",
+        "Current Rating (Amps)": "4 A",
+        "Current - Saturation (Isat)": "7.5A",
+        "Shielding": "Shielded",
+        "DC Resistance (DCR)": "69mOhm Max",
+        "Q @ Freq": "15 @ 100kHz",
+        "Frequency - Self Resonant": "15MHz",
+        "Ratings": "AEC-Q200",
+        "Operating Temperature": "-40°C ~ 150°C",
+        "Inductance Frequency - Test": "100 kHz",
+        "Mounting Type": "Surface Mount",
+        "Package / Case": "Nonstandard",
+        "Supplier Device Package": "-",
+        "Size / Dimension": "0.287\" L x 0.260\" W (7.30mm x 6.60mm)",
+        "Height - Seated (Max)": "0.197\" (5.00mm)"
+      },
+      "source": "digikey"
+    }
+  ]
+}

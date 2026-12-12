@@ -1,0 +1,27 @@
+{
+  "query": "LMR33630",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 1850374,
+      "mfr": "LMR33630AQRNXRQ1",
+      "package": "VQFN-12(2x3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃@(TJ) 1 1V~24V 24uA 3.8V~36V 3A 400kHz Adjustable Buck Buck Built-in Yes VQFN-12(2x3) DC-DC Converters ROHS",
+      "stock": 2005,
+      "price": 1.4408
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2071780,
+      "mfr": "LMR33630CQRNXRQ1",
+      "package": "VQFN-12-HR(2x3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃@(TA) 1 1V~24V 2.1MHz 24uA 3.8V~36V 3A Adjustable Buck Buck Built-in Yes VQFN-12-HR(2x3) DC-DC Converters ROHS",
+      "stock": 94,
+      "price": 1.8391
+    }
+  ]
+}
