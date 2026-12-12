@@ -1,3 +1,6 @@
+# Preserve native exporter bytes, including its whitespace, for comparisons.
+output/** linguist-generated=true -whitespace
+firmware/licenses/** -whitespace
 # Preserve whitespace in generated upstream patch context.
 patches/*.patch -whitespace
 # Upstream ships the solver on one minified line; README describes the predicate.
