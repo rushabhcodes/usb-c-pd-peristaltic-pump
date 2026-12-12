@@ -5,9 +5,11 @@ A1 is a 60 x 60 mm, four-layer tsCircuit development candidate for one external
 RP2040, STUSB4500, TPS26600 protection, LMR33630 buck, DRV8876, a hardware
 stop/rearm latch and powered-off ADC isolation.
 
-**A1 is not fabrication ready.** Routing remains incomplete. USB/return geometry,
-local bypass layout, component/footprint ratings, NVM programming and manufacturing
-review are unfinished. Default firmware keeps actuation disabled and USB
+**A1 is not fabrication ready.** The current native build has 179 traces,
+201 disconnected ports and final copper violations. Authored MCU/USB paths pass
+local checks; autorouted vias break the USB reference. The buck VCC optocoupler
+load and remaining power/assembly review must be corrected. Offline NVM preparation
+and complete readback comparison exist; live programming is untested. Default firmware keeps actuation disabled and USB
 disconnected pending qualification and a legitimate production USB identity.
 No assembled hardware or physical dosing was validated.
 

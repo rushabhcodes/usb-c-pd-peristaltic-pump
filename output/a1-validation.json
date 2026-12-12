@@ -1,7 +1,7 @@
 {
-  "status": "A1 CANDIDATE - NOT FABRICATION READY",
-  "checked_utc": "2026-12-12T16:23:11.323245+00:00",
-  "circuit_json_sha256": "fa49f60e6d0f8b2be18fc31fa9919a71ac647b6e2ea7a3db795d012c105e990f",
+  "status": "A1 ROUTING ITERATION - FINAL DRC FAILED - DO NOT FABRICATE",
+  "checked_utc": "2026-12-12T18:23:29.347101+00:00",
+  "circuit_json_sha256": "b19a0302aba11e9d7257e6cd6273f0f92c51a4a71625fbf29a4e2ad2dba9a5b8",
   "toolchain": {
     "tscircuit": "0.0.3341",
     "@tscircuit/cli": "0.1.2505",
@@ -9,22 +9,40 @@
     "@tscircuit/capacity-autorouter": "0.0.1176"
   },
   "build": {
-    "command": "bunx --no-install tsci build index.circuit.tsx --autorouter-timeout 220s --autorouter-debug --autorouter-dump-srj all",
+    "command": "bunx --no-install tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-debug --autorouter-timeout 600s",
     "exit_status": 1,
     "log": "output/checks/a1-build.log",
     "errors_by_type": {
       "pcb_autorouting_error": 1,
-      "pcb_port_not_connected_error": 291,
-      "pcb_trace_error": 1
-    }
+      "pcb_port_not_connected_error": 201,
+      "pcb_trace_too_long_error": 1,
+      "pcb_trace_error": 19,
+      "pcb_pad_trace_clearance_error": 5,
+      "pcb_via_trace_clearance_error": 13,
+      "pcb_pad_pad_clearance_error": 16,
+      "pcb_via_clearance_error": 4,
+      "pcb_placement_error": 3
+    },
+    "note": "Native phases reported success until phase 10/21; final DRC exposes invalid autorouted copper in the earlier phases."
   },
   "geometry": {
-    "pcb_trace": 127,
-    "pcb_via": 105,
-    "pcb_component": 151,
-    "pcb_copper_pour": 4
+    "pcb_trace": 179,
+    "pcb_via": 226,
+    "pcb_component": 180,
+    "pcb_copper_pour": 13
   },
   "preflight": [
+    {
+      "name": "typecheck",
+      "command": [
+        "bun",
+        "run",
+        "typecheck"
+      ],
+      "exit_status": 0,
+      "seconds": 27.81,
+      "log": "output/checks/a1-typecheck.log"
+    },
     {
       "name": "netlist",
       "command": [
@@ -36,6 +54,7 @@
         "index.circuit.tsx"
       ],
       "exit_status": 0,
+      "seconds": 48.94,
       "log": "output/checks/a1-netlist.log"
     },
     {
@@ -49,6 +68,7 @@
         "index.circuit.tsx"
       ],
       "exit_status": 0,
+      "seconds": 48.31,
       "log": "output/checks/a1-schematic-placement.log"
     },
     {
@@ -62,63 +82,211 @@
         "index.circuit.tsx"
       ],
       "exit_status": 0,
+      "seconds": 50.24,
       "log": "output/checks/a1-placement.log"
     }
   ],
   "checks": {
-    "shorts": {
-      "command": "bunx --no-install tsci check shorts output/pump-controller.circuit.json",
+    "source": {
+      "name": "source",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "source",
+        "output/pump-controller.circuit.json"
+      ],
       "exit_status": 0,
-      "log": "output/checks/a1-shorts.log",
-      "note": "Independent Gerber-derived check; latest TESTEN escape fixed the earlier clock-to-ground short."
+      "seconds": 13.62,
+      "log": "output/checks/a1-source.log"
+    },
+    "pins": {
+      "name": "pins",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "pin_specification",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 12.43,
+      "log": "output/checks/a1-pins.log"
+    },
+    "shorts": {
+      "name": "shorts",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "shorts",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 1,
+      "seconds": 39.98,
+      "log": "output/checks/a1-shorts.log"
     },
     "pcb_style": {
-      "exit_status": 0,
+      "name": "pcb-style",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "pcb-style",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 1,
+      "seconds": 13.75,
       "log": "output/checks/a1-pcb-style.log"
     },
+    "routing_difficulty": {
+      "name": "routing-difficulty",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "routing-difficulty",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 61.84,
+      "log": "output/checks/a1-routing-difficulty.log"
+    },
     "circuit_tests": {
-      "passed": 10,
-      "assertions": 1037,
+      "exit_status": 1,
+      "passed": 13,
+      "failed": 1,
+      "assertions": 1770,
       "log": "output/checks/a1-circuit-tests.log",
-      "scope": "source connectivity, genuine pads/vias, provenance, native plane regression and offline quote; not physical routing approval"
+      "scope": "Pin/domain/pad/provenance, native patch regressions, MCU bypass, USB geometry and flash gap pass. Final routed L2 USB reference test fails."
     },
     "snapshots": {
       "exit_status": 0,
       "log": "output/checks/a1-snapshot-test.log",
-      "scope": "PCB, schematic and native 3D snapshots match"
+      "scope": "Native schematic/PCB/3D snapshot comparisons pass"
     },
-    "typecheck": {
+    "authored_copper": {
       "exit_status": 0,
-      "log": "output/checks/a1-typecheck.log"
+      "passed": 4,
+      "assertions": 434,
+      "log": "output/checks/a1-authored-copper-tests.log",
+      "scope": "Authored-only diagnostic geometry, with native routing disabled; open nets and QSPI via stubs remain. Not a complete board."
     }
   },
   "fabrication_review_gates": [
     {
       "name": "complete_routing",
       "passed": false,
-      "remaining": "Native POWER stage fails at HOST_3V3_mst21; 291 port errors plus a dangling ground endpoint remain."
+      "remaining": "179 traces / 226 vias; 201 disconnected ports, native CK iteration exhaustion, and 61 other DRC findings. Native autorouting result is invalid."
     },
     {
       "name": "usb_clock_geometry",
       "passed": false,
-      "remaining": "Complete USB geometry/skew and return paths against an actual fabricator stackup."
+      "remaining": "Authored USB pair has 0.27 mm width / 0.15 mm gap; manufacturer model is 86.08 ohms on JLC04161H-7628. Autorouted vias break its L2 reference; the final exported-copper guard fails. Clock fixed routes retained."
     },
     {
       "name": "power_bypass_layout",
       "passed": false,
-      "remaining": "Audit RP2040 bypass positions against physical pins and review buck/driver high-current loops and thermal returns."
+      "remaining": "Twelve explicit RP2040 bypass paths and the flash copper-gap guard pass. Buck/driver loops still need final review; power-good optocoupler must stop drawing from the buck internal VCC rail per TI. A low-input-current replacement is being verified."
     },
     {
       "name": "assembly_components",
       "passed": false,
-      "remaining": "Pin header MPNs, crystal assembly sourcing, every footprint/rotation and mechanical keepout need final review."
+      "remaining": "M2 head keepouts pass native placement. Header MPNs and 1.1 mm drills verified; 0402 bypass MPNs stocked. Crystal assembly sourcing and final assembly rotations/footprint warnings remain."
     },
     {
       "name": "manufacturing_outputs",
       "passed": false,
-      "remaining": "Final BOM/CPL and Gerber/drill/stackup DFM review are not released."
+      "remaining": "Current genuine Gerbers/BOM/CPL are diagnostic only. Final short-free routed copper, drill/stackup and assembly DFM review are not released."
     }
   ],
   "prototype_qualification": "Not performed; USB/PD/backfeed/STOP/watchdog/stall/regen/thermal and dosing validation follow prototype assembly.",
-  "orders_or_merges": false
+  "orders_or_merges": false,
+  "exports": [
+    {
+      "format": "schematic-svg",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "schematic-svg",
+        "-o",
+        "pump-controller.schematic.svg"
+      ],
+      "exit_status": 0,
+      "seconds": 4.85
+    },
+    {
+      "format": "pcb-svg",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "pcb-svg",
+        "-o",
+        "pump-controller.pcb.svg"
+      ],
+      "exit_status": 0,
+      "seconds": 4.83
+    },
+    {
+      "format": "readable-netlist",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "readable-netlist",
+        "-o",
+        "pump-controller.netlist.txt"
+      ],
+      "exit_status": 0,
+      "seconds": 3.52
+    },
+    {
+      "format": "gerbers",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "gerbers",
+        "-o",
+        "pump-controller-gerbers.zip"
+      ],
+      "exit_status": 0,
+      "seconds": 4.6
+    },
+    {
+      "format": "step",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "step",
+        "-o",
+        "pump-controller.step"
+      ],
+      "exit_status": 0,
+      "seconds": 16.82
+    }
+  ]
 }

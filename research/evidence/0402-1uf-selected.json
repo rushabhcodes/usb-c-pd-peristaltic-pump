@@ -1,0 +1,16 @@
+{
+  "query": "GRM155R61A105KE15D",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 76999,
+      "mfr": "GRM155R61A105KE15D",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10V 1uF X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 47131,
+      "price": 0.0146
+    }
+  ]
+}

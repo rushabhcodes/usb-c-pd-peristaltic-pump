@@ -1,38 +1,122 @@
 Building 1 file(s)...
 Building index.circuit.tsx...
 Generating circuit JSON...
-Wrote debug artifact: debug/a1-testen-escape/placement-unrouted.png
-Autorouting <board#1622 /> phase 1/3 "GROUND" start: connections=1, obstacles=488, previous_traces=6, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/44d6ff1f
-  connections: 
-Wrote debug artifact: debug/a1-testen-escape/phase-0.input.simple-route.json
-  phase 1/3 "GROUND" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=216 elapsed=28.5s
-  phase 1/3 "GROUND" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=10 progress=57% iterations_per_second=64317 elapsed=39.1s
-  phase 1/3 "GROUND" done: routed_traces=127, jumpers=0, errors=0, elapsed=45.6s
-Wrote debug artifact: debug/a1-testen-escape/phase-0.output.traces.json
-Wrote debug artifact: debug/a1-testen-escape/phase-0-routed.png
-Could not save autorouting paths for subcircuit_source_group_0: [
-  {
-    "code": "custom",
-    "message": "A fanout trace path must have continuous layers",
-    "path": []
-  }
-]
-Autorouting <board#1622 /> phase 2/3 "POWER" start: connections=9, obstacles=488, previous_traces=127, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/eeba341f
-  connections: net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.MOTOR_A, net.MOTOR_B, net.PD_CONNECTOR
-Wrote debug artifact: debug/a1-testen-escape/phase-1.input.simple-route.json
-  phase 2/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=368 elapsed=2.8s
-Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
-Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
-Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
-Could not find longest segment for source_net_0_fixed_71_2 while trying to reach 6 segments.
-  phase 2/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=edgeSolver steps=11 progress=32% iterations_per_second=34342 elapsed=15.7s
-  phase 2/3 "POWER" error after 17.4s: No path for 21 (net.HOST_3V3_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
-Wrote debug artifact: debug/a1-testen-escape/phase-1.input.simple-route.json
-Wrote debug artifact: debug/a1-testen-escape/phase-1.error.json
+Wrote debug artifact: dist/autorouter-debug/placement-unrouted.png
+Autorouting <board#1731 /> phase 1/21 "ROUTE_QSPI" start: connections=6, obstacles=521, previous_traces=64, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/9fe5b510
+  connections: net.QSPI_CS, net.QSPI_CLK, net.QSPI_D0, net.QSPI_D1, net.QSPI_D2, net.QSPI_D3
+  phase 1/21 "ROUTE_QSPI" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=811 elapsed=40.1s
+  phase 1/21 "ROUTE_QSPI" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=13 progress=89% iterations_per_second=512 elapsed=52.0s
+  phase 1/21 "ROUTE_QSPI" done: routed_traces=72, jumpers=0, errors=0, elapsed=58.2s
+Wrote debug artifact: dist/autorouter-debug/phase-0-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: PCB port selector is not unique: .undefined port.top
+Autorouting <board#1731 /> phase 2/21 "ROUTE_HOST_3V3" start: connections=1, obstacles=521, previous_traces=72, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/874fc3ee
+  connections: net.HOST_3V3
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=655 elapsed=1.6s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=9 progress=57% iterations_per_second=11558 elapsed=22.0s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=20 progress=84% iterations_per_second=613 elapsed=32.1s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=27 progress=84% iterations_per_second=2322 elapsed=42.2s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=35 progress=84% iterations_per_second=1976 elapsed=52.7s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=48 progress=84% iterations_per_second=704 elapsed=64.0s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=64 progress=85% iterations_per_second=2333 elapsed=74.2s
+  phase 2/21 "ROUTE_HOST_3V3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=68 progress=89% iterations_per_second=394 elapsed=85.2s
+  phase 2/21 "ROUTE_HOST_3V3" done: routed_traces=101, jumpers=0, errors=0, elapsed=91.1s
+Wrote debug artifact: dist/autorouter-debug/phase-1-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 3/21 "ROUTE_SIGNALS_0" start: connections=6, obstacles=521, previous_traces=101, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/b6b7ce91
+  connections: net.PD_CC1, net.PD_CC2, net.DATA_CC1, net.DATA_CC2, net.LED_READY_A, net.LED_STATUS_A
+  phase 3/21 "ROUTE_SIGNALS_0" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1317 elapsed=1.0s
+  phase 3/21 "ROUTE_SIGNALS_0" done: routed_traces=109, jumpers=0, errors=0, elapsed=16.3s
+Wrote debug artifact: dist/autorouter-debug/phase-2-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 4/21 "ROUTE_SIGNALS_1" start: connections=6, obstacles=521, previous_traces=109, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/fa49f931
+  connections: net.STATUS_LED_GPIO, net.PD_SENSE, net.PD_DISCH, net.PD_SCL, net.PD_SDA, net.PD_OK2_N
+  phase 4/21 "ROUTE_SIGNALS_1" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1404 elapsed=798ms
+  phase 4/21 "ROUTE_SIGNALS_1" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=12 progress=82% iterations_per_second=811 elapsed=11.4s
+  phase 4/21 "ROUTE_SIGNALS_1" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=21 progress=89% iterations_per_second=324 elapsed=24.5s
+  phase 4/21 "ROUTE_SIGNALS_1" done: routed_traces=118, jumpers=0, errors=0, elapsed=26.0s
+Wrote debug artifact: dist/autorouter-debug/phase-3-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 5/21 "ROUTE_SIGNALS_2" start: connections=6, obstacles=521, previous_traces=118, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/e6193186
+  connections: net.PD_EN_N, net.PD_1V2, net.PD_2V7, net.PD_PROG_VIO, net.BUCK_EN, net.BUCK_PG
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1307 elapsed=845ms
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=10 progress=57% iterations_per_second=46341 elapsed=14.1s
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=22 progress=84% iterations_per_second=5936 elapsed=24.4s
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=42 progress=84% iterations_per_second=10481 elapsed=34.7s
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=55 progress=84% iterations_per_second=1762 elapsed=45.1s
+  phase 5/21 "ROUTE_SIGNALS_2" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=66 progress=89% iterations_per_second=470 elapsed=55.3s
+  phase 5/21 "ROUTE_SIGNALS_2" done: routed_traces=129, jumpers=0, errors=0, elapsed=65.1s
+Wrote debug artifact: dist/autorouter-debug/phase-4-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 6/21 "ROUTE_SIGNALS_3" start: connections=6, obstacles=521, previous_traces=129, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/e9dfe09f
+  connections: net.BUCK_FB, net.BUCK_VCC, net.BUCK_BOOT, net.BUCK_SW, net.DRV_CPH, net.DRV_CPL
+  phase 6/21 "ROUTE_SIGNALS_3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1239 elapsed=1.1s
+  phase 6/21 "ROUTE_SIGNALS_3" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=15 progress=84% iterations_per_second=5409 elapsed=11.3s
+  phase 6/21 "ROUTE_SIGNALS_3" done: routed_traces=138, jumpers=0, errors=0, elapsed=24.1s
+Wrote debug artifact: dist/autorouter-debug/phase-5-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 7/21 "ROUTE_SIGNALS_4" start: connections=6, obstacles=521, previous_traces=138, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/bf30c90c
+  connections: net.DRV_VCP, net.DRV_SLEEP, net.DRV_FAULT_N, net.DRV_VREF, net.IPROPI_LOCAL, net.PWM_FORWARD
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1220 elapsed=896ms
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=9 progress=57% iterations_per_second=35497 elapsed=26.8s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=18 progress=84% iterations_per_second=2510 elapsed=37.6s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=30 progress=84% iterations_per_second=4739 elapsed=47.8s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=45 progress=84% iterations_per_second=1975 elapsed=58.3s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=59 progress=84% iterations_per_second=1110 elapsed=69.0s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=70 progress=84% iterations_per_second=932 elapsed=79.4s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=83 progress=84% iterations_per_second=1588 elapsed=89.4s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=97 progress=85% iterations_per_second=248 elapsed=102.5s
+  phase 7/21 "ROUTE_SIGNALS_4" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=101 progress=89% iterations_per_second=440 elapsed=113.4s
+  phase 7/21 "ROUTE_SIGNALS_4" done: routed_traces=152, jumpers=0, errors=0, elapsed=116.5s
+Wrote debug artifact: dist/autorouter-debug/phase-6-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 8/21 "ROUTE_SIGNALS_5" start: connections=6, obstacles=521, previous_traces=152, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/04cdfffc
+  connections: net.PWM_REVERSE, net.ENABLE_REQUEST, net.STOP_N, net.PD_QUALIFIED, net.CURRENT_ADC, net.VOLTAGE_ADC
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=782 elapsed=1.4s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=8 progress=57% iterations_per_second=45575 elapsed=49.1s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=18 progress=84% iterations_per_second=150 elapsed=61.6s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=39 progress=84% iterations_per_second=1658 elapsed=72.1s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=51 progress=84% iterations_per_second=752 elapsed=82.2s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=60 progress=84% iterations_per_second=710 elapsed=92.9s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=75 progress=84% iterations_per_second=4005 elapsed=103.4s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=102 progress=84% iterations_per_second=1411 elapsed=114.0s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=117 progress=84% iterations_per_second=951 elapsed=125.1s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=129 progress=84% iterations_per_second=2008 elapsed=135.4s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=151 progress=84% iterations_per_second=1944 elapsed=145.5s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=exactRerouteSolver steps=156 progress=86% iterations_per_second=83 elapsed=160.8s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=157 progress=89% iterations_per_second=62 elapsed=177.3s
+  phase 8/21 "ROUTE_SIGNALS_5" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=162 progress=89% iterations_per_second=377 elapsed=188.6s
+  phase 8/21 "ROUTE_SIGNALS_5" done: routed_traces=168, jumpers=0, errors=0, elapsed=193.1s
+Wrote debug artifact: dist/autorouter-debug/phase-7-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 9/21 "ROUTE_SIGNALS_6" start: connections=6, obstacles=521, previous_traces=168, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/d8792521
+  connections: net.PD_VDD, net.CONTRACT_LED, net.ATTACH_LED, net.PERMIT_TOP, net.PERMIT_MID, net.PD_PERMIT
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=799 elapsed=1.4s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=mutatedPreloadedTraceSimplificationSolver steps=11 progress=71% iterations_per_second=3410 elapsed=11.8s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=13 progress=84% iterations_per_second=176 elapsed=25.2s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=29 progress=84% iterations_per_second=1414 elapsed=35.4s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=44 progress=84% iterations_per_second=548 elapsed=47.1s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=60 progress=84% iterations_per_second=1481 elapsed=57.7s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=75 progress=84% iterations_per_second=4023 elapsed=68.0s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=97 progress=84% iterations_per_second=4852 elapsed=78.3s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=117 progress=84% iterations_per_second=4446 elapsed=88.5s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=128 progress=84% iterations_per_second=872 elapsed=99.2s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=137 progress=84% iterations_per_second=511 elapsed=111.1s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=141 progress=84% iterations_per_second=309 elapsed=123.9s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=145 progress=84% iterations_per_second=270 elapsed=137.0s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=148 progress=84% iterations_per_second=224 elapsed=147.5s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=159 progress=84% iterations_per_second=1827 elapsed=157.7s
+  phase 9/21 "ROUTE_SIGNALS_6" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=effortCleanupSolver steps=164 progress=89% iterations_per_second=208 elapsed=172.0s
+  phase 9/21 "ROUTE_SIGNALS_6" done: routed_traces=179, jumpers=0, errors=0, elapsed=173.6s
+Wrote debug artifact: dist/autorouter-debug/phase-8-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Autorouting <board#1731 /> phase 10/21 "ROUTE_SIGNALS_7" start: connections=6, obstacles=521, previous_traces=179, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, effort=5x, cache=miss, cache_id=8efdbc2c/98057973
+  connections: net.FUSE_UVLO, net.FUSE_OVP, net.FUSE_MODE, net.FUSE_ILIM, net.FUSE_SLEW, net.HOST_POR_OK
+  phase 10/21 "ROUTE_SIGNALS_7" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=1121 elapsed=983ms
+  phase 10/21 "ROUTE_SIGNALS_7" error after 24.1s: CK ran out of iterations (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
 Async effect error in PcbTraceRender "autorouting":
-AutorouterError: No path for 21 (source_net_5_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+AutorouterError: CK ran out of iterations (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
     at runThreadedSolver (/workspace/usb-c-pd-peristaltic-pump/node_modules/@tscircuit/core/dist/index.js:171924:20)
-Wrote debug artifact: debug/a1-testen-escape/board.meta.json
+Wrote debug artifact: dist/autorouter-debug/board.meta.json
 Circuit JSON written to dist/index/circuit.json
 Schematic sheet "RP2040, QSPI and clock" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
 The "F" prefix is being used with a <chip />, try using it with a <fuse />
@@ -63,53 +147,120 @@ All pins on U_POWER_GOOD are underspecified (no pinAttributes set)
 D_REGEN has no pin with requires_power=true
 D_REGEN has no pin with requires_ground=true
 All pins on D_REGEN are underspecified (no pinAttributes set)
+R_FUSE_OV_TOP may not have availability from jlcpcb (C22795).
 R_DP may not have availability from jlcpcb (C25190).
 R_DM may not have availability from jlcpcb (C25190).
-R_FUSE_OV_TOP may not have availability from jlcpcb (C22795).
+R_PD_SENSE may not have availability from jlcpcb (C4410).
+R_PD_VDD may not have availability from jlcpcb (C4410).
+R_VREF_TOP may not have availability from jlcpcb (C22790).
+J_SWD may not have availability from jlcpcb (C124376).
 R_FB_BOTTOM may not have availability from jlcpcb (C23260).
-C_LDO_IN may not have availability from jlcpcb (C15849).
-C_LDO_OUT may not have availability from jlcpcb (C15849).
-C_VREG_IN may not have availability from jlcpcb (C15849).
-C_VREG_OUT may not have availability from jlcpcb (C15849).
-C_PD_IN may not have availability from jlcpcb (C15849).
-C_PD_1V2 may not have availability from jlcpcb (C15849).
-chip "U_MCU": the courtyard has 3.32 mm² less area than the RP2040 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+C_FLASH may not have availability from jlcpcb (C541464).
+C_IO1 may not have availability from jlcpcb (C541464).
 pushbutton "SW_RESET": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
-pushbutton "SW_BOOT": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
-chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
-chip "U_PD": the courtyard could not be checked because numbered pad positions do not match the STUSB4500QTR reference footprint. Check the selected package and pin layout.
 chip "U_FLASH": the courtyard could not be checked because numbered pad positions do not match the W25Q16JVSSIQ reference footprint. Check the selected package and pin layout.
-capacitor "C_IO22": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
-capacitor "C_DVDD23": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
-capacitor "C_BUCK_HF": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
-capacitor "C_ADC": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+capacitor "C_ADC" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_IO1" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_DVDD23" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_IO10" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_FLASH" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+capacitor "C_USB" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+resistor "R_CC1": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C23186 reference footprint. Check the selected package and pin layout.
+Datasheet information for chip "D_REGEN" could not be fetched: Datasheet lookup failed (500) for smbj13a. Pin attributes may not be populated.
 Datasheet information for chip "U_CONTRACT" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
 Datasheet information for chip "U_ATTACH" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
 Datasheet information for chip "U_POWER_GOOD" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
-Datasheet information for chip "U_ADC_ISOLATION" could not be fetched: Datasheet lookup failed (500) for tmux1511pwr. Pin attributes may not be populated.
-… 84 more source_component_availability_warning not shown
+.U_PD > .pin7 to net.PD_SCL has a 13.91 mm segment on bottom at 50.00°, 5.00° from the nearest allowed direction (45°). Prefer a multiple of 45° for segments longer than 5 mm (tolerance 4°).
+.U_PD > .pin7 to net.PD_SCL has a 7.45 mm segment on bottom at 14.64°, 14.64° from the nearest allowed direction (0°). Prefer a multiple of 45° for segments longer than 5 mm (tolerance 4°).
+Copper pour for GND has an isolated island on inner1 near (-19.77 mm, -21.68 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on inner1 near (-19.69 mm, -20.54 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on inner1 near (-10.23 mm, -12.03 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on inner1 near (18.64 mm, -3.73 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on inner1 near (6.31 mm, -2.67 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on inner1 near (5.53 mm, 6.13 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on top near (0.23 mm, 13.48 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on top near (0.43 mm, 14.18 mm) with no physical connection to a same-net pad or via
+Copper pour for GND has an isolated island on top near (5.69 mm, 13.81 mm) with no physical connection to a same-net pad or via
+… 86 more source_component_availability_warning not shown
 … 90 more supplier_footprint_mismatch_warning not shown
-No path for 21 (source_net_5_mst21) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+CK ran out of iterations (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+Port [SW_RESET.pin2] is not connected to net [GND] by a PCB trace.
 Port [R_FB_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.
+Port [J_DATA.EH1] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH2] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH3] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH4] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.GND1] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.GND2] is not connected to net [GND] by a PCB trace.
 Port [J_DATA.VBUS1] is not connected to net [HOST_5V] by a PCB trace.
 Port [J_DATA.VBUS2] is not connected to net [HOST_5V] by a PCB trace.
-Port [J_DATA.VBUS3] is not connected to net [HOST_5V] by a PCB trace.
-Port [J_DATA.VBUS4] is not connected to net [HOST_5V] by a PCB trace.
-Port [J_DATA.CC2] is not connected to net [DATA_CC2] by a PCB trace.
-Port [J_DATA.CC1] is not connected to net [DATA_CC1] by a PCB trace.
-Port [J_DATA.DP2] is not connected to net [USB_DP] by a PCB trace.
-Port [J_DATA.DP1] is not connected to net [USB_DP] by a PCB trace.
-Port [J_DATA.DN1] is not connected to net [USB_DM] by a PCB trace.
-Trace [.R_FB_BOTTOM > .pin2 to net.GND] has dangling endpoint at (-8.75, -6.20)
-… 281 more pcb_port_not_connected_error not shown
-293 error(s), all written to dist/index/errors.json:
-  291  pcb_port_not_connected_error
+PCB trace is 27.09mm long, exceeding the 2.1mm maximum
+PCB trace .SW_STOP > .pin1 to net.STOP_N is too close to .U_DRV > .pin2 to net.PWM_REVERSE (gap: 0.137mm)
+PCB trace .R_PD_SCL > .pin1 to net.PD_PROG_VIO is too close to .R_PD_VDD > .pin2 to net.PD_VDD (gap: 0.036mm)
+PCB trace .R_CS > .pin1 to net.HOST_3V3 is too close to .R_CS > .pin2 to net.QSPI_CS (gap: 0.066mm)
+PCB trace .U_BUCK > .pin8 to net.BUCK_SW is too close to .R_PD_SAFE > .pin1 to net.PD_QUALIFIED (gap: 0.112mm)
+PCB trace .J_PD_PROG > .pin4 to net.PD_PROG_VIO is too close to .R_PD_VDD > .pin2 to net.PD_VDD (gap: 0.065mm)
+PCB trace .R_CS > .pin2 to net.QSPI_CS overlaps with pcb_via "unnamed via" (accidental contact)
+PCB trace .U_PD > .pin7 to net.PD_SCL is too close to .U_MCU > .pin28 to net.STOP_N (gap: 0.120mm)
+PCB trace .U_MCU > .pin37 to net.STATUS_LED_GPIO is too close to .U_MCU > .pin27 to net.ENABLE_REQUEST (gap: 0.131mm)
+PCB trace .U_MCU > .pin17 to net.PWM_FORWARD overlaps with pcb_via "unnamed via" (accidental contact)
+PCB trace .U_MCU > .pin17 to net.PWM_FORWARD overlaps with pcb_smtpad "U_MCU.GND" (accidental contact)
+Pad R_DM.pin1 and trace .U_FLASH > .pin7 to net.QSPI_D3 are too close (clearance: 0.092mm, minimum: 0.15mm)
+Pad C_PD_IN.pin2 and trace .U_PD > .pin7 to net.PD_SCL are too close (clearance: 0.056mm, minimum: 0.15mm)
+Pad U_MCU.GPIO13 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.104mm, minimum: 0.15mm)
+Pad C_DVDD50.pin1 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.132mm, minimum: 0.15mm)
+Pad C_DVDD50.pin2 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.078mm, minimum: 0.15mm)
+Via unnamed via and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.014mm, minimum: 0.15mm)
+Via unnamed via and trace U_MCU.pin22 to V_MCU_IO22.top are too close (clearance: 0.128mm, minimum: 0.15mm)
+Via unnamed via and trace .R_ATTACH_LED > .pin2 to net.ATTACH_LED are too close (clearance: 0.14mm, minimum: 0.15mm)
+Via unnamed via and trace .R_PD_SAFE > .pin1 to net.PD_QUALIFIED are too close (clearance: 0.001mm, minimum: 0.15mm)
+Via unnamed via and trace .U_MCU > .pin30 to net.PD_QUALIFIED are too close (clearance: 0.127mm, minimum: 0.15mm)
+Via unnamed via and trace .U_MCU > .pin30 to net.PD_QUALIFIED are too close (clearance: 0.119mm, minimum: 0.15mm)
+Via unnamed via and trace .U_FLASH > .pin6 to net.QSPI_CLK are too close (clearance: 0.115mm, minimum: 0.15mm)
+Via unnamed via and trace .U_MCU > .pin39 to net.VOLTAGE_ADC are too close (clearance: 0.008mm, minimum: 0.15mm)
+Via unnamed via and trace .U_ADC_ISOLATION > .pin14 to net.HOST_3V3 are too close (clearance: 0.104mm, minimum: 0.15mm)
+Via unnamed via and trace .U_DRV > .pin3 to net.DRV_SLEEP are too close (clearance: 0.059mm, minimum: 0.15mm)
+Via unnamed via and pad U_LDO.NC are too close (clearance: 0mm, minimum: 0.15mm)
+Via unnamed via and pad R_DM.pin1 are too close (clearance: 0.103mm, minimum: 0.15mm)
+Via unnamed via and pad U_FLASH.CS are too close (clearance: 0.086mm, minimum: 0.15mm)
+Via unnamed via and pad U_ATTACH.pin2 are too close (clearance: 0mm, minimum: 0.15mm)
+Via unnamed via and pad J_PD_PROG.SCL are too close (clearance: 0.065mm, minimum: 0.15mm)
+Via unnamed via and pad U_CONTRACT.pin2 are too close (clearance: 0.005mm, minimum: 0.15mm)
+Via unnamed via and pad R_PD_SDA.pin2 are too close (clearance: 0.13mm, minimum: 0.15mm)
+Via unnamed via and pad C_DVDD50.pin2 are too close (clearance: 0.058mm, minimum: 0.15mm)
+Via unnamed via and pad U_MCU.GND are too close (clearance: 0.103mm, minimum: 0.15mm)
+Via unnamed via and pad C_DVDD50.pin1 are too close (clearance: 0.045mm, minimum: 0.15mm)
+Vias unnamed via and unnamed via from different nets are too close together (gap: 0.113mm)
+Vias unnamed via and unnamed via from different nets are too close together (gap: 0.137mm)
+Vias unnamed via and unnamed via from different nets are too close together (gap: 0.083mm)
+Vias unnamed via and unnamed via from different nets are too close together (gap: 0.131mm)
+Via unnamed via violates copper-to-board-edge clearance (measured 0.200mm, required 0.300mm)
+Via hole at (-18.17mm, -19.14mm) overlaps SMD pad U_ATTACH.pin2 at (-17.00mm, -18.73mm)
+Via hole at (-7.29mm, 6.38mm) overlaps SMD pad C_BUCK_VCC.pin2 at (-6.83mm, 6.00mm)
+… 191 more pcb_port_not_connected_error not shown
+… 9 more pcb_trace_error not shown
+… 3 more pcb_via_trace_clearance_error not shown
+… 6 more pcb_pad_pad_clearance_error not shown
+263 error(s), all written to dist/index/errors.json:
+  201  pcb_port_not_connected_error
+   19  pcb_trace_error
+   16  pcb_pad_pad_clearance_error
+   13  pcb_via_trace_clearance_error
+    5  pcb_pad_trace_clearance_error
+    4  pcb_via_clearance_error
+    3  pcb_placement_error
     1  pcb_autorouting_error
-    1  pcb_trace_error
+    1  pcb_trace_too_long_error
+Generating preview images...
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic PNG...
+[index] Written schematic.png
 
 Build complete
   Circuits  0 passed 1 failed
-  Options   autorouter-debug, autorouter-timeout, autorouter-dump-srj
+  Options   pcb-png, schematic-png, autorouter-debug, autorouter-timeout
   Output    dist
 
 ⚠ Build completed with errors

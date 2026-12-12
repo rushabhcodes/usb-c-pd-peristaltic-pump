@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-12-12T17:54:22.617Z",
+  "sources": {
+    "stackup": "https://jlcpcb.com/impedance",
+    "calculator": "https://jlcpcb.com/pcb-impedance-calculator",
+    "calculation_endpoint": "https://jlcpcb.com/api/jlcTools/impedance/calc"
+  },
+  "stackup": "JLC04161H-7628",
+  "stackup_nominal_mm": {
+    "board": 1.6,
+    "L1_copper": 0.035,
+    "L1_to_L2_dielectric": 0.2104,
+    "L2_copper": 0.0152,
+    "core_dielectric": 1.065,
+    "L3_copper": 0.0152,
+    "L3_to_L4_dielectric": 0.2104,
+    "L4_copper": 0.035
+  },
+  "dielectric_constants": {
+    "7628": 4.4,
+    "core": 4.6,
+    "solder_mask": 3.8
+  },
+  "geometry_mm": {
+    "width": 0.27,
+    "gap": 0.15,
+    "centre_spacing": 0.42
+  },
+  "calculator_parameter_units": "mil except relative dielectric constants",
+  "calculator_parameters": {
+    "dCalculateMode": 3,
+    "H1": 8.283464566929135,
+    "Er1": 4.4,
+    "W1": 10.62992125984252,
+    "W2": 10.12992125984252,
+    "S1": 5.905511811023622,
+    "T1": 1.6,
+    "C1": 1,
+    "C2": 0.6,
+    "C3": 1,
+    "CEr": 3.8,
+    "isLinkComputingMode": false,
+    "W2LinkW1Incr": 0.5
+  },
+  "calculator_model": "DiffEdgeCoupledCoatedMicrostrip1B",
+  "calculator_response": {
+    "impedance_calc_error_msg": "",
+    "impedance_calc_mark": "DiffEdgeCoupledCoatedMicrostrip1B",
+    "impedance_calc_result": {
+      "dCer": 0,
+      "dDelay": 5758.77054297,
+      "dErEff": 2.98058201483,
+      "dImpedance": 86.0822097461,
+      "dInductance": 0,
+      "dResultValid": 1
+    },
+    "impedance_calc_status": 0,
+    "impedance_calc_time": 63
+  },
+  "design_target_ohms": 90,
+  "design_tolerance_percent": 10,
+  "status": "Manufacturer model is within the 81-99 ohm design interval. Not a measurement, coupon acceptance, or manufacturing release.",
+  "parameter_notes": [
+    "The current public calculator configuration uses T1=1.6 mil for finished outer copper over 0.5 oz base, a 0.5 mil top-width reduction, and mask C1/C3=1.0 mil, C2=0.6 mil. These differ from the simplified nominal 35 um copper / 1.2 mil mask stackup page; the calculation uses the calculator settings.",
+    "No top coplanar pour is present near the long pair. L2 is GND. Final routed Gerbers must retain the reference and pass DRC.",
+    "Both USB-C orientations use the same D+/D- nets. The 8 mm copper-skew screening budget includes two barrel lengths on the longer D+ stub. This is 12 Mbit/s full-speed only."
+  ],
+  "source_document_sha256": "0fbf4eac30a8be4a201432a29b7a653fa788bb3cded9cb12048238ea5844066f"
+}

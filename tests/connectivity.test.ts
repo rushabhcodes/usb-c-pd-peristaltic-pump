@@ -119,7 +119,9 @@ describe('electrical review invariants (not a fabrication approval)', () => {
         if(!via) throw new Error(`Missing physical via ${p.source_port_id}`)
         expect(via.outer_diameter).toBeGreaterThan(via.hole_diameter)
         for(const layer of pcbPort.layers) expect(via.layers).toContain(layer)
-        expect(manualVia.source_net_id).toBe(netId('GND'))
+        expect(of('source_net').some(n=>n.source_net_id===manualVia.source_net_id)).toBe(true)
+        expect(root(p.source_port_id)).toBe(root(manualVia.source_net_id))
+        expect(via.source_net_id).toBe(manualVia.source_net_id)
       } else {
         const pads = [...of('pcb_smtpad'),...of('pcb_plated_hole')].filter(x => x.pcb_port_id === pcbPort?.pcb_port_id)
         expect(pads.length,`${p.name} has no copper pad`).toBeGreaterThan(0)

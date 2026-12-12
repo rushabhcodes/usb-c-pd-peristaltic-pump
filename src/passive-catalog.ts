@@ -75,6 +75,8 @@ export const resistorCatalog: Record<string,{mpn:string,lcsc:string}> = {
   }
 }
 export const capacitorCatalog: Record<string,{mpn:string,lcsc:string}> = {
+  "1uF:0402": { "mpn":"GRM155R61A105KE15D", "lcsc":"C76999" },
+  "100nF:0402": { "mpn":"CC0402JRX7R7BB104", "lcsc":"C541464" },
   "100nF:0603": {
     "mpn": "CC0603KRX7R9BB104",
     "lcsc": "C14663"

@@ -1,22 +1,43 @@
 bun test v1.4.5 (a7733435c)
 
 tests/plane-via.test.ts:
-(pass) native router crosses a reserved inner plane with a legal through via [8864.39ms]
+(pass) native router crosses a reserved inner plane with a legal through via [29045.94ms]
 
 tests/quote-inner-plane.test.ts:
-(pass) offline quote accepts a native inner copper plane [9131.28ms]
+(pass) offline quote accepts a native inner copper plane [20666.22ms]
+
+tests/usb-layout.test.ts:
+43 |   // The pour can fracture into several regions during final clearance clipping.
+44 |   // Require one connected region to cover BOTH complete main traces.
+45 |   const continuous=planes.some(p=>samples.every(({x,y})=>
+46 |     inside(x,y,p.brep_shape.outer_ring.vertices) &&
+47 |     !p.brep_shape.inner_rings.some((r:any)=>inside(x,y,r.vertices))))
+48 |   expect(continuous,'USB pair crosses a void or disconnected L2 region').toBe(true)
+                                                                              ^
+error: USB pair crosses a void or disconnected L2 region
+
+Expected: true
+Received: false
+
+      at <anonymous> (/workspace/usb-c-pd-peristaltic-pump/tests/usb-layout.test.ts:48:74)
+(fail) the exported L2 ground copper covers the long USB trace widths [109.53ms]
+(pass) USB long pair stays on L1 with 0.15 mm coupled gap and bounded skew [316.22ms]
+(pass) flash bypass exposed copper gap is below 1 mm [9.92ms]
 
 tests/connectivity.test.ts:
-(pass) electrical review invariants (not a fabrication approval) > review JSON and source provenance are fresh [4.51ms]
-(pass) electrical review invariants (not a fabrication approval) > PD and host connector VBUS are separate domains in both cable orientations [359.22ms]
-(pass) electrical review invariants (not a fabrication approval) > RP2040 power, core regulator, TESTEN and QSPI match manufacturer pin numbers [244.32ms]
-(pass) electrical review invariants (not a fabrication approval) > PD dead-battery connections have no parallel discrete Rd resistors [183.17ms]
-(pass) electrical review invariants (not a fabrication approval) > A1 switched power requires both contract and attachment, with local UV/OV/current protection [542.16ms]
-(pass) electrical review invariants (not a fabrication approval) > hardware STOP/fault/POR clear a rearm latch independently of firmware [607.08ms]
-(pass) electrical review invariants (not a fabrication approval) > both ADC channels cross a powered-off protected switch with grounded unused channels [718.00ms]
-(pass) electrical review invariants (not a fabrication approval) > every connected source pin has real copper, including exposed pads and explicit vias [115.70ms]
+(pass) electrical review invariants (not a fabrication approval) > review JSON and source provenance are fresh [15.11ms]
+(pass) electrical review invariants (not a fabrication approval) > PD and host connector VBUS are separate domains in both cable orientations [269.09ms]
+(pass) electrical review invariants (not a fabrication approval) > RP2040 power, core regulator, TESTEN and QSPI match manufacturer pin numbers [312.27ms]
+(pass) electrical review invariants (not a fabrication approval) > PD dead-battery connections have no parallel discrete Rd resistors [271.64ms]
+(pass) electrical review invariants (not a fabrication approval) > A1 switched power requires both contract and attachment, with local UV/OV/current protection [825.41ms]
+(pass) electrical review invariants (not a fabrication approval) > hardware STOP/fault/POR clear a rearm latch independently of firmware [1732.52ms]
+(pass) electrical review invariants (not a fabrication approval) > both ADC channels cross a powered-off protected switch with grounded unused channels [1267.14ms]
+(pass) electrical review invariants (not a fabrication approval) > every connected source pin has real copper, including exposed pads and explicit vias [128.20ms]
 
- 10 pass
- 0 fail
- 1037 expect() calls
-Ran 10 tests across 3 files. [20.82s]
+tests/mcu-layout.test.ts:
+(pass) RP2040 bypass paths have one explicit barrel and bounded conductor length [18.55ms]
+
+ 13 pass
+ 1 fail
+ 1770 expect() calls
+Ran 14 tests across 5 files. [55.51s]

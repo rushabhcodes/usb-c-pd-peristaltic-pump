@@ -18,7 +18,7 @@ export function Protection() {
   return <>
     <A_0466002_NRHF name="F_INPUT" pcbX={-15.7} pcbY={-25.1} schX={-10} schY={8} schRotation={90} pcbRotation={90}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'PD_CONNECTOR',pin2:'PD_RAW'})} />
-    <SMBJ24A_13_F name="D_INPUT" pcbX={-21} pcbY={-26} schX={-7} schY={5}
+    <SMBJ24A_13_F name="D_INPUT" pcbX={-20.7} pcbY={-26} schX={-7} schY={5}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'PD_RAW',pin2:'GND'})} />
     <R name="R_PD_VDD" value="1k" footprint="1206" a="PD_RAW" b="PD_VDD" pcbX={-16} pcbY={-14} schX={-12} schY={-8} sheet="PD" pcbRotation={180} />
     <BZT52C22 name="D_PD_VDD" pcbX={-12.5} pcbY={-15} schX={-8} schY={-8}
@@ -54,7 +54,7 @@ export function Protection() {
     {/* The buck PG pin shunts the LED while power is bad. It lights only with
         VCC alive AND output in its UV/OV window. No PD voltage reaches the MCU. */}
     <R name="R_POWER_LED" value="1.5k" a="BUCK_VCC" b="BUCK_PG" pcbX={-20} pcbY={19} schX={12} schY={-2} sheet="PROTECT" />
-    <LTV_817S_TA1_C name="U_POWER_GOOD" pcbX={-22} pcbY={20} schX={12} schY={-6}
+    <LTV_817S_TA1_C name="U_POWER_GOOD" pcbX={-21.7} pcbY={20} schX={12} schY={-6}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'BUCK_PG',pin2:'GND',pin4:'HOST_3V3',pin3:'PD_QUALIFIED'})} />
     <SMBJ13A name="D_REGEN" pcbX={-14.2} pcbY={27.3} schX={10} schY={6}
       schSheetName="SAFETY" schSectionName="SAFETYSection" connections={pins({pin1:'MOTOR_12V',pin2:'GND'})} />
@@ -93,7 +93,7 @@ export function ProtectedAdc() {
     <C name="C_CURRENT_FILTER" value="10nF" a="IPROPI_DIV" pcbX={22} pcbY={-24} schX={-2} schY={1} sheet="ADC" />
     <R name="R_VOLTAGE_TOP" value="150k" a="MOTOR_12V" b="VM_DIV" pcbX={26} pcbY={-20} schX={-5} schY={3} sheet="ADC" pcbRotation={180} />
     <R name="R_VOLTAGE_BOTTOM" value="10k" a="VM_DIV" pcbX={26} pcbY={-22} schX={-5} schY={0} sheet="ADC" />
-    <C name="C_VOLTAGE_FILTER" value="10nF" a="VM_DIV" pcbX={26} pcbY={-24} schX={-8} schY={0} sheet="ADC" />
+    <C name="C_VOLTAGE_FILTER" value="10nF" a="VM_DIV" pcbX={26} pcbY={-23.4} schX={-8} schY={0} sheet="ADC" />
     <R name="R_VM_ADC_OFF" value="100k" a="VOLTAGE_ADC" pcbX={20} pcbY={-15} schX={5} schY={-4} sheet="ADC" />
   </>
 }

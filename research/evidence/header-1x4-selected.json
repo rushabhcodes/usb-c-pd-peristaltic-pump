@@ -1,0 +1,115 @@
+{
+  "query": "1x4 2.54 pin header",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 124378,
+      "mfr": "B-2100S04P-A110",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x4P 2.54mm 2.54mm 3A 3mm 4P 6mm Black Brass Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 71550,
+      "price": 0.0564
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 492403,
+      "mfr": "PZ254V-11-04P",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x4P 2.54mm 2.5mm 250V 3A 3mm 4P 6mm Black Brass Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 66178,
+      "price": 0.0284
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54876669,
+      "mfr": "PZ2.54-1x4PZZ-L11.5",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x4P 2.54mm 2.54mm 2.5mm 250V 3A 3mm 4P 6mm Black Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 30723,
+      "price": 0.0327
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 51940130,
+      "mfr": "XY-SM04B-SRSS-TB",
+      "package": "SMD,P=1mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 1A 1mm 1x4P 4 4P 50V Brass LCP Surface Mount, Right Angle Tin UL94V-0 SMD,P=1mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 14208,
+      "price": 0.0394
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 429959,
+      "mfr": "12251140CNG0S115001",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x40P 2.54mm 2.5mm 3A 3mm 40P 6mm Black Brass Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 11680,
+      "price": 0.19
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 152150,
+      "mfr": "Z-21104110021001",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+105℃ 1 1x4P 2.54mm 2.5mm 250V 3A 3mm 4P 6mm Black Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 6246,
+      "price": 0.0333
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54563270,
+      "mfr": "SH-PH2.0-4PZZ",
+      "package": "插件,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "插件,P=2mm Wire To Board Connector ROHS",
+      "stock": 5683,
+      "price": 0.0164
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2895846,
+      "mfr": "PZ254V-11-40P",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x40P 2.54mm 2.5mm 250V 3A 3mm 40P 6mm Black Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 3571,
+      "price": 0.2317
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 52037352,
+      "mfr": "0.8-4PWT",
+      "package": "SMD,P=0.8mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 0.8mm 1 1.85mm 1x4P 2.7mm 30V 4 4P 5.4mm 500mA Auxiliary Solder Pin Beige Brass LCP Surface Mount, Right Angle Tin UL94V-0 SMD,P=0.8mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 3275,
+      "price": 0.1102
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 180218,
+      "mfr": "77311-462K04LF",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+125℃ 1 13.5mm 1x4P 2.54mm 2.54mm 3.05mm 3A 4P Black Phosphor bronze Pin Header Through Hole Tin 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 2777,
+      "price": 0.3731
+    }
+  ]
+}

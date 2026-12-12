@@ -1,2 +1,14 @@
-No PCB style issues detected in pump-controller.circuit.json
+Detected 6 PCB style issues in pump-controller.circuit.json
+PcbTraceSegmentOddAngle: source_net_20_mst1_0 run 61 → 93 on bottom is 13.914 mm long (threshold 5 mm) and at 50.000°; nearest allowed direction 45° (deviation 5.000°, tolerance 4°)
+  Trace source_net_20_mst1_0, layer bottom, circuit JSON index 5668, route 61 -> 93
+PcbTraceSegmentOddAngle: source_net_20_mst1_0 run 97 → 128 on bottom is 7.447 mm long (threshold 5 mm) and at 14.644°; nearest allowed direction 0° (deviation 14.644°, tolerance 4°, approximation allowance 0.140°)
+  Trace source_net_20_mst1_0, layer bottom, circuit JSON index 5668, route 97 -> 128
+PcbTraceStaircase: source_net_5_mst4_0 route 17 → 25 on top has 6 alternating staircase bends over 3.254 mm
+  Trace source_net_5_mst4_0, layer top, circuit JSON index 5628, route 17 -> 25
+PcbTraceStaircase: source_net_20_mst1_0 route 172 → 197 on bottom has 11 alternating staircase bends over 2.586 mm
+  Trace source_net_20_mst1_0, layer bottom, circuit JSON index 5668, route 172 -> 197
+PcbTraceStaircase: source_net_51_mst1_0 route 131 → 146 on top has 13 alternating staircase bends over 5.918 mm
+  Trace source_net_51_mst1_0, layer top, circuit JSON index 5682, route 131 -> 146
+PcbTraceStaircase: source_net_50_mst2_0 route 63 → 98 on top has 17 alternating staircase bends over 3.634 mm
+  Trace source_net_50_mst2_0, layer top, circuit JSON index 5684, route 63 -> 98
 PCB style overview written to /workspace/usb-c-pd-peristaltic-pump/checks/check-pcb-style/pcb.svg

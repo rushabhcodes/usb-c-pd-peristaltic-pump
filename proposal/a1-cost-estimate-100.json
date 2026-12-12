@@ -15,18 +15,22 @@
     "thicknessMm": 1.6,
     "material": "fr4",
     "stiffenerCount": 0,
-    "viaCount": 105,
+    "viaCount": 226,
     "smallestVia": {
-      "holeDiameterMm": 0.3,
-      "padDiameterMm": 0.6
+      "holeDiameterMm": 0.2,
+      "padDiameterMm": 0.5
     },
     "viaSizes": [
+      {
+        "holeDiameterMm": 0.2,
+        "padDiameterMm": 0.5
+      },
       {
         "holeDiameterMm": 0.3,
         "padDiameterMm": 0.6
       }
     ],
-    "holeCount": 130,
+    "holeCount": 251,
     "minTraceWidthMm": 0.2,
     "sidesWithComponents": [
       "top",
@@ -55,22 +59,22 @@
       {
         "key": "assembly",
         "label": "Assembly, Standard PCBA",
-        "total": 331.83,
-        "lowTotal": 233.83,
-        "highTotal": 331.83,
-        "perBoard": 3.32,
+        "total": 334.89,
+        "lowTotal": 236.89,
+        "highTotal": 334.89,
+        "perBoard": 3.35,
         "perBoardUnit": "assembled_board",
         "note": "Economic PCBA is not available: Economic PCBA assembles one side only and this board has parts on both sides; Economic PCBA is offered up to 50 assembled boards, not 100"
       },
       {
         "key": "parts",
         "label": "Parts",
-        "total": 1213.3,
-        "lowTotal": 1089.03,
-        "highTotal": 1334.63,
-        "perBoard": 12.13,
+        "total": 1214.2,
+        "lowTotal": 1089.7,
+        "highTotal": 1335.62,
+        "perBoard": 12.14,
         "perBoardUnit": "assembled_board",
-        "note": "Parts for 100 boards (51 unique)"
+        "note": "Parts for 100 boards (53 unique)"
       },
       {
         "key": "shipping",
@@ -85,10 +89,10 @@
       {
         "key": "import_taxes",
         "label": "Import duties and taxes (35% of merchandise)",
-        "total": 567.29,
-        "lowTotal": 487.07,
-        "highTotal": 613.4,
-        "perBoard": 5.67,
+        "total": 568.68,
+        "lowTotal": 488.38,
+        "highTotal": 614.81,
+        "perBoard": 5.69,
         "perBoardUnit": "assembled_board"
       },
       {
@@ -103,9 +107,9 @@
       {
         "key": "sales_tax",
         "label": "Sales tax (8.625% of merchandise)",
-        "total": 139.8,
-        "lowTotal": 120.03,
-        "highTotal": 151.16,
+        "total": 140.14,
+        "lowTotal": 120.35,
+        "highTotal": 151.51,
         "perBoard": 1.4,
         "perBoardUnit": "assembled_board"
       }
@@ -113,10 +117,10 @@
     "grandTotal": {
       "key": "grand_total",
       "label": "Grand total",
-      "total": 2747.49,
-      "lowTotal": 2294.68,
-      "highTotal": 3101.51,
-      "perBoard": 27.47,
+      "total": 2753.18,
+      "lowTotal": 2300.04,
+      "highTotal": 3107.32,
+      "perBoard": 27.53,
       "perBoardUnit": "assembled_board"
     }
   },
@@ -193,10 +197,10 @@
         {
           "category": "assembly",
           "key": "feeder_loading",
-          "label": "Parts loading (48 unique parts)",
-          "cost": 73.44,
-          "lowCost": 73.44,
-          "highCost": 73.44,
+          "label": "Parts loading (50 unique parts)",
+          "cost": 76.5,
+          "lowCost": 76.5,
+          "highCost": 76.5,
           "confidence": "published"
         },
         {
@@ -248,22 +252,22 @@
         {
           "category": "components",
           "key": "components",
-          "label": "Parts for 100 boards (51 unique)",
-          "cost": 1213.3,
-          "lowCost": 1089.03,
-          "highCost": 1334.63,
+          "label": "Parts for 100 boards (53 unique)",
+          "cost": 1214.2,
+          "lowCost": 1089.7,
+          "highCost": 1335.62,
           "confidence": "calibrated",
-          "note": "Estimated spares for 31 of 51 part types"
+          "note": "Estimated spares for 33 of 53 part types"
         }
       ],
-      "total": 1545.13,
-      "lowTotal": 1322.86,
-      "highTotal": 1666.46,
-      "perBoard": 15.45,
+      "total": 1549.09,
+      "lowTotal": 1326.59,
+      "highTotal": 1670.51,
+      "perBoard": 15.49,
       "warnings": []
     }
   ],
-  "assemblyTotal": 1545.13,
+  "assemblyTotal": 1549.09,
   "lineItems": [
     {
       "category": "fabrication",
@@ -314,10 +318,10 @@
     {
       "category": "assembly",
       "key": "feeder_loading",
-      "label": "Parts loading (48 unique parts)",
-      "cost": 73.44,
-      "lowCost": 73.44,
-      "highCost": 73.44,
+      "label": "Parts loading (50 unique parts)",
+      "cost": 76.5,
+      "lowCost": 76.5,
+      "highCost": 76.5,
       "confidence": "published"
     },
     {
@@ -369,12 +373,12 @@
     {
       "category": "components",
       "key": "components",
-      "label": "Parts for 100 boards (51 unique)",
-      "cost": 1213.3,
-      "lowCost": 1089.03,
-      "highCost": 1334.63,
+      "label": "Parts for 100 boards (53 unique)",
+      "cost": 1214.2,
+      "lowCost": 1089.7,
+      "highCost": 1335.62,
       "confidence": "calibrated",
-      "note": "Estimated spares for 31 of 51 part types"
+      "note": "Estimated spares for 33 of 53 part types"
     }
   ],
   "bom": [
@@ -530,17 +534,6 @@
     {
       "designators": [
         "C_ESD",
-        "C_FLASH",
-        "C_IO1",
-        "C_IO10",
-        "C_IO22",
-        "C_IO33",
-        "C_IO42",
-        "C_ADC",
-        "C_USB",
-        "C_IO49",
-        "C_DVDD23",
-        "C_DVDD50",
         "C_BUCK_HF",
         "C_BOOT",
         "C_DRV_VCP",
@@ -553,7 +546,7 @@
         "C_ARM_LATCH",
         "C_ADC_ISOLATION"
       ],
-      "quantity": 23,
+      "quantity": 12,
       "comment": "CC0603KRX7R9BB104",
       "requestedJlcPartNumber": "C14663",
       "part": {
@@ -701,14 +694,12 @@
       "designators": [
         "C_LDO_IN",
         "C_LDO_OUT",
-        "C_VREG_IN",
-        "C_VREG_OUT",
         "C_PD_IN",
         "C_PD_1V2",
         "C_PD_2V7",
         "C_BUCK_VCC"
       ],
-      "quantity": 8,
+      "quantity": 6,
       "comment": "CL10A105KB8NNNC",
       "requestedJlcPartNumber": "C15849",
       "part": {
@@ -848,6 +839,65 @@
       "matchMethod": "jlc_part_number",
       "footprintJoints": {
         "smt": 8,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_FLASH",
+        "C_IO1",
+        "C_IO10",
+        "C_IO22",
+        "C_IO33",
+        "C_IO42",
+        "C_IO49",
+        "C_USB",
+        "C_ADC",
+        "C_DVDD23",
+        "C_DVDD50"
+      ],
+      "quantity": 11,
+      "comment": "CC0402JRX7R7BB104",
+      "requestedJlcPartNumber": "C541464",
+      "part": {
+        "lcsc": "C541464",
+        "mfr": "CC0402JRX7R7BB104",
+        "package": "0402",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0081,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0081
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0063
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0054
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0045
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.004
+          },
+          {
+            "fromQuantity": 100000,
+            "unitPrice": 0.0037
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
         "throughHole": 0
       }
     },
@@ -1069,43 +1119,93 @@
     },
     {
       "designators": [
-        "J_SWD"
+        "C_VREG_IN",
+        "C_VREG_OUT"
       ],
-      "quantity": 1,
-      "comment": "C2937625",
-      "requestedJlcPartNumber": "C2937625",
+      "quantity": 2,
+      "comment": "GRM155R61A105KE15D",
+      "requestedJlcPartNumber": "C76999",
       "part": {
-        "lcsc": "C2937625",
-        "mfr": "PZ254V-11-03P",
-        "package": "插件,P=2.54mm",
+        "lcsc": "C76999",
+        "mfr": "GRM155R61A105KE15D",
+        "package": "0402",
         "isBasic": false,
         "isPreferred": false,
-        "unitPrice": 0.02,
+        "unitPrice": 0.0146,
         "stock": null,
         "priceTiers": [
           {
             "fromQuantity": 1,
-            "unitPrice": 0.02
+            "unitPrice": 0.0146
           },
           {
-            "fromQuantity": 200,
-            "unitPrice": 0.0155
+            "fromQuantity": 500,
+            "unitPrice": 0.0118
           },
           {
-            "fromQuantity": 600,
-            "unitPrice": 0.0135
-          },
-          {
-            "fromQuantity": 2000,
-            "unitPrice": 0.0111
+            "fromQuantity": 1500,
+            "unitPrice": 0.0102
           },
           {
             "fromQuantity": 10000,
-            "unitPrice": 0.0105
+            "unitPrice": 0.009
           },
           {
             "fromQuantity": 20000,
-            "unitPrice": 0.0101
+            "unitPrice": 0.0082
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0078
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "J_SWD"
+      ],
+      "quantity": 1,
+      "comment": "B-2100S03P-A110",
+      "requestedJlcPartNumber": "C124376",
+      "part": {
+        "lcsc": "C124376",
+        "mfr": "B-2100S03P-A110",
+        "package": "插件,P=2.54mm",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0349,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0349
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0278
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0238
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0184
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0163
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0152
           }
         ],
         "billing": null
@@ -1269,7 +1369,7 @@
         "J_PD_PROG"
       ],
       "quantity": 1,
-      "comment": "C124378",
+      "comment": "B-2100S04P-A110",
       "requestedJlcPartNumber": "C124378",
       "part": {
         "lcsc": "C124378",
@@ -2242,7 +2342,7 @@
           },
           {
             "fromQuantity": 6000,
-            "unitPrice": 0.0088
+            "unitPrice": 0.0089
           },
           {
             "fromQuantity": 24000,
@@ -2277,7 +2377,7 @@
         "isBasic": true,
         "isPreferred": false,
         "unitPrice": 0.0747,
-        "stock": 321653,
+        "stock": 321583,
         "priceTiers": [
           {
             "fromQuantity": 1,
@@ -2962,9 +3062,9 @@
       "reason": "no JLCPCB part number"
     }
   ],
-  "total": 1620.83,
-  "lowTotal": 1391.63,
-  "highTotal": 1752.56,
+  "total": 1624.79,
+  "lowTotal": 1395.36,
+  "highTotal": 1756.61,
   "shippingOptions": [
     {
       "carrier": "dhl",
@@ -2985,9 +3085,9 @@
           "category": "shipping_and_taxes",
           "key": "import_taxes",
           "label": "Import duties and taxes (35% of merchandise)",
-          "cost": 567.29,
-          "lowCost": 487.07,
-          "highCost": 613.4,
+          "cost": 568.68,
+          "lowCost": 488.38,
+          "highCost": 614.81,
           "confidence": "calibrated"
         },
         {
@@ -3003,18 +3103,18 @@
           "category": "shipping_and_taxes",
           "key": "sales_tax",
           "label": "Sales tax (8.625% of merchandise)",
-          "cost": 139.8,
-          "lowCost": 120.03,
-          "highCost": 151.16,
+          "cost": 140.14,
+          "lowCost": 120.35,
+          "highCost": 151.51,
           "confidence": "calibrated"
         }
       ],
-      "total": 1126.66,
-      "lowTotal": 903.05,
-      "highTotal": 1348.95,
-      "grandTotal": 2747.49,
-      "lowGrandTotal": 2294.68,
-      "highGrandTotal": 3101.51
+      "total": 1128.39,
+      "lowTotal": 904.68,
+      "highTotal": 1350.71,
+      "grandTotal": 2753.18,
+      "lowGrandTotal": 2300.04,
+      "highGrandTotal": 3107.32
     },
     {
       "carrier": "ups",
@@ -3035,9 +3135,9 @@
           "category": "shipping_and_taxes",
           "key": "import_taxes",
           "label": "Import duties and taxes (35% of merchandise)",
-          "cost": 567.29,
-          "lowCost": 487.07,
-          "highCost": 613.4,
+          "cost": 568.68,
+          "lowCost": 488.38,
+          "highCost": 614.81,
           "confidence": "calibrated"
         },
         {
@@ -3053,23 +3153,23 @@
           "category": "shipping_and_taxes",
           "key": "sales_tax",
           "label": "Sales tax (8.625% of merchandise)",
-          "cost": 139.8,
-          "lowCost": 120.03,
-          "highCost": 151.16,
+          "cost": 140.14,
+          "lowCost": 120.35,
+          "highCost": 151.51,
           "confidence": "calibrated"
         }
       ],
-      "total": 1384.89,
-      "lowTotal": 1082.89,
-      "highTotal": 1711.7,
-      "grandTotal": 3005.72,
-      "lowGrandTotal": 2474.52,
-      "highGrandTotal": 3464.26
+      "total": 1386.62,
+      "lowTotal": 1084.52,
+      "highTotal": 1713.46,
+      "grandTotal": 3011.41,
+      "lowGrandTotal": 2479.88,
+      "highGrandTotal": 3470.07
     }
   ],
-  "grandTotal": 2747.49,
-  "lowGrandTotal": 2294.68,
-  "highGrandTotal": 3101.51,
+  "grandTotal": 2753.18,
+  "lowGrandTotal": 2300.04,
+  "highGrandTotal": 3107.32,
   "warnings": [
     "Y1: no JLCPCB part number; left out of assembly and parts cost"
   ]

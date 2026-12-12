@@ -1,4 +1,7 @@
-import { groundEndpoints, powerEndpoints } from './src/routing-phases'
+import { McuDecoupling } from './src/mcu-decoupling'
+import { UsbRouting } from './src/usb-routing'
+import { QspiEscape } from './src/qspi-escape'
+import { routingPhases } from './src/routing-phases'
 import { A_25SVPF100M } from './imports/A_25SVPF100M'
 import { Protection, HardwareStop, ProtectedAdc } from './src/protection'
 import { Fragment } from 'react'
@@ -45,9 +48,9 @@ const sheets = [
   ['ADC','Powered-off protected analog telemetry'],
 ]
 export default () => (
-  <board autorouterVersion="beta_pipeline9" routeRemaining={true} width="60mm" height="60mm" thickness="1.6mm" layers={4}
+  <board autorouterVersion="beta_pipeline9" autorouterEffortLevel="5x" routeRemaining={true} width="60mm" height="60mm" thickness="1.6mm" layers={4}
     title="USB-C PD Pump A1 — fabrication candidate" minTraceWidth="0.2mm"
-    schTraceAutoLabelEnabled minBoardEdgeClearance="0.3mm" minTraceToPadEdgeClearance="0.15mm" minPadEdgeToPadEdgeClearance="0.15mm" defaultTraceWidth="0.2mm" defaultViaTenting="top_and_bottom_tented" pcbStyle={{viaHoleDiameter:'0.3mm',viaPadDiameter:'0.6mm'}}>
+    schTraceAutoLabelEnabled minBoardEdgeClearance="0.3mm" minTraceToPadEdgeClearance="0.15mm" minPadEdgeToPadEdgeClearance="0.15mm" defaultTraceWidth="0.2mm" defaultViaTenting="top_and_bottom_tented" pcbStyle={{viaHoleDiameter:'0.2mm',viaPadDiameter:'0.5mm'}}>
     <copperpour name="GND_PLANE" connectsTo="net.GND" layer="inner1" unbroken coveredWithSolderMask clearance="0.2mm" boardEdgeMargin="0.3mm" />
     {[
       {name:'DRV',x:3,y:16,dx:2.4,dy:0.8,axis:'x'},
@@ -73,17 +76,23 @@ export default () => (
       {name==='BUCK' && <netlabel net="MOTOR_12V" connection="R_FB_TOP.pin1" schX={1} schY={2.2} anchorSide="bottom" />}
     </schematicsheet></Fragment>)}
     {sheets.map(([name,displayName]) => <Fragment key={name}><schematicsection name={`${name}Section`} displayName={displayName} /></Fragment>)}
-    {[-27,27].flatMap((x,i) => [-27,27].map((y,j) => <Fragment key={`${i}${j}`}><hole name={`H${i*2+j+1}`} pcbX={x} pcbY={y} diameter="2.2mm" /></Fragment>))}
+    {/* M2 clearance holes: support heads/standoffs up to 4 mm diameter,
+        with a further 0.5 mm radial copper/component clearance. */}
+    {[-27,27].flatMap((x,i) => [-27,27].map((y,j) => <Fragment key={`${i}${j}`}>
+      <hole name={`H${i*2+j+1}`} pcbX={x} pcbY={y} diameter="2.2mm" />
+      <keepout shape="circle" radius="2.5mm" pcbX={x} pcbY={y}
+        layers={['top','inner1','inner2','bottom']} excludeRefs={[`H${i*2+j+1}`]} />
+    </Fragment>))}
 
     <USB4105_GF_A name="J_DATA" pcbX={9} pcbY={-24} schX={-9} schY={3} schWidth={2.15} schHeight={2.2}
       schSheetName="USB" schSectionName="USBSection" connections={usbPins('HOST_5V',true)} />
     <R name="R_CC1" value="5.1k" a="DATA_CC1" pcbX={0} pcbY={-17} schX={-5} schY={1} sheet="USB" />
     <R name="R_CC2" value="5.1k" a="DATA_CC2" pcbX={0} pcbY={-20} schX={-12} schY={2} sheet="USB" />
-    <USBLC6_2SC6 name="U_ESD" internallyConnectedPins={[[1,6],[3,4]]} pcbX={9} pcbY={-19} schX={-2} schY={4} schSheetName="USB" schSectionName="USBSection"
-      connections={pins({pin1:'USB_DP',pin6:'USB_DP',pin3:'USB_DM',pin4:'USB_DM',pin2:'GND',pin5:'HOST_5V'})} />
-    <C name="C_ESD" value="100nF" a="HOST_5V" pcbX={12.5} pcbY={-19} schX={-2} schY={0} sheet="USB" />
-    <R name="R_DP" schRotation={90} value="27" a="USB_DP" b="MCU_DP" pcbX={7.7} pcbY={3.7} schX={3} schY={5} sheet="USB" layer="top" pcbRotation={270} />
-    <R name="R_DM" value="27" a="USB_DM" b="MCU_DM" pcbX={9.3} pcbY={3.7} schX={6} schY={5} sheet="USB" layer="top" pcbRotation={270} />
+    <USBLC6_2SC6 name="U_ESD" internallyConnectedPins={[[1,6],[3,4]]} pcbX={9} pcbY={-18} schX={-2} schY={4} schSheetName="USB" schSectionName="USBSection"
+      connections={pins({pin1:'USB_DM',pin6:'USB_DM',pin3:'USB_DP',pin4:'USB_DP',pin2:'GND',pin5:'HOST_5V'})} />
+    <C name="C_ESD" value="100nF" a="HOST_5V" pcbX={12.5} pcbY={-18} schX={-2} schY={0} sheet="USB" />
+    <R name="R_DP" schRotation={90} value="27" a="USB_DP" b="MCU_DP" pcbX={8.3} pcbY={3.7} schX={3} schY={5} sheet="USB" layer="top" pcbRotation={270} />
+    <R name="R_DM" value="27" a="USB_DM" b="MCU_DM" pcbX={9.9} pcbY={3.7} schX={6} schY={5} sheet="USB" layer="top" pcbRotation={270} />
     <AP2112K_3_3TRG1 name="U_LDO" pcbX={16} pcbY={-12} schX={5} schY={-3} schSheetName="USB" schSectionName="USBSection"
       connections={pins({pin1:'HOST_5V',pin2:'GND',pin3:'HOST_5V',pin5:'HOST_3V3'})} />
     <C name="C_LDO_IN" value="1uF" a="HOST_5V" layer="bottom" pcbX={17} pcbY={-16} schX={1} schY={-4} sheet="USB" />
@@ -99,9 +108,20 @@ export default () => (
         pin17:'PWM_FORWARD',pin18:'PWM_REVERSE',pin27:'ENABLE_REQUEST',pin28:'STOP_N',
         pin29:'DRV_FAULT_N',pin30:'PD_QUALIFIED',pin31:'ARM_LATCH',pin37:'STATUS_LED_GPIO',pin38:'CURRENT_ADC',pin39:'VOLTAGE_ADC',
       })} />
-    <W25Q16JVSSIQ name="U_FLASH" pcbX={13} pcbY={8} schX={5} schY={5} schSheetName="MCU" schSectionName="MCUSection"
+    <W25Q16JVSSIQ name="U_FLASH" pcbX={8.9} pcbY={10.5} schX={5} schY={5} schSheetName="MCU" schSectionName="MCUSection"
       connections={pins({pin1:'QSPI_CS',pin2:'QSPI_D1',pin3:'QSPI_D2',pin4:'GND',pin5:'QSPI_D0',pin6:'QSPI_CLK',pin7:'QSPI_D3',pin8:'HOST_3V3'})} />
-    <C name="C_FLASH" value="100nF" a="HOST_3V3" pcbX={18} pcbY={8} schX={10} schY={5} sheet="MCU" pcbRotation={180} />
+    {/* The 2.1 mm centre budget includes the long SOIC pad; exposed copper gap is below 1 mm. */}
+    <C name="C_FLASH" value="100nF" a="HOST_3V3" rating="16V" footprint="0402" maxDecouplingTraceLength={2.1} pcbX={6.995} pcbY={16.55} schX={10} schY={5} sheet="MCU" pcbRotation={90} />
+    <via name="V_FLASH_BYPASS_GND" pcbX={6.995} pcbY={18} fromLayer="top" toLayer="bottom"
+      holeDiameter={0.2} outerDiameter={0.5} connectsTo="net.GND" tented />
+    <via name="V_FLASH_GND" pcbX={11.6} pcbY={6.969908} fromLayer="top" toLayer="bottom"
+      holeDiameter={0.2} outerDiameter={0.5} connectsTo="net.GND" tented />
+    <trace name="FLASH_POWER_BYPASS" from="U_FLASH.pin8" to="C_FLASH.pin1" thickness="0.2mm"
+      pcbPath={['C_FLASH.pin1']} />
+    <trace name="FLASH_BYPASS_RETURN" from="C_FLASH.pin2" to="V_FLASH_BYPASS_GND.top" thickness="0.2mm"
+      pcbPath={['V_FLASH_BYPASS_GND.top']} />
+    <trace name="FLASH_RETURN" from="U_FLASH.pin4" to="V_FLASH_GND.top" thickness="0.2mm"
+      pcbPath={['V_FLASH_GND.top']} />
     <R name="R_CS" value="10k" a="HOST_3V3" b="QSPI_CS" pcbX={17} pcbY={3} schX={5} schY={0} sheet="MCU" />
     <R name="R_BOOT" value="1k" a="QSPI_CS" b="BOOT_CS" pcbX={15} pcbY={11} schX={10} schY={0} sheet="MCU" />
     <TS_1088_AR02016 name="SW_BOOT" pcbX={16.5} pcbY={15} schX={14} schY={0} schRotation={270}
@@ -115,16 +135,9 @@ export default () => (
     <R name="R_XOUT" pcbRotation={270} layer="top" value="1k" a="XOUT" b="XTAL_OUT" pcbX={8.2} pcbY={-7.7} schX={10} schY={-8} sheet="MCU" />
     <C name="C_XIN" value="15pF" a="XIN" pcbX={4.25} pcbY={-12.1} schX={1} schY={-8} sheet="MCU" pcbRotation={180} />
     <C name="C_XOUT" value="15pF" a="XTAL_OUT" pcbX={11.8} pcbY={-10.1} schX={14} schY={-8} sheet="MCU" pcbRotation={0} />
-    {[
-      ['C_IO1',3,-7],['C_IO10',3,-5],['C_IO22',3,-1],['C_IO33',6,3],
-      ['C_IO42',11,3],['C_ADC',14,-3],['C_USB',13,-6],['C_IO49',10,-7],
-    ].map(([name,x,y],i) => <C key={String(name)} name={String(name)} pcbRotation={name==='C_IO42'?180:0} value="100nF" a="HOST_3V3"
-      pcbX={Number(x)} pcbY={Number(y)} schX={-17+i*3} schY={-7} layer="bottom" sheet="MCU" />)}
-    <C name="C_VREG_IN" layer="bottom" value="1uF" a="HOST_3V3" pcbX={16} pcbY={-5} schX={-16} schY={-11} sheet="MCU" />
-    <C name="C_VREG_OUT" pcbRotation={180} layer="bottom" value="1uF" a="CORE_1V1" pcbX={16} pcbY={-1} schX={-12} schY={-11} sheet="MCU" />
-    <C name="C_DVDD23" layer="bottom" value="100nF" a="CORE_1V1" pcbX={6} pcbY={-8} schX={-8} schY={-11} sheet="MCU" />
-    <C name="C_DVDD50" layer="bottom" value="100nF" a="CORE_1V1" pcbX={13} pcbY={0} schX={-4} schY={-11} sheet="MCU" />
-    <pinheader name="J_SWD" pinCount={3} pitch="2.54mm" pcbX={-1} pcbY={7} pcbRotation={90}
+    <McuDecoupling /><UsbRouting /><QspiEscape />
+    <pinheader name="J_SWD" pinCount={3} pitch="2.54mm" holeDiameter="1.1mm" platedDiameter="1.8mm"
+      manufacturerPartNumber="B-2100S03P-A110" supplierPartNumbers={{jlcpcb:["C124376"]}} pcbX={-1} pcbY={7} pcbRotation={90}
       schX={14} schY={5} schWidth={0.9} schSheetName="MCU" schSectionName="MCUSection"
       pinLabels={['SWCLK','SWDIO','GND']} connections={pins({pin1:'SWCLK',pin2:'SWDIO',pin3:'GND'})} />
 
@@ -144,7 +157,8 @@ export default () => (
     <R name="R_PD_SENSE" layer="top" value="1k" a="PD_RAW" b="PD_SENSE" footprint="1206" pcbX={-5.5} pcbY={-13.2} schX={7} schY={-4} sheet="PD" />
     <R name="R_PD_DISCH" value="2.2k" a="PD_PROTECTED" b="PD_DISCH" footprint="1206" pcbX={-10} pcbY={-3} schX={11} schY={-4} sheet="PD" />
     {/* Local NVM/programming header ONLY. No cross-domain connection to host MCU. */}
-    <pinheader name="J_PD_PROG" pinCount={4} pitch="2.54mm" pcbX={19.2} pcbY={-3.5} pcbRotation={90}
+    <pinheader name="J_PD_PROG" pinCount={4} pitch="2.54mm" holeDiameter="1.1mm" platedDiameter="1.8mm"
+      manufacturerPartNumber="B-2100S04P-A110" supplierPartNumbers={{jlcpcb:["C124378"]}} pcbX={19.2} pcbY={-3.5} pcbRotation={90}
       schX={9} schY={4} schWidth={0.865} schSheetName="PD" schSectionName="PDSection" pinLabels={['GND','SCL','SDA','VIO_EXT']}
       connections={pins({pin1:'GND',pin2:'PD_SCL',pin3:'PD_SDA',pin4:'PD_PROG_VIO'})} />
 
@@ -199,7 +213,7 @@ export default () => (
     <R name="R_ADC_SAFE" value="100k" a="CURRENT_ADC" pcbX={16} pcbY={1} schX={-14} schY={-3} sheet="MOTOR" />
     {[
       ['TP_PD','PD_RAW',-13,-20,'PD'],['TP_PROT','PD_PROTECTED',-19,3,'PD'],
-      ['TP_12V','MOTOR_12V',-19,25,'BUCK'],['TP_3V3','HOST_3V3',17,-7,'USB'],
+      ['TP_12V','MOTOR_12V',-19,25,'BUCK'],['TP_3V3','HOST_3V3',15.5,-7,'USB'],
       ['TP_GND','GND',17,11,'USB'],['TP_CURRENT','IPROPI_LOCAL',17,18,'MOTOR'],
       ['TP_ENABLE','ENABLE_REQUEST',0,-14,'MOTOR'],['TP_PGOOD','BUCK_PG',-17,11,'BUCK'],
     ].map(([name,net,x,y,sheet],i) => <Fragment key={String(name)}><testpoint name={String(name)} doNotPlace footprintVariant="pad" padDiameter="1mm"
@@ -227,8 +241,9 @@ export default () => (
     <trace name="CLOCK_OUT" from="R_XOUT.pin2" to="Y1.pin3" thickness="0.2mm" pcbPath={[{x:1.35,y:0}]} />
     <trace name="CLOCK_LOAD_IN" from="Y1.pin1" to="C_XIN.pin1" thickness="0.2mm" pcbPath={[{x:-2.1,y:-1}]} />
     <trace name="CLOCK_LOAD_OUT" from="Y1.pin3" to="C_XOUT.pin1" thickness="0.2mm" pcbPath={[{x:2.1,y:1}]} />
-    <autoroutingphase name="GROUND" phaseIndex={0} connections={[...groundEndpoints]} />
-    <autoroutingphase name="POWER" phaseIndex={1} connections={[...powerEndpoints]} />
+    {routingPhases.map(([name,...connections],i)=><Fragment key={name}>
+      <autoroutingphase name={`ROUTE_${name}`} phaseIndex={i} connections={connections} />
+    </Fragment>)}
     <Protection /><HardwareStop /><ProtectedAdc />
     <silkscreentext text="A1 PROTOTYPE" pcbX={-9} pcbY={-0.5} fontSize={0.8} />
   </board>

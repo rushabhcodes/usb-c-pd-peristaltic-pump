@@ -15,7 +15,7 @@ COMPONENTS:
  - C_LDO_OUT: 1uF/50V capacitor
  - U_MCU: RP2040
  - U_FLASH: W25Q16JVSSIQ
- - C_FLASH: 100nF/50V capacitor
+ - C_FLASH: 100nF/16V capacitor
  - R_CS: 10kΩ resistor
  - R_BOOT: 1kΩ resistor
  - SW_BOOT: SW_BOOT, source_component
@@ -25,18 +25,18 @@ COMPONENTS:
  - R_XOUT: 1kΩ resistor
  - C_XIN: 15pF/50V capacitor
  - C_XOUT: 15pF/50V capacitor
- - C_IO1: 100nF/50V capacitor
- - C_IO10: 100nF/50V capacitor
- - C_IO22: 100nF/50V capacitor
- - C_IO33: 100nF/50V capacitor
- - C_IO42: 100nF/50V capacitor
- - C_ADC: 100nF/50V capacitor
- - C_USB: 100nF/50V capacitor
- - C_IO49: 100nF/50V capacitor
- - C_VREG_IN: 1uF/50V capacitor
- - C_VREG_OUT: 1uF/50V capacitor
- - C_DVDD23: 100nF/50V capacitor
- - C_DVDD50: 100nF/50V capacitor
+ - C_IO1: 100nF/16V capacitor
+ - C_IO10: 100nF/16V capacitor
+ - C_IO22: 100nF/16V capacitor
+ - C_IO33: 100nF/16V capacitor
+ - C_IO42: 100nF/16V capacitor
+ - C_IO49: 100nF/16V capacitor
+ - C_USB: 100nF/16V capacitor
+ - C_ADC: 100nF/16V capacitor
+ - C_VREG_IN: 1uF/10V capacitor
+ - C_VREG_OUT: 1uF/10V capacitor
+ - C_DVDD23: 100nF/16V capacitor
+ - C_DVDD50: 100nF/16V capacitor
  - J_SWD: J_SWD, source_component
  - J_PD: J_PD, source_component
  - U_PD: STUSB4500QTR
@@ -144,20 +144,6 @@ NET: DATA_CC2
   - R_CC2 pin1
   - J_DATA CC2
 
-NET: USB_DP
-  - R_DP pin1
-  - U_ESD pin1
-  - U_ESD pin6
-  - J_DATA DP1
-  - J_DATA DP2
-
-NET: USB_DM
-  - R_DM pin1
-  - U_ESD pin3
-  - U_ESD pin4
-  - J_DATA DN2
-  - J_DATA DN1
-
 NET: HOST_5V
   - C_LDO_IN pin1 (+)
   - U_LDO EN
@@ -168,40 +154,6 @@ NET: HOST_5V
   - J_DATA VBUS3
   - J_DATA VBUS2
   - J_DATA VBUS1
-
-NET: MCU_DM
-  - U_MCU USB_DM
-  - R_DM pin2
-
-NET: MCU_DP
-  - U_MCU USB_DP
-  - R_DP pin2
-
-NET: QSPI_D1
-  - U_FLASH DO
-  - U_MCU QSPI_SD1
-
-NET: QSPI_D2
-  - U_FLASH IO2
-  - U_MCU QSPI_SD2
-
-NET: QSPI_D0
-  - U_FLASH DI
-  - U_MCU QSPI_SD0
-
-NET: QSPI_CLK
-  - U_FLASH CLK
-  - U_MCU QSPI_SCLK
-
-NET: QSPI_D3
-  - U_FLASH IO3
-  - U_MCU QSPI_SD3
-
-NET: QSPI_CS
-  - R_BOOT pin1
-  - R_CS pin2
-  - U_FLASH CS
-  - U_MCU QSPI_SS
 
 NET: BOOT_CS
   - SW_BOOT pin1
@@ -219,6 +171,54 @@ NET: CORE_1V1
   - U_MCU DVDD1
   - U_MCU VREG_VOUT
   - U_MCU DVDD2
+
+NET: MCU_DP
+  - U_MCU USB_DP
+  - R_DP pin2
+
+NET: MCU_DM
+  - U_MCU USB_DM
+  - R_DM pin2
+
+NET: USB_DP
+  - R_DP pin1
+  - U_ESD pin3
+  - U_ESD pin4
+  - J_DATA DP1
+  - J_DATA DP2
+
+NET: USB_DM
+  - R_DM pin1
+  - U_ESD pin1
+  - U_ESD pin6
+  - J_DATA DN2
+  - J_DATA DN1
+
+NET: QSPI_D3
+  - U_FLASH IO3
+  - U_MCU QSPI_SD3
+
+NET: QSPI_CLK
+  - U_FLASH CLK
+  - U_MCU QSPI_SCLK
+
+NET: QSPI_D0
+  - U_FLASH DI
+  - U_MCU QSPI_SD0
+
+NET: QSPI_D2
+  - U_FLASH IO2
+  - U_MCU QSPI_SD2
+
+NET: QSPI_D1
+  - U_FLASH DO
+  - U_MCU QSPI_SD1
+
+NET: QSPI_CS
+  - R_BOOT pin1
+  - R_CS pin2
+  - U_FLASH CS
+  - U_MCU QSPI_SS
 
 NET: SWCLK
   - J_SWD SWCLK
@@ -530,9 +530,9 @@ NET: HOST_3V3
   - R_FAULT pin1
   - U_DRV PMODE
   - C_VREG_IN pin1 (+)
-  - C_IO49 pin1 (+)
-  - C_USB pin1 (+)
   - C_ADC pin1 (+)
+  - C_USB pin1 (+)
+  - C_IO49 pin1 (+)
   - C_IO42 pin1 (+)
   - C_IO33 pin1 (+)
   - C_IO22 pin1 (+)
@@ -682,9 +682,9 @@ NET: GND
   - C_DVDD23 pin2 (-)
   - C_VREG_OUT pin2 (-)
   - C_VREG_IN pin2 (-)
-  - C_IO49 pin2 (-)
-  - C_USB pin2 (-)
   - C_ADC pin2 (-)
+  - C_USB pin2 (-)
+  - C_IO49 pin2 (-)
   - C_IO42 pin2 (-)
   - C_IO33 pin2 (-)
   - C_IO22 pin2 (-)
@@ -791,12 +791,12 @@ R_CC2 (5.1kΩ undefined)
 - pin2(cathode, neg, right): NETS(GND)
 
 U_ESD (USBLC6-2SC6)
-- pin1: NETS(USB_DP)
+- pin1: NETS(USB_DM)
 - pin2: NETS(GND)
-- pin3: NETS(USB_DM)
-- pin4: NETS(USB_DM)
+- pin3: NETS(USB_DP)
+- pin4: NETS(USB_DP)
 - pin5: NETS(HOST_5V)
-- pin6: NETS(USB_DP)
+- pin6: NETS(USB_DM)
 
 C_ESD (100nF/50V undefined)
 - pin1(anode, pos, left): NETS(HOST_5V)
@@ -894,7 +894,7 @@ U_FLASH (W25Q16JVSSIQ)
 - pin7(IO3): NETS(QSPI_D3)
 - pin8(VCC): NETS(HOST_3V3)
 
-C_FLASH (100nF/50V undefined)
+C_FLASH (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
@@ -936,55 +936,55 @@ C_XOUT (15pF/50V undefined)
 - pin1(anode, pos, left): NETS(XTAL_OUT)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO1 (100nF/50V undefined)
+C_IO1 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO10 (100nF/50V undefined)
+C_IO10 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO22 (100nF/50V undefined)
+C_IO22 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO33 (100nF/50V undefined)
+C_IO33 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO42 (100nF/50V undefined)
+C_IO42 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_ADC (100nF/50V undefined)
+C_IO49 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_USB (100nF/50V undefined)
+C_USB (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_IO49 (100nF/50V undefined)
+C_ADC (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_VREG_IN (1uF/50V undefined)
+C_VREG_IN (1uF/10V undefined)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_VREG_OUT (1uF/50V undefined)
+C_VREG_OUT (1uF/10V undefined)
 - pin1(anode, pos, left): NETS(CORE_1V1)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_DVDD23 (100nF/50V undefined)
+C_DVDD23 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(CORE_1V1)
 - pin2(cathode, neg, right): NETS(GND)
 
-C_DVDD50 (100nF/50V undefined)
+C_DVDD50 (100nF/16V undefined)
 - pin1(anode, pos, left): NETS(CORE_1V1)
 - pin2(cathode, neg, right): NETS(GND)
 
-J_SWD
+J_SWD (B-2100S03P-A110)
 - pin1(SWCLK): NETS(SWCLK)
 - pin2(SWDIO): NETS(SWDIO)
 - pin3(GND): NETS(GND)
@@ -1058,7 +1058,7 @@ R_PD_DISCH (2.2kΩ undefined)
 - pin1(anode, pos, left): NETS(PD_PROTECTED)
 - pin2(cathode, neg, right): NETS(PD_DISCH)
 
-J_PD_PROG
+J_PD_PROG (B-2100S04P-A110)
 - pin1(GND): NETS(GND)
 - pin2(SCL): NETS(PD_SCL)
 - pin3(SDA): NETS(PD_SDA)

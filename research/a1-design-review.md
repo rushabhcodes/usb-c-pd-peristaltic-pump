@@ -59,23 +59,28 @@ physical transient behavior are not included in these first-order estimates.
 
 ## Release blockers and next work
 
-1. Native ground-first routing now produces 127 traces and 105 vias, including
-   the explicit TESTEN escape. Power routing still fails on HOST_3V3_mst21;
-   291 unconnected-port errors and one dangling ground endpoint remain.
-   The separate pinned native via-site fix passes its controlled regression
-   and independent Gerber shorts check. It does not resolve the whole board.
-   Six layers and other native pipelines did not finish the design. A variant
-   without the unbroken reservation routed power/ground, then timed out on signals.
-2. Preserve continuous USB/clock reference returns. Complete USB geometry/skew
-   and fabricator stackup, and audit RP2040 bypass placements against real pins.
-3. Finish component/footprint/mechanical review. The fuse is now rated 63 V;
-   surge coordination remains unqualified. Do not infer full surge capability
-   from a TVS power rating. Verify mounting screw/head keepouts,
-   thermal returns, regeneration energy and assembly orientations.
-4. ABM8-272-T3 is available at DigiKey but has no JLC assembly code. Header MPNs
-   still need to be pinned. Passive catalog matches do not prove assembly eligibility.
+1. The current native build reaches 179 traces / 226 vias and then exhausts CK.
+   It leaves 201 disconnected ports and 61 additional DRC findings. Independent
+   Gerber shorts and PCB style checks fail. Native per-phase success is not final
+   DRC success; the partial autorouted copper must not be manufactured.
+2. Twelve RP2040 bypass capacitors now have explicit power escapes/returns and
+   tested conductor-length budgets including barrel depth. QSPI has six authored
+   fanout vias. The USB pair stays on L1 at 0.27 mm width / 0.15 mm gap. JLC's
+   calculator returns 86.08 ohms on JLC04161H-7628 (90 ohms +/-10% target).
+   Authored-only checks pass, but final autorouting cuts the L2 reference: the
+   exported-copper guard fails. Clock routes remain fixed.
+3. TI forbids using internal buck VCC for external loads. The current power-good
+   LED draw must move to the motor rail. VOM617A was rejected as a low-current
+   replacement: its CTR guarantee is at 5 mA. VOM618A-3T is verified at 1 mA and
+   is a candidate, not yet wired into the board. Finish this correction and the
+   buck/driver high-current-loop audit before release.
+4. M2 head/standoff keepouts (4 mm maximum diameter plus 0.5 mm radial margin)
+   pass native placement. Headers now use B-2100S03P-A110 / C124376 and
+   B-2100S04P-A110 / C124378 with reviewed 1.1 mm drills. MCU 0402 bypass MPNs
+   have supplier stock evidence. ABM8-272-T3 still needs assembly sourcing; final
+   supplier orientations and footprint warnings need review.
 5. Complete final DRC, BOM/CPL and Gerber/drill review before fabrication release.
-   The current candidate passes independent shorts and PCB style checks; a real
+   The earlier partial candidate passed shorts/style checks; the current native build fails them. Previously, a real
    clock-to-ground short was fixed with an explicit TESTEN ground escape. The
    offline NVM helper prepares the 15 V / 2 A profile, preserves unspecified
    factory bits, and checks every readback byte. Live programming/readback and
@@ -90,8 +95,7 @@ private test binaries are not redistributed. No board was assembled or ordered.
 
 The local filled handbook PDF includes genuine A1 3D/PCB renders and separate
 batch estimates. Unit-cost/target-price fields and dependent calculations are
-blank. Current 100-board offline subtotal: USD 1,620.83 (model range
-1,391.63-1,752.56), excluding freight/tax and the crystal. An observed USD 0.69
+blank. Current 100-board offline subtotal: USD 1,624.79 (see proposal/batch-estimates.json for the refreshed model range), excluding freight/tax and the crystal. An observed USD 0.69
 single-piece crystal price adds USD 69 material allowance; handling/placement is
 unknown. Final routing/BOM/logistics require a new estimate. No supplier quote
 or purchase approval is implied.

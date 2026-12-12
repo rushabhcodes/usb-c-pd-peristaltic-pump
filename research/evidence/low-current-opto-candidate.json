@@ -1,0 +1,34 @@
+{
+  "status": "VERIFIED CANDIDATE - NOT YET WIRED OR ORDERED",
+  "selection": {
+    "source": "jlcpcb",
+    "lcsc": 17373983,
+    "mfr": "VOM618A-3T",
+    "package": "SOP-4",
+    "is_basic": false,
+    "is_preferred": false,
+    "description": "-55\u2103~+110\u2103 1 1.1V 100% 120mV@1mA,0.25mA 170mW 200% 3.75kV 4us 50mA 5us 60mA 6V 80V DC Phototransistor SOP-4 Transistor, Photovoltaic Output Optoisolators ROHS",
+    "stock": 2063,
+    "price": 0.5377
+  },
+  "datasheet": {
+    "url": "https://www.vishay.com/docs/83449/vom618a.pdf",
+    "document": "83449 rev 1.3, 10-Dec-2012",
+    "sha256": "6fef4c131ab3dcbd60ae9f4f1fa4c9eed25d2b90eead220638de816ef6eadb2a",
+    "ctr_test_current_mA": 1,
+    "rank_3_ctr_percent": [
+      100,
+      200
+    ],
+    "saturation_test": {
+      "IF_mA": 1,
+      "IC_mA": 0.25,
+      "VCE_max_V": 0.4
+    }
+  },
+  "rejected_alternative": {
+    "mpn": "VOM617A-4T",
+    "reason": "CTR guarantee is specified at 5 mA, not 1 mA; document 83446 reviewed."
+  },
+  "next": "Move PG LED supply off buck VCC; verify resistor currents, host pulldown and permit chain, import exact footprint and rerun all checks."
+}
