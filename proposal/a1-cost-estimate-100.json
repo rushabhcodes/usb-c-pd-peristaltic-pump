@@ -5,7 +5,7 @@
     "quantity": 100,
     "assembledQuantity": 100,
     "assembly": "standard",
-    "surfaceFinish": "hasl_lead_free",
+    "surfaceFinish": "enig",
     "carrier": "dhl"
   },
   "features": {
@@ -15,7 +15,7 @@
     "thicknessMm": 1.6,
     "material": "fr4",
     "stiffenerCount": 0,
-    "viaCount": 226,
+    "viaCount": 248,
     "smallestVia": {
       "holeDiameterMm": 0.2,
       "padDiameterMm": 0.5
@@ -28,15 +28,19 @@
       {
         "holeDiameterMm": 0.3,
         "padDiameterMm": 0.6
+      },
+      {
+        "holeDiameterMm": 0.4,
+        "padDiameterMm": 0.8
       }
     ],
-    "holeCount": 251,
+    "holeCount": 273,
     "minTraceWidthMm": 0.2,
     "sidesWithComponents": [
       "top",
       "bottom"
     ],
-    "smtJointsPerBoard": 459
+    "smtJointsPerBoard": 451
   },
   "destination": {
     "country": "US",
@@ -50,18 +54,18 @@
       {
         "key": "fabrication",
         "label": "PCB fabrication, 100 boards",
-        "total": 75.7,
-        "lowTotal": 68.77,
-        "highTotal": 86.1,
-        "perBoard": 0.76,
+        "total": 86.4,
+        "lowTotal": 73.07,
+        "highTotal": 106.4,
+        "perBoard": 0.86,
         "perBoardUnit": "pcb"
       },
       {
         "key": "assembly",
         "label": "Assembly, Standard PCBA",
-        "total": 334.89,
-        "lowTotal": 236.89,
-        "highTotal": 334.89,
+        "total": 335.14,
+        "lowTotal": 237.14,
+        "highTotal": 335.14,
         "perBoard": 3.35,
         "perBoardUnit": "assembled_board",
         "note": "Economic PCBA is not available: Economic PCBA assembles one side only and this board has parts on both sides; Economic PCBA is offered up to 50 assembled boards, not 100"
@@ -69,12 +73,12 @@
       {
         "key": "parts",
         "label": "Parts",
-        "total": 1214.2,
-        "lowTotal": 1089.7,
-        "highTotal": 1335.62,
-        "perBoard": 12.14,
+        "total": 1270.85,
+        "lowTotal": 1140.67,
+        "highTotal": 1397.94,
+        "perBoard": 12.71,
         "perBoardUnit": "assembled_board",
-        "note": "Parts for 100 boards (53 unique)"
+        "note": "Parts for 100 boards (54 unique)"
       },
       {
         "key": "shipping",
@@ -89,10 +93,10 @@
       {
         "key": "import_taxes",
         "label": "Import duties and taxes (35% of merchandise)",
-        "total": 568.68,
-        "lowTotal": 488.38,
-        "highTotal": 614.81,
-        "perBoard": 5.69,
+        "total": 592.34,
+        "lowTotal": 507.81,
+        "highTotal": 643.82,
+        "perBoard": 5.92,
         "perBoardUnit": "assembled_board"
       },
       {
@@ -107,20 +111,20 @@
       {
         "key": "sales_tax",
         "label": "Sales tax (8.625% of merchandise)",
-        "total": 140.14,
-        "lowTotal": 120.35,
-        "highTotal": 151.51,
-        "perBoard": 1.4,
+        "total": 145.97,
+        "lowTotal": 125.14,
+        "highTotal": 158.66,
+        "perBoard": 1.46,
         "perBoardUnit": "assembled_board"
       }
     ],
     "grandTotal": {
       "key": "grand_total",
       "label": "Grand total",
-      "total": 2753.18,
-      "lowTotal": 2300.04,
-      "highTotal": 3107.32,
-      "perBoard": 27.53,
+      "total": 2850.27,
+      "lowTotal": 2379.78,
+      "highTotal": 3226.35,
+      "perBoard": 28.5,
       "perBoardUnit": "assembled_board"
     }
   },
@@ -137,12 +141,12 @@
     },
     {
       "category": "fabrication",
-      "key": "lead_free_hasl",
-      "label": "Lead-free HASL",
-      "cost": 5.3,
-      "lowCost": 5.3,
-      "highCost": 5.3,
-      "confidence": "quoted"
+      "key": "enig",
+      "label": "ENIG finish",
+      "cost": 16,
+      "lowCost": 9.6,
+      "highCost": 25.6,
+      "confidence": "heuristic"
     },
     {
       "category": "fabrication",
@@ -154,8 +158,8 @@
       "confidence": "quoted"
     }
   ],
-  "fabricationTotal": 75.7,
-  "fabricationPerBoard": 0.76,
+  "fabricationTotal": 86.4,
+  "fabricationPerBoard": 0.86,
   "additionalFees": [],
   "additionalFeesTotal": 0,
   "assemblyOptions": [
@@ -197,10 +201,10 @@
         {
           "category": "assembly",
           "key": "feeder_loading",
-          "label": "Parts loading (50 unique parts)",
-          "cost": 76.5,
-          "lowCost": 76.5,
-          "highCost": 76.5,
+          "label": "Parts loading (51 unique parts)",
+          "cost": 78.03,
+          "lowCost": 78.03,
+          "highCost": 78.03,
           "confidence": "published"
         },
         {
@@ -225,10 +229,10 @@
         {
           "category": "assembly",
           "key": "smt_placement",
-          "label": "SMT placement (45900 joints)",
-          "cost": 73.44,
-          "lowCost": 73.44,
-          "highCost": 73.44,
+          "label": "SMT placement (45100 joints)",
+          "cost": 72.16,
+          "lowCost": 72.16,
+          "highCost": 72.16,
           "confidence": "published"
         },
         {
@@ -252,22 +256,22 @@
         {
           "category": "components",
           "key": "components",
-          "label": "Parts for 100 boards (53 unique)",
-          "cost": 1214.2,
-          "lowCost": 1089.7,
-          "highCost": 1335.62,
+          "label": "Parts for 100 boards (54 unique)",
+          "cost": 1270.85,
+          "lowCost": 1140.67,
+          "highCost": 1397.94,
           "confidence": "calibrated",
-          "note": "Estimated spares for 33 of 53 part types"
+          "note": "Estimated spares for 36 of 54 part types"
         }
       ],
-      "total": 1549.09,
-      "lowTotal": 1326.59,
-      "highTotal": 1670.51,
-      "perBoard": 15.49,
+      "total": 1605.99,
+      "lowTotal": 1377.81,
+      "highTotal": 1733.08,
+      "perBoard": 16.06,
       "warnings": []
     }
   ],
-  "assemblyTotal": 1549.09,
+  "assemblyTotal": 1605.99,
   "lineItems": [
     {
       "category": "fabrication",
@@ -281,12 +285,12 @@
     },
     {
       "category": "fabrication",
-      "key": "lead_free_hasl",
-      "label": "Lead-free HASL",
-      "cost": 5.3,
-      "lowCost": 5.3,
-      "highCost": 5.3,
-      "confidence": "quoted"
+      "key": "enig",
+      "label": "ENIG finish",
+      "cost": 16,
+      "lowCost": 9.6,
+      "highCost": 25.6,
+      "confidence": "heuristic"
     },
     {
       "category": "fabrication",
@@ -318,10 +322,10 @@
     {
       "category": "assembly",
       "key": "feeder_loading",
-      "label": "Parts loading (50 unique parts)",
-      "cost": 76.5,
-      "lowCost": 76.5,
-      "highCost": 76.5,
+      "label": "Parts loading (51 unique parts)",
+      "cost": 78.03,
+      "lowCost": 78.03,
+      "highCost": 78.03,
       "confidence": "published"
     },
     {
@@ -346,10 +350,10 @@
     {
       "category": "assembly",
       "key": "smt_placement",
-      "label": "SMT placement (45900 joints)",
-      "cost": 73.44,
-      "lowCost": 73.44,
-      "highCost": 73.44,
+      "label": "SMT placement (45100 joints)",
+      "cost": 72.16,
+      "lowCost": 72.16,
+      "highCost": 72.16,
       "confidence": "published"
     },
     {
@@ -373,12 +377,12 @@
     {
       "category": "components",
       "key": "components",
-      "label": "Parts for 100 boards (53 unique)",
-      "cost": 1214.2,
-      "lowCost": 1089.7,
-      "highCost": 1335.62,
+      "label": "Parts for 100 boards (54 unique)",
+      "cost": 1270.85,
+      "lowCost": 1140.67,
+      "highCost": 1397.94,
       "confidence": "calibrated",
-      "note": "Estimated spares for 33 of 53 part types"
+      "note": "Estimated spares for 36 of 54 part types"
     }
   ],
   "bom": [
@@ -605,32 +609,32 @@
         "package": "0603",
         "isBasic": false,
         "isPreferred": true,
-        "unitPrice": 0.0017,
+        "unitPrice": 0.0021,
         "stock": null,
         "priceTiers": [
           {
             "fromQuantity": 1,
-            "unitPrice": 0.0017
+            "unitPrice": 0.0021
           },
           {
             "fromQuantity": 1000,
-            "unitPrice": 0.0013
+            "unitPrice": 0.0017
           },
           {
             "fromQuantity": 5000,
-            "unitPrice": 0.0011
+            "unitPrice": 0.0014
           },
           {
             "fromQuantity": 10000,
-            "unitPrice": 0.001
+            "unitPrice": 0.0012
           },
           {
             "fromQuantity": 50000,
-            "unitPrice": 0.0009
+            "unitPrice": 0.0011
           },
           {
             "fromQuantity": 50200,
-            "unitPrice": 0.0009
+            "unitPrice": 0.0011
           }
         ],
         "billing": null
@@ -909,16 +913,13 @@
         "R_FAULT",
         "R_VREF_BOTTOM",
         "R_STOP",
-        "R_PD_SAFE",
-        "R_CONTRACT_LED",
-        "R_ATTACH_LED",
         "R_FUSE_UV_BOTTOM",
         "R_FUSE_OV_BOTTOM",
         "R_ENABLE_OFF",
         "R_LATCH_CLEAR",
         "R_VOLTAGE_BOTTOM"
       ],
-      "quantity": 14,
+      "quantity": 11,
       "comment": "0603WAF1002T5E",
       "requestedJlcPartNumber": "C25804",
       "part": {
@@ -2117,6 +2118,55 @@
     },
     {
       "designators": [
+        "R_PD_SAFE"
+      ],
+      "quantity": 1,
+      "comment": "RCT0315KFLF",
+      "requestedJlcPartNumber": "C177614",
+      "part": {
+        "lcsc": "C177614",
+        "mfr": "RCT0315KFLF",
+        "package": "0603",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0014,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0014
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0011
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0007
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
         "LED_READY"
       ],
       "quantity": 1,
@@ -2129,7 +2179,7 @@
         "isBasic": false,
         "isPreferred": false,
         "unitPrice": 0.0156,
-        "stock": 1544367,
+        "stock": 1544277,
         "priceTiers": [
           {
             "fromQuantity": 1,
@@ -2178,7 +2228,7 @@
         "isBasic": false,
         "isPreferred": false,
         "unitPrice": 0.0148,
-        "stock": 2771743,
+        "stock": 2771693,
         "priceTiers": [
           {
             "fromQuantity": 1,
@@ -2363,45 +2413,95 @@
     },
     {
       "designators": [
+        "R_CONTRACT_LED",
+        "R_ATTACH_LED"
+      ],
+      "quantity": 2,
+      "comment": "RC0603FR-077K5L",
+      "requestedJlcPartNumber": "C114634",
+      "part": {
+        "lcsc": "C114634",
+        "mfr": "RC0603FR-077K5L",
+        "package": "0603",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0025,
+        "stock": null,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0025
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0019
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0016
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0014
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0013
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0013
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
         "U_CONTRACT",
         "U_ATTACH",
         "U_POWER_GOOD"
       ],
       "quantity": 3,
-      "comment": "LTV-817S-TA1-C",
-      "requestedJlcPartNumber": "C109227",
+      "comment": "VOM618A-3T",
+      "requestedJlcPartNumber": "C17373983",
       "part": {
-        "lcsc": "C109227",
-        "mfr": "LTV-817S-TA1-C",
-        "package": "SMD-4P",
-        "isBasic": true,
+        "lcsc": "C17373983",
+        "mfr": "VOM618A-3T",
+        "package": "SOP-4",
+        "isBasic": false,
         "isPreferred": false,
-        "unitPrice": 0.0747,
-        "stock": 321583,
+        "unitPrice": 0.513,
+        "stock": 2063,
         "priceTiers": [
           {
             "fromQuantity": 1,
-            "unitPrice": 0.0747
+            "unitPrice": 0.513
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.3987
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.3496
           },
           {
             "fromQuantity": 100,
-            "unitPrice": 0.0597
+            "unitPrice": 0.2876
           },
           {
-            "fromQuantity": 300,
-            "unitPrice": 0.052
+            "fromQuantity": 500,
+            "unitPrice": 0.2598
           },
           {
             "fromQuantity": 1000,
-            "unitPrice": 0.0393
-          },
-          {
-            "fromQuantity": 5000,
-            "unitPrice": 0.0371
-          },
-          {
-            "fromQuantity": 10000,
-            "unitPrice": 0.0357
+            "unitPrice": 0.2435
           }
         ],
         "billing": null
@@ -2474,32 +2574,32 @@
         "package": "0603",
         "isBasic": false,
         "isPreferred": true,
-        "unitPrice": 0.0016,
+        "unitPrice": 0.0014,
         "stock": null,
         "priceTiers": [
           {
             "fromQuantity": 1,
-            "unitPrice": 0.0016
+            "unitPrice": 0.0014
           },
           {
             "fromQuantity": 1000,
-            "unitPrice": 0.0012
+            "unitPrice": 0.0011
           },
           {
             "fromQuantity": 5000,
-            "unitPrice": 0.001
-          },
-          {
-            "fromQuantity": 10000,
             "unitPrice": 0.0009
           },
           {
-            "fromQuantity": 50000,
+            "fromQuantity": 10000,
             "unitPrice": 0.0008
           },
           {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0007
+          },
+          {
             "fromQuantity": 50200,
-            "unitPrice": 0.0008
+            "unitPrice": 0.0007
           }
         ],
         "billing": null
@@ -2512,9 +2612,10 @@
     },
     {
       "designators": [
-        "R_FUSE_ILIM"
+        "R_FUSE_ILIM",
+        "R_POWER_LED"
       ],
-      "quantity": 1,
+      "quantity": 2,
       "comment": "0603WAF6801T5E",
       "requestedJlcPartNumber": "C23212",
       "part": {
@@ -2598,55 +2699,6 @@
           {
             "fromQuantity": 20000,
             "unitPrice": 0.0153
-          }
-        ],
-        "billing": null
-      },
-      "matchMethod": "jlc_part_number",
-      "footprintJoints": {
-        "smt": 2,
-        "throughHole": 0
-      }
-    },
-    {
-      "designators": [
-        "R_POWER_LED"
-      ],
-      "quantity": 1,
-      "comment": "0603WAF1501T5E",
-      "requestedJlcPartNumber": "C22843",
-      "part": {
-        "lcsc": "C22843",
-        "mfr": "0603WAF1501T5E",
-        "package": "0603",
-        "isBasic": true,
-        "isPreferred": false,
-        "unitPrice": 0.002,
-        "stock": null,
-        "priceTiers": [
-          {
-            "fromQuantity": 1,
-            "unitPrice": 0.002
-          },
-          {
-            "fromQuantity": 1000,
-            "unitPrice": 0.0015
-          },
-          {
-            "fromQuantity": 5000,
-            "unitPrice": 0.0013
-          },
-          {
-            "fromQuantity": 10000,
-            "unitPrice": 0.0011
-          },
-          {
-            "fromQuantity": 50000,
-            "unitPrice": 0.001
-          },
-          {
-            "fromQuantity": 50200,
-            "unitPrice": 0.001
           }
         ],
         "billing": null
@@ -2768,32 +2820,32 @@
         "package": "SOT-23-3",
         "isBasic": false,
         "isPreferred": false,
-        "unitPrice": 0.6522,
+        "unitPrice": 0.4377,
         "stock": 1753,
         "priceTiers": [
           {
             "fromQuantity": 1,
-            "unitPrice": 0.6522
+            "unitPrice": 0.4377
           },
           {
             "fromQuantity": 10,
-            "unitPrice": 0.5231
+            "unitPrice": 0.3475
           },
           {
             "fromQuantity": 30,
-            "unitPrice": 0.4675
+            "unitPrice": 0.3098
           },
           {
             "fromQuantity": 100,
-            "unitPrice": 0.3972
+            "unitPrice": 0.2623
           },
           {
             "fromQuantity": 500,
-            "unitPrice": 0.3678
+            "unitPrice": 0.241
           },
           {
             "fromQuantity": 1000,
-            "unitPrice": 0.3482
+            "unitPrice": 0.2279
           }
         ],
         "billing": null
@@ -3062,9 +3114,9 @@
       "reason": "no JLCPCB part number"
     }
   ],
-  "total": 1624.79,
-  "lowTotal": 1395.36,
-  "highTotal": 1756.61,
+  "total": 1692.39,
+  "lowTotal": 1450.88,
+  "highTotal": 1839.48,
   "shippingOptions": [
     {
       "carrier": "dhl",
@@ -3085,9 +3137,9 @@
           "category": "shipping_and_taxes",
           "key": "import_taxes",
           "label": "Import duties and taxes (35% of merchandise)",
-          "cost": 568.68,
-          "lowCost": 488.38,
-          "highCost": 614.81,
+          "cost": 592.34,
+          "lowCost": 507.81,
+          "highCost": 643.82,
           "confidence": "calibrated"
         },
         {
@@ -3103,18 +3155,18 @@
           "category": "shipping_and_taxes",
           "key": "sales_tax",
           "label": "Sales tax (8.625% of merchandise)",
-          "cost": 140.14,
-          "lowCost": 120.35,
-          "highCost": 151.51,
+          "cost": 145.97,
+          "lowCost": 125.14,
+          "highCost": 158.66,
           "confidence": "calibrated"
         }
       ],
-      "total": 1128.39,
-      "lowTotal": 904.68,
-      "highTotal": 1350.71,
-      "grandTotal": 2753.18,
-      "lowGrandTotal": 2300.04,
-      "highGrandTotal": 3107.32
+      "total": 1157.88,
+      "lowTotal": 928.9,
+      "highTotal": 1386.87,
+      "grandTotal": 2850.27,
+      "lowGrandTotal": 2379.78,
+      "highGrandTotal": 3226.35
     },
     {
       "carrier": "ups",
@@ -3135,9 +3187,9 @@
           "category": "shipping_and_taxes",
           "key": "import_taxes",
           "label": "Import duties and taxes (35% of merchandise)",
-          "cost": 568.68,
-          "lowCost": 488.38,
-          "highCost": 614.81,
+          "cost": 592.34,
+          "lowCost": 507.81,
+          "highCost": 643.82,
           "confidence": "calibrated"
         },
         {
@@ -3153,23 +3205,23 @@
           "category": "shipping_and_taxes",
           "key": "sales_tax",
           "label": "Sales tax (8.625% of merchandise)",
-          "cost": 140.14,
-          "lowCost": 120.35,
-          "highCost": 151.51,
+          "cost": 145.97,
+          "lowCost": 125.14,
+          "highCost": 158.66,
           "confidence": "calibrated"
         }
       ],
-      "total": 1386.62,
-      "lowTotal": 1084.52,
-      "highTotal": 1713.46,
-      "grandTotal": 3011.41,
-      "lowGrandTotal": 2479.88,
-      "highGrandTotal": 3470.07
+      "total": 1416.11,
+      "lowTotal": 1108.74,
+      "highTotal": 1749.62,
+      "grandTotal": 3108.5,
+      "lowGrandTotal": 2559.62,
+      "highGrandTotal": 3589.1
     }
   ],
-  "grandTotal": 2753.18,
-  "lowGrandTotal": 2300.04,
-  "highGrandTotal": 3107.32,
+  "grandTotal": 2850.27,
+  "lowGrandTotal": 2379.78,
+  "highGrandTotal": 3226.35,
   "warnings": [
     "Y1: no JLCPCB part number; left out of assembly and parts cost"
   ]

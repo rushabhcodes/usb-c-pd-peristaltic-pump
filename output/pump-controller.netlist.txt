@@ -73,7 +73,7 @@ COMPONENTS:
  - J_MOTOR: J_MOTOR, source_component
  - SW_STOP: SW_STOP, source_component
  - R_STOP: 10kΩ res0603 resistor
- - R_PD_SAFE: 10kΩ res0603 resistor
+ - R_PD_SAFE: 15kΩ res0603 resistor
  - R_ADC_SAFE: 100kΩ res0603 resistor
  - TP_PD: TP_PD, source_component
  - TP_PROT: TP_PROT, source_component
@@ -92,10 +92,10 @@ COMPONENTS:
  - R_PD_VDD: 1kΩ res1206 resistor
  - D_PD_VDD: D_PD_VDD, source_component
  - D_PD_SENSE: D_PD_SENSE, source_component
- - R_CONTRACT_LED: 10kΩ res0603 resistor
- - U_CONTRACT: LTV-817S-TA1-C
- - R_ATTACH_LED: 10kΩ res0603 resistor
- - U_ATTACH: LTV-817S-TA1-C
+ - R_CONTRACT_LED: 7.5kΩ res0603 resistor
+ - U_CONTRACT: VOM618A-3T
+ - R_ATTACH_LED: 7.5kΩ res0603 resistor
+ - U_ATTACH: VOM618A-3T
  - R_PERMIT_TOP: 100kΩ res0603 resistor
  - R_PERMIT_OFF: 22kΩ res0603 resistor
  - U_EFUSE: TPS26600PWPR
@@ -108,8 +108,8 @@ COMPONENTS:
  - C_FUSE_SLEW: 100nF/50V cap0603_nonpolarized capacitor
  - C_FUSE_IN: 100nF/50V cap0603_nonpolarized capacitor
  - R_BUCK_START: 100kΩ res0603 resistor
- - R_POWER_LED: 1.5kΩ res0603 resistor
- - U_POWER_GOOD: LTV-817S-TA1-C
+ - R_POWER_LED: 6.8kΩ res0603 resistor
+ - U_POWER_GOOD: VOM618A-3T
  - D_REGEN: SMBJ13A
  - D_BUCK_REVERSE: D_BUCK_REVERSE, source_component
  - U_POR: TPS3839G33DBZR
@@ -146,19 +146,12 @@ NET: HOST_5V
   - U_LDO VIN
   - C_ESD pin1 (+)
   - U_ESD pin5
-  - J_DATA VBUS4
   - J_DATA VBUS3
-  - J_DATA VBUS2
   - J_DATA VBUS1
 
 NET: BOOT_CS
   - SW_BOOT pin1
   - R_BOOT pin2
-
-NET: RUN
-  - SW_RESET pin1
-  - R_RUN pin2
-  - U_MCU RUN
 
 NET: CORE_1V1
   - C_DVDD50 pin1 (+)
@@ -261,54 +254,15 @@ NET: PD_SDA
   - J_PD_PROG SDA
   - U_PD SDA
 
-NET: BUCK_BOOT
-  - C_BOOT pin1 (+)
-  - U_BUCK BOOT
-
-NET: BUCK_SW
-  - L1 pin1 (+)
-  - C_BOOT pin2 (-)
-  - U_BUCK SW
-
 NET: BUCK_FB
   - R_FB_BOTTOM pin1
   - R_FB_TOP pin2
   - U_BUCK FB
 
-NET: PWM_FORWARD
-  - R_IN1 pin1
-  - U_DRV EN
-  - U_MCU GPIO14
-
-NET: PWM_REVERSE
-  - R_IN2 pin1
-  - U_DRV PH
-  - U_MCU GPIO15
-
 NET: DRV_VREF
   - R_VREF_BOTTOM pin1
   - R_VREF_TOP pin2
   - U_DRV VREF
-
-NET: DRV_CPH
-  - C_DRV_CP pin1 (+)
-  - U_DRV CPH
-
-NET: DRV_CPL
-  - C_DRV_CP pin2 (-)
-  - U_DRV CPL
-
-NET: DRV_VCP
-  - C_DRV_VCP pin1 (+)
-  - U_DRV VCP
-
-NET: MOTOR_A
-  - J_MOTOR A
-  - U_DRV OUT1
-
-NET: MOTOR_B
-  - J_MOTOR B
-  - U_DRV OUT2
 
 NET: LED_READY_A
   - LED_READY anode (+)
@@ -336,11 +290,57 @@ NET: XTAL_OUT
   - R_XOUT pin2
   - Y1 pin3
 
+NET: PWM_FORWARD
+  - R_IN1 pin1
+  - U_DRV EN
+  - U_MCU GPIO14
+
+NET: PWM_REVERSE
+  - R_IN2 pin1
+  - U_DRV PH
+  - U_MCU GPIO15
+
+NET: RUN
+  - SW_RESET pin1
+  - R_RUN pin2
+  - U_MCU RUN
+
+NET: BUCK_VCC
+  - C_BUCK_VCC pin1 (+)
+  - U_BUCK VCC
+
+NET: BUCK_BOOT
+  - C_BOOT pin1 (+)
+  - U_BUCK BOOT
+
+NET: BUCK_SW
+  - L1 pin1 (+)
+  - C_BOOT pin2 (-)
+  - U_BUCK SW
+
+NET: MOTOR_A
+  - J_MOTOR A
+  - U_DRV OUT1
+
+NET: MOTOR_B
+  - J_MOTOR B
+  - U_DRV OUT2
+
+NET: DRV_CPH
+  - C_DRV_CP pin1 (+)
+  - U_DRV CPH
+
+NET: DRV_CPL
+  - C_DRV_CP pin2 (-)
+  - U_DRV CPL
+
+NET: DRV_VCP
+  - C_DRV_VCP pin1 (+)
+  - U_DRV VCP
+
 NET: PD_CONNECTOR
   - F_INPUT pin1
-  - J_PD VBUS4
   - J_PD VBUS3
-  - J_PD VBUS2
   - J_PD VBUS1
 
 NET: PD_SENSE
@@ -349,11 +349,11 @@ NET: PD_SENSE
   - U_PD VBUS_VS_DISCH
 
 NET: CONTRACT_LED
-  - U_CONTRACT pin1
+  - U_CONTRACT pin1 (+)
   - R_CONTRACT_LED pin2
 
 NET: PD_OK2_N
-  - U_CONTRACT pin2
+  - U_CONTRACT pin2 (-)
   - U_PD POWER_OK2
 
 NET: PD_VDD
@@ -365,11 +365,11 @@ NET: PD_VDD
   - U_PD VDD
 
 NET: ATTACH_LED
-  - U_ATTACH pin1
+  - U_ATTACH pin1 (+)
   - R_ATTACH_LED pin2
 
 NET: PD_EN_N
-  - U_ATTACH pin2
+  - U_ATTACH pin2 (-)
   - U_PD VBUS_EN_SNK
 
 NET: PERMIT_MID
@@ -411,10 +411,10 @@ NET: PD_RAW
   - C_FUSE_IN pin1 (+)
   - R_FUSE_OV_TOP pin1
   - R_FUSE_UV_TOP pin1
-  - U_EFUSE IN2
-  - U_EFUSE IN1
   - R_PERMIT_TOP pin1
   - R_PD_VDD pin1
+  - U_EFUSE IN2
+  - U_EFUSE IN1
   - D_INPUT pin1
   - F_INPUT pin2
   - TP_PD pin1
@@ -426,13 +426,8 @@ NET: BUCK_EN
   - R_BUCK_EN pin1
   - U_BUCK EN
 
-NET: BUCK_VCC
-  - R_POWER_LED pin1
-  - C_BUCK_VCC pin1 (+)
-  - U_BUCK VCC
-
 NET: BUCK_PG
-  - U_POWER_GOOD pin1
+  - U_POWER_GOOD pin1 (+)
   - R_POWER_LED pin2
   - TP_PGOOD pin1
   - U_BUCK PG
@@ -440,8 +435,8 @@ NET: BUCK_PG
 NET: PD_PROTECTED
   - D_BUCK_REVERSE cathode (-)
   - R_BUCK_START pin1
-  - U_EFUSE OUT1
   - U_EFUSE OUT2
+  - U_EFUSE OUT1
   - TP_PROT pin1
   - C_INPUT_BULK pin1 (+)
   - C_BUCK_IN2 pin1 (+)
@@ -567,6 +562,7 @@ NET: MOTOR_12V
   - R_VOLTAGE_TOP pin1
   - D_BUCK_REVERSE anode (+)
   - D_REGEN pin1
+  - R_POWER_LED pin1
   - TP_12V pin1
   - C_DRV_BULK pin1 (+)
   - C_DRV_HF pin1 (+)
@@ -612,8 +608,7 @@ NET: GND
   - U_ENABLE_GATE GND
   - U_INTERLOCK GND
   - U_POR GND
-  - D_REGEN pin2
-  - U_POWER_GOOD pin2
+  - U_POWER_GOOD pin2 (-)
   - C_FUSE_IN pin2 (-)
   - C_FUSE_SLEW pin2 (-)
   - R_FUSE_MODE pin2
@@ -622,10 +617,11 @@ NET: GND
   - R_FUSE_UV_BOTTOM pin2
   - U_EFUSE EP
   - U_EFUSE GND
-  - U_EFUSE RTN
   - R_PERMIT_OFF pin2
   - D_PD_SENSE anode (+)
   - D_PD_VDD anode (+)
+  - U_EFUSE RTN
+  - D_REGEN pin2
   - D_INPUT pin2
   - LED_STATUS cathode (-)
   - LED_READY cathode (-)
@@ -665,9 +661,7 @@ NET: GND
   - U_PD ADDR0
   - U_PD GND
   - U_PD RESET
-  - J_PD GND4
   - J_PD GND3
-  - J_PD GND2
   - J_PD GND1
   - J_PD EH4
   - J_PD EH3
@@ -701,9 +695,7 @@ NET: GND
   - U_ESD pin2
   - R_CC2 pin2
   - R_CC1 pin2
-  - J_DATA GND4
   - J_DATA GND3
-  - J_DATA GND2
   - J_DATA GND1
   - J_DATA EH4
   - J_DATA EH3
@@ -761,10 +753,8 @@ J_DATA (USB4105-GF-A)
 - pin2(EH2): NETS(GND)
 - pin3(EH3): NETS(GND)
 - pin4(EH4): NETS(GND)
-- pin5(GND1, A12): NETS(GND)
-- pin6(GND2, B1): NETS(GND)
-- pin7(VBUS1, A9): NETS(HOST_5V)
-- pin8(VBUS2, B4): NETS(HOST_5V)
+- pin5(GND1, GND2, A12, B1): NETS(GND)
+- pin7(VBUS1, VBUS2, A9, B4): NETS(HOST_5V)
 - pin9(CC2, B5): NETS(DATA_CC2)
 - pin10(SBU1, A8): NETS(J_DATA_SBU1)
 - pin11(DP2, B6): NETS(USB_DP)
@@ -773,10 +763,8 @@ J_DATA (USB4105-GF-A)
 - pin14(DN2, B7): NETS(USB_DM)
 - pin15(CC1, A5): NETS(DATA_CC1)
 - pin16(SBU2, B8): NETS(J_DATA_SBU2)
-- pin17(VBUS3, B9): NETS(HOST_5V)
-- pin18(VBUS4, A4): NETS(HOST_5V)
-- pin19(GND3, B12): NETS(GND)
-- pin20(GND4, A1): NETS(GND)
+- pin18(VBUS3, VBUS4, B9, A4): NETS(HOST_5V)
+- pin19(GND3, GND4, B12, A1): NETS(GND)
 
 R_CC1 (5.1kΩ res0603)
 - pin1(anode, pos, left): NETS(DATA_CC1)
@@ -990,10 +978,8 @@ J_PD (USB4105-GF-A)
 - pin2(EH2): NETS(GND)
 - pin3(EH3): NETS(GND)
 - pin4(EH4): NETS(GND)
-- pin5(GND1, A12): NETS(GND)
-- pin6(GND2, B1): NETS(GND)
-- pin7(VBUS1, A9): NETS(PD_CONNECTOR)
-- pin8(VBUS2, B4): NETS(PD_CONNECTOR)
+- pin5(GND1, GND2, A12, B1): NETS(GND)
+- pin7(VBUS1, VBUS2, A9, B4): NETS(PD_CONNECTOR)
 - pin9(CC2, B5): NETS(PD_CC2)
 - pin10(SBU1, A8): NETS(J_PD_SBU1)
 - pin11(DP2, B6): NETS(J_PD_DP2)
@@ -1002,10 +988,8 @@ J_PD (USB4105-GF-A)
 - pin14(DN2, B7): NETS(J_PD_DN2)
 - pin15(CC1, A5): NETS(PD_CC1)
 - pin16(SBU2, B8): NETS(J_PD_SBU2)
-- pin17(VBUS3, B9): NETS(PD_CONNECTOR)
-- pin18(VBUS4, A4): NETS(PD_CONNECTOR)
-- pin19(GND3, B12): NETS(GND)
-- pin20(GND4, A1): NETS(GND)
+- pin18(VBUS3, VBUS4, B9, A4): NETS(PD_CONNECTOR)
+- pin19(GND3, GND4, B12, A1): NETS(GND)
 
 U_PD (STUSB4500QTR)
 - pin1(CC1DB): NETS(PD_CC1)
@@ -1206,7 +1190,7 @@ R_STOP (10kΩ res0603)
 - pin1(anode, pos, left): NETS(HOST_3V3)
 - pin2(cathode, neg, right): NETS(STOP_N)
 
-R_PD_SAFE (10kΩ res0603)
+R_PD_SAFE (15kΩ res0603)
 - pin1(anode, pos, left): NETS(PD_QUALIFIED)
 - pin2(cathode, neg, right): NETS(GND)
 
@@ -1274,25 +1258,25 @@ D_PD_SENSE (BZT52C22)
 - pin1(cathode, neg): NETS(PD_SENSE)
 - pin2(anode, pos): NETS(GND)
 
-R_CONTRACT_LED (10kΩ res0603)
+R_CONTRACT_LED (7.5kΩ res0603)
 - pin1(anode, pos, left): NETS(PD_VDD)
 - pin2(cathode, neg, right): NETS(CONTRACT_LED)
 
-U_CONTRACT (LTV-817S-TA1-C)
-- pin1: NETS(CONTRACT_LED)
-- pin2: NETS(PD_OK2_N)
-- pin3: NETS(PERMIT_MID)
-- pin4: NETS(PERMIT_TOP)
+U_CONTRACT (VOM618A-3T)
+- pin1(Anode): NETS(CONTRACT_LED)
+- pin2(Cathode): NETS(PD_OK2_N)
+- pin3(Emitter): NETS(PERMIT_MID)
+- pin4(Collector): NETS(PERMIT_TOP)
 
-R_ATTACH_LED (10kΩ res0603)
+R_ATTACH_LED (7.5kΩ res0603)
 - pin1(anode, pos, left): NETS(PD_VDD)
 - pin2(cathode, neg, right): NETS(ATTACH_LED)
 
-U_ATTACH (LTV-817S-TA1-C)
-- pin1: NETS(ATTACH_LED)
-- pin2: NETS(PD_EN_N)
-- pin3: NETS(PD_PERMIT)
-- pin4: NETS(PERMIT_MID)
+U_ATTACH (VOM618A-3T)
+- pin1(Anode): NETS(ATTACH_LED)
+- pin2(Cathode): NETS(PD_EN_N)
+- pin3(Emitter): NETS(PD_PERMIT)
+- pin4(Collector): NETS(PERMIT_MID)
 
 R_PERMIT_TOP (100kΩ res0603)
 - pin1(anode, pos, left): NETS(PD_RAW)
@@ -1357,15 +1341,15 @@ R_BUCK_START (100kΩ res0603)
 - pin1(anode, pos, left): NETS(PD_PROTECTED)
 - pin2(cathode, neg, right): NETS(BUCK_EN)
 
-R_POWER_LED (1.5kΩ res0603)
-- pin1(anode, pos, left): NETS(BUCK_VCC)
+R_POWER_LED (6.8kΩ res0603)
+- pin1(anode, pos, left): NETS(MOTOR_12V)
 - pin2(cathode, neg, right): NETS(BUCK_PG)
 
-U_POWER_GOOD (LTV-817S-TA1-C)
-- pin1: NETS(BUCK_PG)
-- pin2: NETS(GND)
-- pin3: NETS(PD_QUALIFIED)
-- pin4: NETS(HOST_3V3)
+U_POWER_GOOD (VOM618A-3T)
+- pin1(Anode): NETS(BUCK_PG)
+- pin2(Cathode): NETS(GND)
+- pin3(Emitter): NETS(PD_QUALIFIED)
+- pin4(Collector): NETS(HOST_3V3)
 
 D_REGEN (SMBJ13A)
 - pin1(K): NETS(MOTOR_12V)

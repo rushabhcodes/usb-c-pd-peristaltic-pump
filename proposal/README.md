@@ -1,7 +1,7 @@
 # Proposal artifacts
 
-`engineering-status.json` and `batch-estimates.json` describe the unfinished A1
-candidate. The raw `a1-cost-estimate-*.json` files are genuine offline tsci model
+`engineering-status.json` and `batch-estimates.json` describe the routed A1
+bare-PCB review candidate and remaining assembly/prototype gates. The raw `a1-cost-estimate-*.json` files are genuine offline tsci model
 outputs, not supplier quotations. Shipping/tax defaults in those raw files are
 not the user's destination; the appendix excludes them.
 

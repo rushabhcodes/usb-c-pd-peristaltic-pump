@@ -1,3 +1,7 @@
+> Historical review checkpoints below describe earlier failed routing attempts.
+> The current result is in [the final fabrication review](final-fabrication-review.md)
+> and [the native validation manifest](../output/a1-validation.json).
+
 # A1 candidate - unfinished fabrication review
 
 A1 is a genuine 60 x 60 mm, four-layer electrical/placement iteration. It is not

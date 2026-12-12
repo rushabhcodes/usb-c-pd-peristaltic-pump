@@ -1,0 +1,5 @@
+{
+  "bare_pcb_fabrication_checks_passed": true,
+  "scope": "bare PCB only; assembly and prototype qualification tracked separately; no order authorization",
+  "blockers": []
+}

@@ -1,125 +1,125 @@
 reference,center_x_mm,center_y_mm,rotation_deg,side,status
-J_DATA,9,-24.4249991,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CC1,0,-17,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CC2,0,-20,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_ESD,9,-18,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_ESD,12.5,-18,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_DP,8.3,3.7,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_DM,9.9,3.7,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_LDO,16,-12,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_LDO_IN,17,-16,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_LDO_OUT,15.8,-9,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_MCU,8,-2,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_FLASH,8.9,10.5,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_FLASH,6.995,16.55,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CS,17,3,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_BOOT,15,11,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-SW_BOOT,16.5,15,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_RUN,2,7,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-SW_RESET,-1,-10,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-Y1,8,-11.1,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_XOUT,8.2,-7.7,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_XIN,4.25,-12.1,180,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_XOUT,11.8,-10.1,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO1,5.4,1.7,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO10,5.4,-4.1,90,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO22,7.1,-4.6,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO33,10.6,-1.9,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO42,10.6,1.7,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IO49,8.2,-0.5,90,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_USB,9.4,1.7,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_ADC,11.8,-1.9,90,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_VREG_IN,11.8,1.7,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_VREG_OUT,9.5,-0.5,90,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DVDD23,9.47,-2.95,270,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DVDD50,6.5,-0.6,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-J_SWD,-1,7,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-J_PD,-9,-24.4249991,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_PD,-10,-9,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_PD_IN,-14,-12,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_PD_1V2,-14,-8,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_PD_2V7,-14,-5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_SENSE,-5.5,-13.2,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_DISCH,-10,-3,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-J_PD_PROG,19.2,-3.5000000000000004,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_SCL,-18,-17,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_SDA,-18,-19,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_BUCK,-11,6,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_BUCK_EN,-16,5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_IN,-11.5,-1,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_HF,-15.4,7.27,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_IN2,-17.8,7,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_INPUT_BULK,-21,-4,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_VCC,-6,6,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BOOT,-5.8,6.6,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-L1,-10,14,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FB_TOP,-6,3,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FB_BOTTOM,-6,0,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_OUT1,-12,22,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_BUCK_OUT2,-16.5,16.5,180,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_DRV,3.0000000000000004,16,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_SLEEP,-2,16,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_IN1,-2,19,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_IN2,-2,22,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FAULT,8,12,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_VREF_TOP,7,21,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_VREF_BOTTOM,10,19,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_IPROPI,10,16,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_IPROPI,13,17,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DRV_CP,2.1,21.6,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DRV_VCP,3.7,21.6,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DRV_HF,5.3,21.6,270,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_DRV_BULK,-4.5,25.3,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-J_MOTOR,14,26,180,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-SW_STOP,5.5,27.5,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_STOP,-10,19,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_SAFE,0,-10,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_ADC_SAFE,16,1,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_LED_READY,-12,-18.5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-LED_READY,-12,-17,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_LED_STATUS,-7,-18.5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-LED_STATUS,-7,-17,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-F_INPUT,-15.7,-25.1,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-D_INPUT,-20.7,-26,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PD_VDD,-16,-14,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-D_PD_VDD,-12.5,-15,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-D_PD_SENSE,-2.5,-15.5,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CONTRACT_LED,-24,-8,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_CONTRACT,-22,-14,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_ATTACH_LED,-24,-16.5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_ATTACH,-22,-20,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PERMIT_TOP,-20,-2,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_PERMIT_OFF,-24,-3.5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_EFUSE,-24,6,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_UV_TOP,-27,0,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_UV_BOTTOM,-27,-2,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_OV_TOP,-27,12,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_OV_BOTTOM,-27,14,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_ILIM,-21,12,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_FUSE_MODE,-21,0,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_FUSE_SLEW,-24,12,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_FUSE_IN,-28.3,5,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_BUCK_START,-19,5,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_POWER_LED,-20,19,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_POWER_GOOD,-21.7,20,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-D_REGEN,-14.2,27.3,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-D_BUCK_REVERSE,-4.5,16,90,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_POR,24,-3,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_INTERLOCK,24,20,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_ENABLE_GATE,24,13,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_ARM_LATCH,24,6,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_ENABLE_OFF,21,2,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_LATCH_CLEAR,21,10,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_POR,24,0.29999999999999993,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_INTERLOCK,24,22.5,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_ENABLE_GATE,24,17,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_ARM_LATCH,24,8.3,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-U_ADC_ISOLATION,24,-13,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_ADC_ISOLATION,28.4,-12,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CURRENT_TOP,22,-20,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_CURRENT_BOTTOM,22,-22,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_CURRENT_FILTER,22,-24,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_VOLTAGE_TOP,26,-20,180,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_VOLTAGE_BOTTOM,26,-22,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
-C_VOLTAGE_FILTER,26,-23.4,0,top,RAW TSCI CENTRES — supplier rotation/origin not qualified
-R_VM_ADC_OFF,20,-15,0,bottom,RAW TSCI CENTRES — supplier rotation/origin not qualified
+J_DATA,9,-24.4249991,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CC1,0,-17,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CC2,0,-20,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_ESD,9,-18,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_ESD,12.5,-18,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_DP,8.3,3.7,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_DM,9.9,3.7,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_LDO,16,-12,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_LDO_IN,17,-16,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_LDO_OUT,15.8,-9,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_MCU,8,-2,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_FLASH,8.9,10.5,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_FLASH,6.995,16.55,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CS,17,3,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_BOOT,15,11,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+SW_BOOT,16.5,15,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_RUN,2,7,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+SW_RESET,-1,-10,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+Y1,8,-11.1,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_XOUT,8.2,-7.7,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_XIN,4.25,-12.1,180,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_XOUT,11.8,-10.1,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO1,5.4,1.7,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO10,5.4,-4.1,90,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO22,7.1,-4.6,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO33,10.6,-1.9,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO42,10.6,1.7,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IO49,8.2,-0.5,90,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_USB,9.4,1.7,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_ADC,11.8,-1.9,90,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_VREG_IN,11.8,1.7,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_VREG_OUT,9.5,-0.5,90,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DVDD23,9.47,-2.95,270,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DVDD50,6.5,-0.6,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+J_SWD,-1,7,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+J_PD,-9,-24.4249991,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_PD,-10,-9,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_PD_IN,-14,-12,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_PD_1V2,-14,-8,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_PD_2V7,-14,-5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_SENSE,-5.5,-13.2,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_DISCH,-10,-3,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+J_PD_PROG,19.2,-3.5000000000000004,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_SCL,-18,-17,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_SDA,-18,-19,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_BUCK,-11,6,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_BUCK_EN,-16,2,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_IN,-11.5,-1,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_HF,-15.4,7.27,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_IN2,-17.8,7,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_INPUT_BULK,-21,-4,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_VCC,-6.6,4.3,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BOOT,-6.6,7.27,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+L1,-10,14,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FB_TOP,-6,3,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FB_BOTTOM,-6,0,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_OUT1,-13.5,22,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_BUCK_OUT2,-16.5,16.5,180,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_DRV,3.0000000000000004,16,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_SLEEP,-2,16,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_IN1,-2,19,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_IN2,-2,22,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FAULT,8,12,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_VREF_TOP,10,22,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_VREF_BOTTOM,10,19,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_IPROPI,10,16,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_IPROPI,13,17,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DRV_CP,1.5999999999999999,20.8,180,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DRV_VCP,4.15,21.75,270,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DRV_HF,5.75,21.75,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_DRV_BULK,-5.6,25.3,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+J_MOTOR,14,26,180,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+SW_STOP,5.5,27.5,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_STOP,-10,19,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_SAFE,0,-10,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_ADC_SAFE,16,1,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_LED_READY,-12,-18.5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+LED_READY,-12,-17,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_LED_STATUS,-7,-18.5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+LED_STATUS,-7,-17,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+F_INPUT,-15.7,-25.1,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+D_INPUT,-20.7,-26,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PD_VDD,-16,-14,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+D_PD_VDD,-12.5,-15,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+D_PD_SENSE,-2.5,-15.5,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CONTRACT_LED,-24,-8,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_CONTRACT,-22,-12,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_ATTACH_LED,-24,-16.5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_ATTACH,-22,-21,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PERMIT_TOP,-20,-2,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_PERMIT_OFF,-24,-3.5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_EFUSE,-24,6,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_UV_TOP,-27,0,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_UV_BOTTOM,-27,-2,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_OV_TOP,-27,12,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_OV_BOTTOM,-27,14,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_ILIM,-21,12,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_FUSE_MODE,-21,0,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_FUSE_SLEW,-24,12,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_FUSE_IN,-28.3,5,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_BUCK_START,-19,5,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_POWER_LED,-20,19,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_POWER_GOOD,-23,21.8,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+D_REGEN,-15.5,27.3,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+D_BUCK_REVERSE,-4.5,16,90,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_POR,24,-3,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_INTERLOCK,24,20,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_ENABLE_GATE,24,13,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_ARM_LATCH,24,6,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_ENABLE_OFF,21,2,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_LATCH_CLEAR,21,10,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_POR,24,0.29999999999999993,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_INTERLOCK,24,22.5,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_ENABLE_GATE,24,17,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_ARM_LATCH,24,8.3,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+U_ADC_ISOLATION,24,-13,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_ADC_ISOLATION,28.4,-12,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CURRENT_TOP,22,-20,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_CURRENT_BOTTOM,22,-22,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_CURRENT_FILTER,22,-24,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_VOLTAGE_TOP,26,-20,180,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_VOLTAGE_BOTTOM,26,-22,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+C_VOLTAGE_FILTER,26,-23.4,0,top,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"
+R_VM_ADC_OFF,20,-15,0,bottom,"NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1"

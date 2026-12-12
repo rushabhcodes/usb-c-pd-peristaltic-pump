@@ -1,0 +1,21 @@
+test_actual_protocol_and_relative_tare_preserve_calibration (test_companion.CompanionTests.test_actual_protocol_and_relative_tare_preserve_calibration) ... ok
+test_invalid_calibration_identity_units_and_factor (test_companion.CompanionTests.test_invalid_calibration_identity_units_and_factor) ... ok
+test_segment_burst_uses_latest_and_checks_intermediate_records (test_companion.CompanionTests.test_segment_burst_uses_latest_and_checks_intermediate_records) ... ok
+test_sensor_fault_gap_reset_drop_and_backlog (test_companion.CompanionTests.test_sensor_fault_gap_reset_drop_and_backlog) ... ok
+test_sequence_and_uptime_wrap_are_valid (test_companion.CompanionTests.test_sequence_and_uptime_wrap_are_valid) ... ok
+test_calibration_bounds_identity_nonfinite (test_host.HostTests.test_calibration_bounds_identity_nonfinite) ... ok
+test_error_inside_context_always_stops (test_host.HostTests.test_error_inside_context_always_stops) ... ok
+test_heartbeat_failure_stops_and_poisoned_session (test_host.HostTests.test_heartbeat_failure_stops_and_poisoned_session) ... ok
+test_mass_failure_paths_stop (test_host.HostTests.test_mass_failure_paths_stop) ... ok
+test_mid_run_pd_fault_cleanup (test_host.HostTests.test_mid_run_pd_fault_cleanup) ... ok
+test_mismatched_reply_rejected (test_host.HostTests.test_mismatched_reply_rejected) ... ok
+test_native_firmware_roundtrip_and_cleanup (test_host.HostTests.test_native_firmware_roundtrip_and_cleanup) ... ok
+test_no_implicit_arm_or_retry (test_host.HostTests.test_no_implicit_arm_or_retry) ... ok
+test_reset_between_segments_requires_new_session (test_host.HostTests.test_reset_between_segments_requires_new_session) ... ok
+test_simulated_50g_target (test_host.HostTests.test_simulated_50g_target) ... ok
+test_stop_available_after_id_exhaustion (test_host.HostTests.test_stop_available_after_id_exhaustion) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.380s
+
+OK

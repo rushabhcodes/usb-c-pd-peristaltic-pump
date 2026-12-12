@@ -1,125 +1,125 @@
 reference,mpn,supplier,qualification
-J_DATA,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",UNQUALIFIED — do not order
-R_CC1,0603WAF5101T5E,"{""jlcpcb"": [""C23186""]}",UNQUALIFIED — do not order
-R_CC2,0603WAF5101T5E,"{""jlcpcb"": [""C23186""]}",UNQUALIFIED — do not order
-U_ESD,USBLC6-2SC6,"{""jlcpcb"": [""C7519""]}",UNQUALIFIED — do not order
-C_ESD,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-R_DP,0603WAF270JT5E,"{""jlcpcb"": [""C25190""]}",UNQUALIFIED — do not order
-R_DM,0603WAF270JT5E,"{""jlcpcb"": [""C25190""]}",UNQUALIFIED — do not order
-U_LDO,AP2112K-3.3TRG1,"{""jlcpcb"": [""C51118""]}",UNQUALIFIED — do not order
-C_LDO_IN,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-C_LDO_OUT,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-U_MCU,RP2040,"{""jlcpcb"": [""C2040""]}",UNQUALIFIED — do not order
-U_FLASH,W25Q16JVSSIQ,"{""jlcpcb"": [""C131025""]}",UNQUALIFIED — do not order
-C_FLASH,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-R_CS,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_BOOT,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",UNQUALIFIED — do not order
-SW_BOOT,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
-R_RUN,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-SW_RESET,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
-Y1,ABM8-272-T3,"{""jlcpcb"": []}",UNQUALIFIED — do not order
-R_XOUT,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",UNQUALIFIED — do not order
-C_XIN,CL10C150JB8NNNC,"{""jlcpcb"": [""C1644""]}",UNQUALIFIED — do not order
-C_XOUT,CL10C150JB8NNNC,"{""jlcpcb"": [""C1644""]}",UNQUALIFIED — do not order
-C_IO1,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_IO10,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_IO22,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_IO33,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_IO42,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_IO49,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_USB,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_ADC,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_VREG_IN,GRM155R61A105KE15D,"{""jlcpcb"": [""C76999""]}",UNQUALIFIED — do not order
-C_VREG_OUT,GRM155R61A105KE15D,"{""jlcpcb"": [""C76999""]}",UNQUALIFIED — do not order
-C_DVDD23,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-C_DVDD50,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",UNQUALIFIED — do not order
-J_SWD,B-2100S03P-A110,"{""jlcpcb"": [""C124376""]}",UNQUALIFIED — do not order
-J_PD,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",UNQUALIFIED — do not order
-U_PD,STUSB4500QTR,"{""jlcpcb"": [""C2678061""]}",UNQUALIFIED — do not order
-C_PD_IN,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-C_PD_1V2,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-C_PD_2V7,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-R_PD_SENSE,1206W4F1001T5E,"{""jlcpcb"": [""C4410""]}",UNQUALIFIED — do not order
-R_PD_DISCH,1206W4F2201T5E,"{""jlcpcb"": [""C17948""]}",UNQUALIFIED — do not order
-J_PD_PROG,B-2100S04P-A110,"{""jlcpcb"": [""C124378""]}",UNQUALIFIED — do not order
-R_PD_SCL,0603WAF4701T5E,"{""jlcpcb"": [""C23162""]}",UNQUALIFIED — do not order
-R_PD_SDA,0603WAF4701T5E,"{""jlcpcb"": [""C23162""]}",UNQUALIFIED — do not order
-U_BUCK,LMR33630ADDAR,"{""jlcpcb"": [""C841384""]}",UNQUALIFIED — do not order
-R_BUCK_EN,0603WAF2202T5E,"{""jlcpcb"": [""C31850""]}",UNQUALIFIED — do not order
-C_BUCK_IN,C3225X7R1H106KT000E,"{""jlcpcb"": [""C432929""]}",UNQUALIFIED — do not order
-C_BUCK_HF,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_BUCK_IN2,C3225X7R1H106KT000E,"{""jlcpcb"": [""C432929""]}",UNQUALIFIED — do not order
-C_INPUT_BULK,25SVPF100M,"{""jlcpcb"": [""C136279""]}",UNQUALIFIED — do not order
-C_BUCK_VCC,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",UNQUALIFIED — do not order
-C_BOOT,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-L1,SRP7028A-100M,"{""jlcpcb"": [""C2687402""]}",UNQUALIFIED — do not order
-R_FB_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_FB_BOTTOM,0603WAF9101T5E,"{""jlcpcb"": [""C23260""]}",UNQUALIFIED — do not order
-C_BUCK_OUT1,CS3225X7R226K250NRL,"{""jlcpcb"": [""C2918511""]}",UNQUALIFIED — do not order
-C_BUCK_OUT2,CS3225X7R226K250NRL,"{""jlcpcb"": [""C2918511""]}",UNQUALIFIED — do not order
-U_DRV,DRV8876PWPR,"{""jlcpcb"": [""C575551""]}",UNQUALIFIED — do not order
-R_SLEEP,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_IN1,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_IN2,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_FAULT,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_VREF_TOP,0603WAF1202T5E,"{""jlcpcb"": [""C22790""]}",UNQUALIFIED — do not order
-R_VREF_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_IPROPI,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",UNQUALIFIED — do not order
-C_IPROPI,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",UNQUALIFIED — do not order
-C_DRV_CP,CL10B223KB8NNNC,"{""jlcpcb"": [""C21122""]}",UNQUALIFIED — do not order
-C_DRV_VCP,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_DRV_HF,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_DRV_BULK,25SVPF100M,"{""jlcpcb"": [""C136279""]}",UNQUALIFIED — do not order
-J_MOTOR,B2B-PH-K-S(LF)(SN),"{""jlcpcb"": [""C131337""]}",UNQUALIFIED — do not order
-SW_STOP,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",UNQUALIFIED — do not order
-R_STOP,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_PD_SAFE,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_ADC_SAFE,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_LED_READY,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",UNQUALIFIED — do not order
-LED_READY,19-217/G7C-AN1P2/6T,"{""jlcpcb"": [""C2986030""]}",UNQUALIFIED — do not order
-R_LED_STATUS,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",UNQUALIFIED — do not order
-LED_STATUS,19-217/R6C-AL1M2VY/6T,"{""jlcpcb"": [""C2986060""]}",UNQUALIFIED — do not order
-F_INPUT,0466002.NRHF,"{""jlcpcb"": [""C3105""]}",UNQUALIFIED — do not order
-D_INPUT,SMBJ24A-13-F,"{""jlcpcb"": [""C135060""]}",UNQUALIFIED — do not order
-R_PD_VDD,1206W4F1001T5E,"{""jlcpcb"": [""C4410""]}",UNQUALIFIED — do not order
-D_PD_VDD,BZT52C22,"{""jlcpcb"": [""C173423""]}",UNQUALIFIED — do not order
-D_PD_SENSE,BZT52C22,"{""jlcpcb"": [""C173423""]}",UNQUALIFIED — do not order
-R_CONTRACT_LED,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-U_CONTRACT,LTV-817S-TA1-C,"{""jlcpcb"": [""C109227""]}",UNQUALIFIED — do not order
-R_ATTACH_LED,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-U_ATTACH,LTV-817S-TA1-C,"{""jlcpcb"": [""C109227""]}",UNQUALIFIED — do not order
-R_PERMIT_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_PERMIT_OFF,0603WAF2202T5E,"{""jlcpcb"": [""C31850""]}",UNQUALIFIED — do not order
-U_EFUSE,TPS26600PWPR,"{""jlcpcb"": [""C544399""]}",UNQUALIFIED — do not order
-R_FUSE_UV_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_FUSE_UV_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_FUSE_OV_TOP,0603WAF1303T5E,"{""jlcpcb"": [""C22795""]}",UNQUALIFIED — do not order
-R_FUSE_OV_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_FUSE_ILIM,0603WAF6801T5E,"{""jlcpcb"": [""C23212""]}",UNQUALIFIED — do not order
-R_FUSE_MODE,RT0603BRE07402KL,"{""jlcpcb"": [""C849744""]}",UNQUALIFIED — do not order
-C_FUSE_SLEW,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_FUSE_IN,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-R_BUCK_START,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_POWER_LED,0603WAF1501T5E,"{""jlcpcb"": [""C22843""]}",UNQUALIFIED — do not order
-U_POWER_GOOD,LTV-817S-TA1-C,"{""jlcpcb"": [""C109227""]}",UNQUALIFIED — do not order
-D_REGEN,SMBJ13A,"{""jlcpcb"": [""C404130""]}",UNQUALIFIED — do not order
-D_BUCK_REVERSE,SS34,"{""jlcpcb"": [""C8678""]}",UNQUALIFIED — do not order
-U_POR,TPS3839G33DBZR,"{""jlcpcb"": [""C485802""]}",UNQUALIFIED — do not order
-U_INTERLOCK,SN74LVC1G11DBVR,"{""jlcpcb"": [""C22046""]}",UNQUALIFIED — do not order
-U_ENABLE_GATE,SN74LVC2G08DCTR,"{""jlcpcb"": [""C352973""]}",UNQUALIFIED — do not order
-U_ARM_LATCH,SN74LVC1G74DCUR,"{""jlcpcb"": [""C70285""]}",UNQUALIFIED — do not order
-R_ENABLE_OFF,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-R_LATCH_CLEAR,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-C_POR,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_INTERLOCK,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_ENABLE_GATE,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-C_ARM_LATCH,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-U_ADC_ISOLATION,TMUX1511PWR,"{""jlcpcb"": [""C2866750""]}",UNQUALIFIED — do not order
-C_ADC_ISOLATION,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",UNQUALIFIED — do not order
-R_CURRENT_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-R_CURRENT_BOTTOM,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
-C_CURRENT_FILTER,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",UNQUALIFIED — do not order
-R_VOLTAGE_TOP,0603WAF1503T5E,"{""jlcpcb"": [""C22807""]}",UNQUALIFIED — do not order
-R_VOLTAGE_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",UNQUALIFIED — do not order
-C_VOLTAGE_FILTER,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",UNQUALIFIED — do not order
-R_VM_ADC_OFF,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",UNQUALIFIED — do not order
+J_DATA,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CC1,0603WAF5101T5E,"{""jlcpcb"": [""C23186""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CC2,0603WAF5101T5E,"{""jlcpcb"": [""C23186""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_ESD,USBLC6-2SC6,"{""jlcpcb"": [""C7519""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_ESD,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_DP,0603WAF270JT5E,"{""jlcpcb"": [""C25190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_DM,0603WAF270JT5E,"{""jlcpcb"": [""C25190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_LDO,AP2112K-3.3TRG1,"{""jlcpcb"": [""C51118""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_LDO_IN,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_LDO_OUT,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_MCU,RP2040,"{""jlcpcb"": [""C2040""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_FLASH,W25Q16JVSSIQ,"{""jlcpcb"": [""C131025""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_FLASH,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CS,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_BOOT,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+SW_BOOT,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_RUN,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+SW_RESET,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+Y1,ABM8-272-T3,"{""jlcpcb"": []}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_XOUT,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_XIN,CL10C150JB8NNNC,"{""jlcpcb"": [""C1644""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_XOUT,CL10C150JB8NNNC,"{""jlcpcb"": [""C1644""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO1,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO10,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO22,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO33,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO42,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IO49,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_USB,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_ADC,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_VREG_IN,GRM155R61A105KE15D,"{""jlcpcb"": [""C76999""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_VREG_OUT,GRM155R61A105KE15D,"{""jlcpcb"": [""C76999""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DVDD23,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DVDD50,CC0402JRX7R7BB104,"{""jlcpcb"": [""C541464""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+J_SWD,B-2100S03P-A110,"{""jlcpcb"": [""C124376""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+J_PD,USB4105-GF-A,"{""jlcpcb"": [""C3020560""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_PD,STUSB4500QTR,"{""jlcpcb"": [""C2678061""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_PD_IN,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_PD_1V2,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_PD_2V7,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_SENSE,1206W4F1001T5E,"{""jlcpcb"": [""C4410""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_DISCH,1206W4F2201T5E,"{""jlcpcb"": [""C17948""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+J_PD_PROG,B-2100S04P-A110,"{""jlcpcb"": [""C124378""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_SCL,0603WAF4701T5E,"{""jlcpcb"": [""C23162""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_SDA,0603WAF4701T5E,"{""jlcpcb"": [""C23162""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_BUCK,LMR33630ADDAR,"{""jlcpcb"": [""C841384""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_BUCK_EN,0603WAF2202T5E,"{""jlcpcb"": [""C31850""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_IN,C3225X7R1H106KT000E,"{""jlcpcb"": [""C432929""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_HF,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_IN2,C3225X7R1H106KT000E,"{""jlcpcb"": [""C432929""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_INPUT_BULK,25SVPF100M,"{""jlcpcb"": [""C136279""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_VCC,CL10A105KB8NNNC,"{""jlcpcb"": [""C15849""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BOOT,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+L1,SRP7028A-100M,"{""jlcpcb"": [""C2687402""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FB_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FB_BOTTOM,0603WAF9101T5E,"{""jlcpcb"": [""C23260""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_OUT1,CS3225X7R226K250NRL,"{""jlcpcb"": [""C2918511""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_BUCK_OUT2,CS3225X7R226K250NRL,"{""jlcpcb"": [""C2918511""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_DRV,DRV8876PWPR,"{""jlcpcb"": [""C575551""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_SLEEP,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_IN1,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_IN2,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FAULT,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_VREF_TOP,0603WAF1202T5E,"{""jlcpcb"": [""C22790""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_VREF_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_IPROPI,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_IPROPI,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DRV_CP,CL10B223KB8NNNC,"{""jlcpcb"": [""C21122""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DRV_VCP,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DRV_HF,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_DRV_BULK,25SVPF100M,"{""jlcpcb"": [""C136279""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+J_MOTOR,B2B-PH-K-S(LF)(SN),"{""jlcpcb"": [""C131337""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+SW_STOP,TS-1088-AR02016,"{""jlcpcb"": [""C720477""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_STOP,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_SAFE,RCT0315KFLF,"{""jlcpcb"": [""C177614""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_ADC_SAFE,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_LED_READY,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+LED_READY,19-217/G7C-AN1P2/6T,"{""jlcpcb"": [""C2986030""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_LED_STATUS,0603WAF1001T5E,"{""jlcpcb"": [""C21190""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+LED_STATUS,19-217/R6C-AL1M2VY/6T,"{""jlcpcb"": [""C2986060""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+F_INPUT,0466002.NRHF,"{""jlcpcb"": [""C3105""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+D_INPUT,SMBJ24A-13-F,"{""jlcpcb"": [""C135060""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PD_VDD,1206W4F1001T5E,"{""jlcpcb"": [""C4410""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+D_PD_VDD,BZT52C22,"{""jlcpcb"": [""C173423""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+D_PD_SENSE,BZT52C22,"{""jlcpcb"": [""C173423""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CONTRACT_LED,RC0603FR-077K5L,"{""jlcpcb"": [""C114634""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_CONTRACT,VOM618A-3T,"{""jlcpcb"": [""C17373983""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_ATTACH_LED,RC0603FR-077K5L,"{""jlcpcb"": [""C114634""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_ATTACH,VOM618A-3T,"{""jlcpcb"": [""C17373983""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PERMIT_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_PERMIT_OFF,0603WAF2202T5E,"{""jlcpcb"": [""C31850""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_EFUSE,TPS26600PWPR,"{""jlcpcb"": [""C544399""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_UV_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_UV_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_OV_TOP,0603WAF1303T5E,"{""jlcpcb"": [""C22795""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_OV_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_ILIM,0603WAF6801T5E,"{""jlcpcb"": [""C23212""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_FUSE_MODE,RT0603BRE07402KL,"{""jlcpcb"": [""C849744""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_FUSE_SLEW,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_FUSE_IN,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_BUCK_START,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_POWER_LED,0603WAF6801T5E,"{""jlcpcb"": [""C23212""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_POWER_GOOD,VOM618A-3T,"{""jlcpcb"": [""C17373983""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+D_REGEN,SMBJ13A,"{""jlcpcb"": [""C404130""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+D_BUCK_REVERSE,SS34,"{""jlcpcb"": [""C8678""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_POR,TPS3839G33DBZR,"{""jlcpcb"": [""C485802""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_INTERLOCK,SN74LVC1G11DBVR,"{""jlcpcb"": [""C22046""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_ENABLE_GATE,SN74LVC2G08DCTR,"{""jlcpcb"": [""C352973""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_ARM_LATCH,SN74LVC1G74DCUR,"{""jlcpcb"": [""C70285""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_ENABLE_OFF,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_LATCH_CLEAR,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_POR,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_INTERLOCK,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_ENABLE_GATE,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_ARM_LATCH,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+U_ADC_ISOLATION,TMUX1511PWR,"{""jlcpcb"": [""C2866750""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_ADC_ISOLATION,CC0603KRX7R9BB104,"{""jlcpcb"": [""C14663""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CURRENT_TOP,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_CURRENT_BOTTOM,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_CURRENT_FILTER,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_VOLTAGE_TOP,0603WAF1503T5E,"{""jlcpcb"": [""C22807""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_VOLTAGE_BOTTOM,0603WAF1002T5E,"{""jlcpcb"": [""C25804""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+C_VOLTAGE_FILTER,0603B103K500NT,"{""jlcpcb"": [""C57112""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval
+R_VM_ADC_OFF,0603WAF1003T5E,"{""jlcpcb"": [""C25803""]}",SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval

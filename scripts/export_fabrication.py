@@ -43,5 +43,5 @@ with zipfile.ZipFile(out/'pump-controller-gerbers.zip') as z:
 manifest=dict(scope='bare PCB fabrication review; no ordering authorization',circuit_sha256=hashlib.sha256((out/'pump-controller.circuit.json').read_bytes()).hexdigest(),outline_mm=[60,60],layers=4,through_plated_holes=counts['drill-L1-L4.drl']['holes'],nonplated_holes=counts['drill_npth.drl']['holes'],plated_slots=counts['drill-L1-L4.drl']['slots'],files={n:hashlib.sha256(v).hexdigest() for n,v in data.items()})
 (target/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 with zipfile.ZipFile(out/'pump-controller-bare-pcb.zip','w',zipfile.ZIP_DEFLATED) as z:
- for n in files:z.write(target/n,n)
-print('Packaged 11 unchanged native copper/mask/silkscreen/outline/drill files; assembly BOM/CPL excluded')
+ for n in files+['manifest.json','README.md']:z.write(target/n,n)
+print('Packaged 11 unchanged native copper/mask/silkscreen/outline/drill files plus notes/hashes; assembly BOM/CPL excluded')
