@@ -1,6 +1,8 @@
 // Supplier identities verified against retained tsci search results.
 // Listings are not assembly eligibility or an order/quote.
 export const resistorCatalog: Record<string,{mpn:string,lcsc:string}> = {
+  "15k:0603": { "mpn":"RCT0315KFLF", "lcsc":"C177614" },
+  "7.5k:0603": { "mpn":"RC0603FR-077K5L", "lcsc":"C114634" },
   "1k:0603": {
     "mpn": "0603WAF1001T5E",
     "lcsc": "C21190"

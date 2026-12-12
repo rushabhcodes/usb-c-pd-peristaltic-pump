@@ -1,0 +1,38 @@
+{
+  "query": "VOM618A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 17373983,
+      "mfr": "VOM618A-3T",
+      "package": "SOP-4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+110℃ 1 1.1V 100% 120mV@1mA,0.25mA 170mW 200% 3.75kV 4us 50mA 5us 60mA 6V 80V DC Phototransistor SOP-4 Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 2063,
+      "price": 0.5377
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 17689881,
+      "mfr": "VOM618AT",
+      "package": "SOP-4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 78,
+      "price": 0.6737
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 17440741,
+      "mfr": "VOM618A-8X001T",
+      "package": "SOP-4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+110℃ 1 1.1V 120mV@1mA,0.25mA 130% 260% 3.75kV 4us 50mA 5us 6V 80V Phototransistor SOP-4 Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 12,
+      "price": 0.6557
+    }
+  ]
+}

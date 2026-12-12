@@ -1,6 +1,7 @@
 import { McuDecoupling } from './src/mcu-decoupling'
 import { UsbRouting } from './src/usb-routing'
 import { QspiEscape } from './src/qspi-escape'
+import { PowerLayout } from './src/power-layout'
 import { routingPhases } from './src/routing-phases'
 import { A_25SVPF100M } from './imports/A_25SVPF100M'
 import { Protection, HardwareStop, ProtectedAdc } from './src/protection'
@@ -22,8 +23,8 @@ import { R, C, pins } from './src/passives'
 // Revision A1 candidate: protected power path and hardware stop/rearm latch.
 // Release status is determined by generated checks, never by the board title.
 const usbPins = (vbus: string, data: boolean) => pins({
-  pin1:'GND', pin2:'GND', pin3:'GND', pin4:'GND', pin5:'GND', pin6:'GND',
-  pin7:vbus, pin8:vbus, pin17:vbus, pin18:vbus, pin19:'GND', pin20:'GND',
+  pin1:'GND', pin2:'GND', pin3:'GND', pin4:'GND', pin5:'GND',
+  pin7:vbus, pin18:vbus, pin19:'GND',
   pin9:data?'DATA_CC2':'PD_CC2', pin15:data?'DATA_CC1':'PD_CC1',
   ...(data ? {pin11:'USB_DP', pin13:'USB_DP', pin12:'USB_DM', pin14:'USB_DM'} : {}),
 })
@@ -69,7 +70,7 @@ export default () => (
     <net name="GND" isGroundNet nominalTraceWidth={0.4} />
     {['PD_RAW','PD_PROTECTED','MOTOR_12V'].map(name => <Fragment key={name}><net name={name} isPowerNet nominalTraceWidth={1.5} /></Fragment>)}
     {['HOST_5V','HOST_3V3','CORE_1V1'].map(name => <Fragment key={name}><net name={name} isPowerNet nominalTraceWidth={0.3} /></Fragment>)}
-    {signals.map(name => <Fragment key={name}><net name={name} nominalTraceWidth={['MOTOR_A','MOTOR_B'].includes(name)?1.5:undefined} /></Fragment>)}
+    {signals.map(name => <Fragment key={name}><net name={name} nominalTraceWidth={['MOTOR_A','MOTOR_B','PD_CONNECTOR'].includes(name)?1.5:undefined} /></Fragment>)}
     {sheets.map(([name,displayName],i) => <Fragment key={name}><schematicsheet name={name} displayName={displayName} sheetIndex={i} sheetSize={name==='MCU'?'ANSI_B':'A4'}>
       {name==='MCU' && <><netlabel net="GND" connection="U_MCU.TESTEN" schX={-10} schY={1.7} anchorSide="top" /><netlabel net="GND" connection="SW_RESET.pin2" schX={10} schY={-5.5} anchorSide="top" /></>}
 
@@ -167,19 +168,19 @@ export default () => (
     <LMR33630ADDAR name="U_BUCK" pcbX={-11} pcbY={6} schX={-3} schY={3} schWidth={1.96} schHeight={1.2}
       schSheetName="BUCK" schSectionName="BUCKSection" connections={pins({pin1:'GND',pin2:'PD_PROTECTED',pin3:'BUCK_EN',
         pin4:'BUCK_PG',pin5:'BUCK_FB',pin6:'BUCK_VCC',pin7:'BUCK_BOOT',pin8:'BUCK_SW',pin9:'GND'})} />
-    <R name="R_BUCK_EN" value="22k" a="BUCK_EN" pcbX={-16} pcbY={5} schX={-9} schY={-4} sheet="BUCK" />
+    <R name="R_BUCK_EN" value="22k" a="BUCK_EN" pcbX={-16} pcbY={2} schX={-9} schY={-4} sheet="BUCK" />
     <C name="C_BUCK_IN" pcbRotation={270} value="10uF" a="PD_PROTECTED" rating="50V" footprint="1210" pcbX={-11.5} pcbY={-1} schX={-12} schY={3} sheet="BUCK" />
-    <C name="C_BUCK_HF" pcbRotation={90} value="100nF" a="PD_PROTECTED" rating="50V" pcbX={-15.4} pcbY={7.27} schX={-9} schY={3} sheet="BUCK" />
+    <C name="C_BUCK_HF" maxDecouplingTraceLength={2} pcbRotation={90} value="100nF" a="PD_PROTECTED" rating="50V" pcbX={-15.4} pcbY={7.27} schX={-9} schY={3} sheet="BUCK" />
     {[[-17.8,7]].map(([x,y],i) => <C key={i} name={`C_BUCK_IN${i+2}`} value="10uF" a="PD_PROTECTED" rating="50V" footprint="1210" pcbRotation={i===0?90:180} pcbX={x} pcbY={y} schX={-12+i*3} schY={-8} sheet="BUCK" />)}
     <A_25SVPF100M name="C_INPUT_BULK" maxVoltageRating="25V" schShowRatings pcbX={-21} pcbY={-4} schX={-5} schY={-8} schRotation={270} schSheetName="BUCK" schSectionName="BUCKSection" connections={pins({pin1:'PD_PROTECTED',pin2:'GND'})} />
-    <C name="C_BUCK_VCC" value="1uF" a="BUCK_VCC" layer="bottom" pcbX={-6} pcbY={6} schX={-1} schY={-4} sheet="BUCK" />
-    <C name="C_BOOT" value="100nF" a="BUCK_BOOT" b="BUCK_SW" pcbX={-5.8} pcbY={6.6} schX={3} schY={3} sheet="BUCK" />
+    <C name="C_BUCK_VCC" value="1uF" a="BUCK_VCC" maxDecouplingTraceLength={2} pcbRotation={270} pcbX={-6.6} pcbY={4.3} schX={-1} schY={-4} sheet="BUCK" />
+    <C name="C_BOOT" value="100nF" a="BUCK_BOOT" b="BUCK_SW" pcbRotation={90} pcbX={-6.6} pcbY={7.27} schX={3} schY={3} sheet="BUCK" />
     <SRP7028A_100M name="L1" pcbRotation={270} pcbX={-10} pcbY={14} schX={7} schY={3}
       schSheetName="BUCK" schSectionName="BUCKSection" connections={pins({pin1:'BUCK_SW',pin2:'MOTOR_12V'})} />
     {/* SRP7028A-100M: 3.5 A Irms, 6 A Isat (20% drop); thermal qualification pending. */}
     <R name="R_FB_TOP" value="100k" a="MOTOR_12V" b="BUCK_FB" pcbX={-6} pcbY={3} schX={1} schY={1} sheet="BUCK" />
     <R name="R_FB_BOTTOM" value="9.1k" a="BUCK_FB" pcbX={-6} pcbY={0} schX={1} schY={-3} sheet="BUCK" />
-    <C name="C_BUCK_OUT1" value="22uF" a="MOTOR_12V" rating="25V" footprint="1210" pcbX={-12} pcbY={22} schX={11} schY={2} sheet="BUCK" pcbRotation={90} />
+    <C name="C_BUCK_OUT1" value="22uF" a="MOTOR_12V" rating="25V" footprint="1210" pcbX={-13.5} pcbY={22} schX={11} schY={2} sheet="BUCK" pcbRotation={90} />
     <C name="C_BUCK_OUT2" value="22uF" a="MOTOR_12V" rating="25V" footprint="1210" pcbX={-16.5} pcbY={16.5} schX={11} schY={-3} sheet="BUCK" pcbRotation={180} />
 
     <DRV8876PWPR name="U_DRV" pcbX={3} pcbY={16} schX={0} schY={3} schWidth={2.245} schHeight={2}
@@ -194,14 +195,14 @@ export default () => (
     <R name="R_IN1" value="100k" a="PWM_FORWARD" pcbX={-2} pcbY={19} schX={-10} schY={-2} sheet="MOTOR" />
     <R name="R_IN2" value="100k" a="PWM_REVERSE" pcbX={-2} pcbY={22} schX={-10} schY={-6} sheet="MOTOR" />
     <R name="R_FAULT" value="10k" a="HOST_3V3" b="DRV_FAULT_N" pcbX={8} pcbY={12} schX={-6} schY={-2} sheet="MOTOR" />
-    <R name="R_VREF_TOP" value="12k" a="HOST_3V3" b="DRV_VREF" pcbX={7} pcbY={21} schX={-6} schY={-6} sheet="MOTOR" />
+    <R name="R_VREF_TOP" value="12k" a="HOST_3V3" b="DRV_VREF" pcbX={10} pcbY={22} schX={-6} schY={-6} sheet="MOTOR" />
     <R name="R_VREF_BOTTOM" value="10k" a="DRV_VREF" pcbX={10} pcbY={19} schX={-2} schY={-6} sheet="MOTOR" />
     <R name="R_IPROPI" value="1k" a="IPROPI_LOCAL" pcbX={10} pcbY={16} schX={2} schY={-6} sheet="MOTOR" />
     <C name="C_IPROPI" value="10nF" a="IPROPI_LOCAL" layer="bottom" pcbX={13} pcbY={17} schX={6} schY={-6} sheet="MOTOR" />
-    <C name="C_DRV_CP" pcbRotation={90} value="22nF" a="DRV_CPH" b="DRV_CPL" rating="50V" pcbX={2.1} pcbY={21.6} schX={5} schY={5} sheet="MOTOR" />
-    <C name="C_DRV_VCP" pcbRotation={90} value="100nF" a="DRV_VCP" b="MOTOR_12V" rating="16V" pcbX={3.7} pcbY={21.6} schX={9} schY={5} sheet="MOTOR" />
-    <C name="C_DRV_HF" pcbRotation={270} value="100nF" a="MOTOR_12V" rating="50V" pcbX={5.3} pcbY={21.6} schX={5} schY={1} sheet="MOTOR" />
-    <A_25SVPF100M name="C_DRV_BULK" maxVoltageRating="25V" schShowRatings pcbX={-4.5} pcbY={25.3} schX={9} schY={1} schRotation={270} pcbRotation={0} schSheetName="MOTOR" schSectionName="MOTORSection" connections={pins({pin1:'MOTOR_12V',pin2:'GND'})} />
+    <C name="C_DRV_CP" pcbRotation={180} value="22nF" a="DRV_CPH" b="DRV_CPL" rating="50V" pcbX={1.6} pcbY={20.8} schX={5} schY={5} sheet="MOTOR" />
+    <C name="C_DRV_VCP" pcbRotation={270} value="100nF" a="DRV_VCP" b="MOTOR_12V" rating="16V" pcbX={4.15} pcbY={21.75} schX={9} schY={5} sheet="MOTOR" />
+    <C name="C_DRV_HF" pcbRotation={90} value="100nF" a="MOTOR_12V" rating="50V" pcbX={5.75} pcbY={21.75} schX={5} schY={1} sheet="MOTOR" />
+    <A_25SVPF100M name="C_DRV_BULK" maxVoltageRating="25V" schShowRatings pcbX={-5.6} pcbY={25.3} schX={9} schY={1} schRotation={270} pcbRotation={0} schSheetName="MOTOR" schSectionName="MOTORSection" connections={pins({pin1:'MOTOR_12V',pin2:'GND'})} />
     <connector name="J_MOTOR" footprint="jst2_p2mm_ph" pinLabels={{pin1:'A',pin2:'B'}}
       pcbX={14} pcbY={26} pcbRotation={180} schX={12} schY={5} schWidth={0.7}
       schSheetName="MOTOR" schSectionName="MOTORSection" manufacturerPartNumber="B2B-PH-K-S(LF)(SN)" supplierPartNumbers={{jlcpcb:['C131337']}}
@@ -209,7 +210,7 @@ export default () => (
     <TS_1088_AR02016 name="SW_STOP" pcbX={5.5} pcbY={27.5} schX={-6} schY={5} schRotation={270}
       schSheetName="MOTOR" schSectionName="MOTORSection" connections={pins({pin1:'STOP_N',pin2:'GND'})} />
     <R name="R_STOP" value="10k" a="HOST_3V3" b="STOP_N" pcbX={-10} pcbY={19} schX={-6} schY={9} sheet="MOTOR" />
-    <R name="R_PD_SAFE" value="10k" a="PD_QUALIFIED" pcbX={0} pcbY={-10} schX={-14} schY={2} sheet="MOTOR" />
+    <R name="R_PD_SAFE" value="15k" a="PD_QUALIFIED" pcbX={0} pcbY={-10} schX={-14} schY={2} sheet="MOTOR" />
     <R name="R_ADC_SAFE" value="100k" a="CURRENT_ADC" pcbX={16} pcbY={1} schX={-14} schY={-3} sheet="MOTOR" />
     {[
       ['TP_PD','PD_RAW',-13,-20,'PD'],['TP_PROT','PD_PROTECTED',-19,3,'PD'],
@@ -230,10 +231,10 @@ export default () => (
     <silkscreentext text="MOTOR A B" pcbX={10} pcbY={20.5} fontSize={0.8} />
     {/* Keep TESTEN's ground escape clear of the adjacent crystal input.
         The native straight escape otherwise places its via on XIN copper. */}
-    <via name="V_TESTEN_GND" pcbX={6.4} pcbY={-6.5} fromLayer="top" toLayer="bottom"
+    <via name="V_TESTEN_GND" pcbX={6.6} pcbY={-7.2} fromLayer="top" toLayer="bottom"
       holeDiameter="0.3mm" outerDiameter="0.6mm" connectsTo="net.GND" tented />
     <trace name="TESTEN_GROUND" from="U_MCU.pin19" to="V_TESTEN_GND.top" thickness="0.2mm"
-      pcbPath={[{x:-0.999998,y:-3.9}]} />
+      pcbPath={[{x:-0.999998,y:-4.2},{x:-1.4,y:-4.6}]} />
     <trace name="CLOCK_XIN" from="U_MCU.pin20" to="Y1.pin1" thickness="0.2mm"
       pcbPath={[{x:-0.599948,y:-5.4},{x:-2.6,y:-7.4},{x:-2.6,y:-9.4},{x:-1.9,y:-10.1}]} />
     <trace name="CLOCK_DAMP" from="U_MCU.pin21" to="R_XOUT.pin1" thickness="0.2mm"
@@ -244,7 +245,7 @@ export default () => (
     {routingPhases.map(([name,...connections],i)=><Fragment key={name}>
       <autoroutingphase name={`ROUTE_${name}`} phaseIndex={i} connections={connections} />
     </Fragment>)}
-    <Protection /><HardwareStop /><ProtectedAdc />
+    <PowerLayout /><Protection /><HardwareStop /><ProtectedAdc />
     <silkscreentext text="A1 PROTOTYPE" pcbX={-9} pcbY={-0.5} fontSize={0.8} />
   </board>
 )

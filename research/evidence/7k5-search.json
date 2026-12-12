@@ -1,0 +1,16 @@
+{
+  "query": "RC0603FR-077K5L",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 114634,
+      "mfr": "RC0603FR-077K5L",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 7.5kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 547630,
+      "price": 0.0025
+    }
+  ]
+}
