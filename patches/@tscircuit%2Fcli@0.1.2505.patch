@@ -1,0 +1,13 @@
+diff --git a/dist/cli/main.js b/dist/cli/main.js
+index 30ada4600ee810eae782fe0bd7ba33aa07343cd7..eb9db31f19fadc6a53eeeca120f71c2a93f84580 100755
+--- a/dist/cli/main.js
++++ b/dist/cli/main.js
+@@ -460287,7 +460287,7 @@ var convertCircuitJsonToGerberCommands2 = (circuitJson, opts = {}) => {
+           });
+         }
+         copper_glayer.push(...all_pour_commands);
+-        if (element.covered_with_solder_mask === false) {
++        if (element.covered_with_solder_mask === false && isOuterLayerRef2(layer)) {
+           const mask_layer = glayers[getGerberLayerName3(layer, "soldermask")];
+           const maskRegionAperture = getRegionApertureNumber(mask_layer);
+           mask_layer.push(...all_pour_commands.map((command) => command.command_code === "D" ? { ...command, aperture_number: maskRegionAperture } : command));

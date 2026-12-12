@@ -31,5 +31,8 @@
     "circuit-to-svg": "0.0.475"
   },
   "private": true,
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.4.5",
+  "patchedDependencies": {
+    "@tscircuit/cli@0.1.2505": "patches/@tscircuit%2Fcli@0.1.2505.patch"
+  }
 }
