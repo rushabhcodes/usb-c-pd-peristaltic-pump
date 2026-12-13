@@ -1,0 +1,86 @@
+[
+  {
+    "name": "source",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "source",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 4.36,
+    "log": "output/checks/final-source.log"
+  },
+  {
+    "name": "pin_specification",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "pin_specification",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 4.32,
+    "log": "output/checks/final-pin_specification.log"
+  },
+  {
+    "name": "shorts",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "shorts",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 16.96,
+    "log": "output/checks/final-shorts.log"
+  },
+  {
+    "name": "pcb-style",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "pcb-style",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 4.74,
+    "log": "output/checks/final-pcb-style.log"
+  },
+  {
+    "name": "routing-difficulty",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "routing-difficulty",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 40.76,
+    "log": "output/checks/final-routing-difficulty.log"
+  },
+  {
+    "name": "schematic-placement",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "schematic-placement",
+      "output/pump-controller.circuit.json"
+    ],
+    "exit_status": 0,
+    "seconds": 4.12,
+    "log": "output/checks/final-schematic-placement.log"
+  }
+]

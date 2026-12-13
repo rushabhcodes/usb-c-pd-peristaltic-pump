@@ -5,18 +5,18 @@ A1 is a 60 x 60 mm, four-layer tsCircuit development candidate for one external
 RP2040, STUSB4500, TPS26600 protection, LMR33630 buck, DRV8876, a hardware
 stop/rearm latch and powered-off ADC isolation.
 
-**A1 is not fabrication ready.** The current native build has 179 traces,
-201 disconnected ports and final copper violations. Authored MCU/USB paths pass
-local checks; autorouted vias break the USB reference. The buck VCC optocoupler
-load and remaining power/assembly review must be corrected. Offline NVM preparation
-and complete readback comparison exist; live programming is untested. Default firmware keeps actuation disabled and USB
-disconnected pending qualification and a legitimate production USB identity.
-No assembled hardware or physical dosing was validated.
+**A1 is fully routed and its bare-PCB fabrication checks pass.** The final native
+build has 557 traces, 248 through vias, zero native errors and zero shorts/style
+findings. Twenty circuit tests pass. The genuine Gerbers and drills are in
+[the fabrication package](output/fabrication/README.md), with hashes and a
+separate bare-PCB ZIP. This is a review candidate; no order is authorized.
+Assembly DFM (including Y1), production USB identity, NVM programming/readback
+and physical prototype qualification remain. Default firmware disables actuation
+and public USB enumeration. No assembled hardware or dosing was validated.
 
 Editable source is [index.circuit.tsx](index.circuit.tsx), with helpers under src/.
 Genuine CLI snapshots are in [output/__snapshots__](output/__snapshots__); all eight
-schematic sheets are in [output/schematic](output/schematic). These are review
-artifacts, not production files.
+schematic sheets are in [output/schematic](output/schematic). Routing geometry and reproducibility are documented in [routing](routing/README.md).
 
 Read [the A1 engineering review](research/a1-design-review.md) and
 [actual A1 validation](output/a1-validation.json). Earlier A0 decisions/checks are
@@ -29,10 +29,12 @@ bun install --frozen-lockfile
 bun run typecheck
 bun run check:netlist
 bun run check:placement
-bun run build                 # currently nonzero: routing is incomplete
+bun run build                 # imports the verified real routing session
 bun run review:export
 bun test tests
 bun run snapshot:test
+python3 scripts/export_fabrication.py
+bun run review:gate
 ```
 
 The CLI estimate correction is documented in [patches](patches/README.md).
@@ -44,7 +46,7 @@ targets usb-c-load-cell PR #2 at cfc676dcc947cdb352d09067daaf5fc1d4779da3.
 
 The product proposal generator adds actual renders and batch estimates to the
 requested handbook form. Unit cost, target price and dependent profit fields
-remain blank. PDFs stay local for the user. Offline estimates are not supplier
+remain blank. The completed [proposal PDF](proposal/usb-c-pd-pump-product-proposal.pdf) is available for download. Offline estimates are not supplier
 quotations or purchasing approval.
 
-No PR was merged, no components ordered, and no package or release published.
+Source publication and merging do not qualify assembled hardware. No component or board order has been placed.

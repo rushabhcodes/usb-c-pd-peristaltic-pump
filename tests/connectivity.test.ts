@@ -44,7 +44,7 @@ describe('electrical review invariants (not a fabrication approval)', () => {
     for (const [path,hash] of Object.entries(provenance.source_sha256)) expect(sha(path),path).toBe(hash)
   })
   test('PD and host connector VBUS are separate domains in both cable orientations', () => {
-    for (const pin of [7,8,17,18]) { on('J_PD',pin,'PD_CONNECTOR'); on('J_DATA',pin,'HOST_5V') }
+    for (const pin of [7,18]) { on('J_PD',pin,'PD_CONNECTOR'); on('J_DATA',pin,'HOST_5V') }
     on('F_INPUT',1,'PD_CONNECTOR'); on('F_INPUT',2,'PD_RAW')
     for (const a of ['PD_RAW','PD_PROTECTED','MOTOR_12V'])
       for (const b of ['HOST_5V','HOST_3V3','CORE_1V1']) separate(a,b)

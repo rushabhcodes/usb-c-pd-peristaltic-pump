@@ -5,7 +5,8 @@ import json
 from pathlib import Path
 
 errors_path=Path('dist/index/errors.json')
-errors=json.loads(errors_path.read_text()) if errors_path.exists() else []
+native_path=Path('dist/index/circuit.json')
+errors=json.loads(errors_path.read_text()) if errors_path.exists() else [e for e in json.loads(native_path.read_text()) if e.get('type','').endswith('_error')]
 blockers=[e for e in errors if not e.get('type','').endswith('_warning')]
 manifest_path=Path('output/a1-validation.json')
 if not manifest_path.exists():
@@ -27,5 +28,5 @@ else:
         if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest()!=expected:
             blockers.append(dict(type='stale_source',message=f'Rebuild after changing {name}'))
 ready=not blockers
-print(json.dumps(dict(manufacturing_ready=ready,blockers=blockers),indent=2))
+print(json.dumps(dict(bare_pcb_fabrication_checks_passed=ready,scope='bare PCB only; assembly and prototype qualification tracked separately; no order authorization',blockers=blockers),indent=2))
 raise SystemExit(0 if ready else 1)

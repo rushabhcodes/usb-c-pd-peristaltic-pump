@@ -1,0 +1,59 @@
+{
+  "checked_utc": "2026-12-12T19:33:53.808136+00:00",
+  "status": "Datasheet/cached-stock and calculation screen; physical qualification pending",
+  "optocoupler": {
+    "mpn": "VOM618A-3T",
+    "jlcpcb": "C17373983",
+    "stock": 2063,
+    "unit_catalogue_usd": 0.5377,
+    "manufacturer_url": "https://www.vishay.com/docs/83449/vom618a.pdf",
+    "datasheet_sha256": "6fef4c131ab3dcbd60ae9f4f1fa4c9eed25d2b90eead220638de816ef6eadb2a",
+    "revision": "1.3, 2012-12-10",
+    "ctr_percent": [
+      100,
+      200
+    ],
+    "ctr_test_IF_mA": 1,
+    "saturation_test_IF_mA": 1,
+    "saturation_test_IC_mA": 0.25,
+    "VCEsat_max_V": 0.4,
+    "temperature_caveat": "Electrical guarantees quoted at 25 C; temperature/aging margins need physical qualification"
+  },
+  "vcc_correction": "LMR33630 VCC supplies only C_BUCK_VCC (1 uF, 50 V selected; TI minimum 16 V). Power-good LED now fed from MOTOR_12V through 6.8 kohm and shunted by PG while invalid.",
+  "pd_led_screen": {
+    "Rfeed_ohm": 1000,
+    "Rled_each_ohm": 7500,
+    "resistor_tolerance": 0.01,
+    "Vin_contract_min_V": 14.25,
+    "Vf_assumed_max_V": 1.6,
+    "VOL_max_V_at_3mA": 0.4,
+    "controller_draw_assumed_A": 0.001,
+    "IF_each_min_A": 0.0011714434601354873,
+    "assumption_limit": "ST publishes idle draw max 210 uA at VDD=5 V; 1 mA is a screening assumption, not a guaranteed connected-mode maximum. High draw causes loss of permission (fail off); validate operating margin on prototype."
+  },
+  "power_good_screen": {
+    "MOTOR_12V_min_V": 10.8,
+    "Rfeed_max_ohm": 6868,
+    "IF_min_A": 0.0013395457192778102,
+    "HOST_3V3_max_assumed_V": 3.465,
+    "pulldown_min_ohm": 14850,
+    "IC_max_A": 0.00023333333333333333,
+    "HOST_3V3_min_assumed_V": 3.135,
+    "qualified_high_min_V": 2.735,
+    "logic_VIH_V": 2.0
+  },
+  "usb_land_review": {
+    "drawing": "https://gct.co/files/drawings/usb4105.pdf",
+    "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+    "drawing_revision": "5 (2023-12-18)",
+    "physical_smt_lands": 12,
+    "locating_hole_diameter_mm": 0.65,
+    "power_ground_land_width_mm": 0.6,
+    "power_ground_land_length_mm": 1.1500104,
+    "change": "Combine artificial split mating contacts into the manufacturer common solder lands; use capsule ends within the specified rectangular envelope. Drill locations and contact centres retained. Native geometry test requires >=0.20 mm nominal land-to-locating-hole clearance.",
+    "fabricator_capability_url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+    "fabricator_page_sha256": "a4e3c6cda330de6b0238de50c0f2dc26742e3d51234339f37aaa414693173744",
+    "NPTH_to_track_min_mm": 0.2
+  },
+  "power_routes": "Explicit 1.5 mm motor and PD connector paths; short 0.4 mm driver/eFuse necks, 0.6 mm connector/fuse necks. Automatic router neckdown must be disabled for subsequent capture."
+}

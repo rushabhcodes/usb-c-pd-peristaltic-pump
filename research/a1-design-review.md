@@ -1,3 +1,7 @@
+> Historical review checkpoints below describe earlier failed routing attempts.
+> The current result is in [the final fabrication review](final-fabrication-review.md)
+> and [the native validation manifest](../output/a1-validation.json).
+
 # A1 candidate - unfinished fabrication review
 
 A1 is a genuine 60 x 60 mm, four-layer electrical/placement iteration. It is not
@@ -69,11 +73,19 @@ physical transient behavior are not included in these first-order estimates.
    calculator returns 86.08 ohms on JLC04161H-7628 (90 ohms +/-10% target).
    Authored-only checks pass, but final autorouting cuts the L2 reference: the
    exported-copper guard fails. Clock routes remain fixed.
-3. TI forbids using internal buck VCC for external loads. The current power-good
-   LED draw must move to the motor rail. VOM617A was rejected as a low-current
-   replacement: its CTR guarantee is at 5 mA. VOM618A-3T is verified at 1 mA and
-   is a candidate, not yet wired into the board. Finish this correction and the
-   buck/driver high-current-loop audit before release.
+3. On the fabrication-routing branch, buck VCC now supplies only its 1 uF /
+   50 V capacitor. The PG-shunted optocoupler LED is fed from MOTOR_12V through
+   6.8 kohm. Three VOM618A-3T optocouplers replace the earlier parts: their CTR
+   and saturation are specified at 1 mA (25 C). The host pulldown is now 15 kohm
+   to keep its load below the 0.25 mA saturation test current at a screened
+   3.465 V host maximum. PD LED resistors are 7.5 kohm. Screening assumptions
+   and actual stock/datasheet evidence are in evidence/a1-power-layout-review.json.
+   Temperature/aging, dynamic PD supply draw and transient tests remain open.
+   The buck/driver bypass and charge-pump loops, motor outputs, PD connector
+   feed, eFuse/buck feed and 12 V driver feed now have explicit power copper.
+   Eight authored-geometry tests pass (915 assertions); this does not establish
+   full-board routing or fabrication readiness. The published output/ files
+   still describe the failed PR5 candidate until the final import is verified.
 4. M2 head/standoff keepouts (4 mm maximum diameter plus 0.5 mm radial margin)
    pass native placement. Headers now use B-2100S03P-A110 / C124376 and
    B-2100S04P-A110 / C124378 with reviewed 1.1 mm drills. MCU 0402 bypass MPNs

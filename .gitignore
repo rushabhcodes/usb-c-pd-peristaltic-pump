@@ -53,3 +53,6 @@ output/checks/.validation.lock
 # User-delivered proposal PDFs and local visual review pages
 proposal/*.pdf
 proposal/review-page-*.png
+
+# Published proposal requested by the owner; template and review images remain local
+!proposal/usb-c-pd-pump-product-proposal.pdf

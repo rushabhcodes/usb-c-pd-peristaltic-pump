@@ -1,0 +1,98 @@
+[
+  {
+    "name": "authored",
+    "argv": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "build",
+      "debug/manual-layout-only.circuit.tsx",
+      "--autorouter-debug"
+    ],
+    "exit_status": 1
+  },
+  {
+    "name": "specctra",
+    "argv": [
+      "/usr/bin/python3",
+      "scripts/routing_to_specctra.py",
+      "/workspace/usb-c-pd-peristaltic-pump/dist/debug/manual-layout-only/circuit.json",
+      "/workspace/scratch/final-oriented-routing/pump.kicad_pcb"
+    ],
+    "exit_status": 0
+  },
+  {
+    "name": "freerouting",
+    "argv": [
+      "/workspace/tools/jdk-25.0.5.1+2-jre/bin/java",
+      "-Xmx2500m",
+      "-Djava.awt.headless=true",
+      "-jar",
+      "/workspace/tools/freerouting-2.6.0.jar",
+      "--gui.enabled=false",
+      "--usage_and_diagnostic_data.disable_analytics=true",
+      "--router.autorouter.max_passes=50",
+      "--router.optimizer.enabled=false",
+      "--router.max_threads=2",
+      "--router.layers.routable=true,false,true,true",
+      "--router.automatic_neckdown=false",
+      "--router.neck_width_um=200",
+      "--router.copper_to_edge_clearance_um=300",
+      "--router.hole_clearance_um=200",
+      "--router.autorouter.via_touching_pad=false",
+      "--router.plane_as_obstacle=false",
+      "-de",
+      "/workspace/scratch/final-oriented-routing/pump.dsn+/workspace/scratch/final-oriented-routing/pump.kicad_pcb+/workspace/scratch/final-oriented-routing/pump.kicad_pro",
+      "-do",
+      "/workspace/scratch/final-oriented-routing/pump.ses"
+    ],
+    "exit_status": 0
+  },
+  {
+    "name": "session-import",
+    "argv": [
+      "/usr/bin/python3",
+      "scripts/import_routing_session.py",
+      "/workspace/usb-c-pd-peristaltic-pump/dist/debug/manual-layout-only/circuit.json",
+      "/workspace/scratch/final-oriented-routing/pump.kicad_pcb",
+      "/workspace/scratch/final-oriented-routing/pump.ses",
+      "/workspace/usb-c-pd-peristaltic-pump/routing/route-packet.json"
+    ],
+    "exit_status": 0
+  },
+  {
+    "name": "power-paths",
+    "argv": [
+      "/usr/bin/python3",
+      "scripts/audit_power_paths.py",
+      "/workspace/scratch/final-oriented-routing/routed.kicad_pcb",
+      "/workspace/scratch/final-oriented-routing/pump.kicad_pcb"
+    ],
+    "exit_status": 0
+  },
+  {
+    "name": "native-input",
+    "argv": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "build",
+      "debug/freerouting-import.circuit.tsx",
+      "--autorouter-debug"
+    ],
+    "exit_status": 1
+  },
+  {
+    "name": "native-final",
+    "argv": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "build",
+      "debug/freerouting-import.circuit.tsx",
+      "--pcb-png",
+      "--autorouter-debug"
+    ],
+    "exit_status": 0
+  }
+]

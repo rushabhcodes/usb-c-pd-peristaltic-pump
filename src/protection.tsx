@@ -1,5 +1,5 @@
 import { TPS26600PWPR } from '../imports/TPS26600PWPR'
-import { LTV_817S_TA1_C } from '../imports/LTV_817S_TA1_C'
+import { VOM618A_3T } from '../imports/VOM618A_3T'
 import { SMBJ24A_13_F } from '../imports/SMBJ24A_13_F'
 import { SMBJ13A } from '../imports/SMBJ13A'
 import { A_0466002_NRHF } from '../imports/A_0466002_NRHF'
@@ -28,11 +28,11 @@ export function Protection() {
 
     {/* Both HV open-drain outputs must sink: POWER_OK2 alone stays asserted
         after detach (ST DS12499 Table 4), so VBUS_EN_SNK is also required. */}
-    <R name="R_CONTRACT_LED" value="10k" a="PD_VDD" b="CONTRACT_LED" pcbX={-24} pcbY={-8} schX={-10} schY={-7} sheet="PROTECT" />
-    <LTV_817S_TA1_C name="U_CONTRACT" pcbX={-22} pcbY={-14} schX={-5} schY={-7} pcbRotation={90}
+    <R name="R_CONTRACT_LED" value="7.5k" a="PD_VDD" b="CONTRACT_LED" pcbX={-24} pcbY={-8} schX={-10} schY={-7} sheet="PROTECT" />
+    <VOM618A_3T name="U_CONTRACT" pcbX={-22} pcbY={-12} schX={-5} schY={-7}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'CONTRACT_LED',pin2:'PD_OK2_N',pin4:'PERMIT_TOP',pin3:'PERMIT_MID'})} />
-    <R name="R_ATTACH_LED" value="10k" a="PD_VDD" b="ATTACH_LED" pcbX={-24} pcbY={-16.5} schX={2} schY={-7} sheet="PROTECT" />
-    <LTV_817S_TA1_C name="U_ATTACH" pcbX={-22} pcbY={-20} schX={7} schY={-7} pcbRotation={90}
+    <R name="R_ATTACH_LED" value="7.5k" a="PD_VDD" b="ATTACH_LED" pcbX={-24} pcbY={-16.5} schX={2} schY={-7} sheet="PROTECT" />
+    <VOM618A_3T name="U_ATTACH" pcbX={-22} pcbY={-21} schX={7} schY={-7}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'ATTACH_LED',pin2:'PD_EN_N',pin4:'PERMIT_MID',pin3:'PD_PERMIT'})} />
     <R name="R_PERMIT_TOP" value="100k" a="PD_RAW" b="PERMIT_TOP" pcbX={-20} pcbY={-2} schX={2} schY={1} sheet="PROTECT" />
     <R name="R_PERMIT_OFF" value="22k" a="PD_PERMIT" pcbX={-24} pcbY={-3.5} schX={9} schY={-9.5} sheet="PROTECT" />
@@ -52,11 +52,11 @@ export function Protection() {
     <R name="R_BUCK_START" value="100k" a="PD_PROTECTED" b="BUCK_EN" pcbX={-19} pcbY={5} schX={10} schY={-3} sheet="PROTECT" />
 
     {/* The buck PG pin shunts the LED while power is bad. It lights only with
-        VCC alive AND output in its UV/OV window. No PD voltage reaches the MCU. */}
-    <R name="R_POWER_LED" value="1.5k" a="BUCK_VCC" b="BUCK_PG" pcbX={-20} pcbY={19} schX={12} schY={-2} sheet="PROTECT" />
-    <LTV_817S_TA1_C name="U_POWER_GOOD" pcbX={-21.7} pcbY={20} schX={12} schY={-6}
+        the motor output alive AND output in its UV/OV window. No PD voltage reaches the MCU. */}
+    <R name="R_POWER_LED" value="6.8k" a="MOTOR_12V" b="BUCK_PG" pcbX={-20} pcbY={19} schX={12} schY={-2} sheet="PROTECT" />
+    <VOM618A_3T name="U_POWER_GOOD" pcbX={-23} pcbY={21.8} schX={12} schY={-6}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'BUCK_PG',pin2:'GND',pin4:'HOST_3V3',pin3:'PD_QUALIFIED'})} />
-    <SMBJ13A name="D_REGEN" pcbX={-14.2} pcbY={27.3} schX={10} schY={6}
+    <SMBJ13A name="D_REGEN" pcbX={-15.5} pcbY={27.3} schX={10} schY={6}
       schSheetName="SAFETY" schSectionName="SAFETYSection" connections={pins({pin1:'MOTOR_12V',pin2:'GND'})} />
     <SS34 name="D_BUCK_REVERSE" pcbX={-4.5} pcbY={16} schX={6} schY={7} schRotation={180} pcbRotation={90}
       schSheetName="PROTECT" schSectionName="PROTECTSection" connections={pins({pin1:'PD_PROTECTED',pin2:'MOTOR_12V'})} />
