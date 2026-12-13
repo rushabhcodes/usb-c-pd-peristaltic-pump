@@ -10,5 +10,5 @@ Refresh the batch model with `python3 scripts/estimate_batches.py`. Install
 owner-supplied handbook form with current native tsci renders. The generator
 checks the template SHA256 and reads the finished PDF back to assert all twelve
 unit-cost, target-price and dependent calculation fields are blank. It downloads
-the public template only if the local file is missing. PDFs and review PNGs stay
-local. No submission, purchase or publication is performed.
+the public template only if the local file is missing. The completed product proposal PDF is published in this directory for download.
+The upstream template PDF and review PNGs stay local. No submission, purchase or publication is performed.

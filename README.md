@@ -46,7 +46,7 @@ targets usb-c-load-cell PR #2 at cfc676dcc947cdb352d09067daaf5fc1d4779da3.
 
 The product proposal generator adds actual renders and batch estimates to the
 requested handbook form. Unit cost, target price and dependent profit fields
-remain blank. PDFs stay local for the user. Offline estimates are not supplier
+remain blank. The completed [proposal PDF](proposal/usb-c-pd-pump-product-proposal.pdf) is available for download. Offline estimates are not supplier
 quotations or purchasing approval.
 
-No PR was merged, no components ordered, and no package or release published.
+Source publication and merging do not qualify assembled hardware. No component or board order has been placed.
