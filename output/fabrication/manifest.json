@@ -1,0 +1,25 @@
+{
+  "scope": "bare PCB fabrication review; no ordering authorization",
+  "circuit_sha256": "29df8d1db9358dc6425a21add9c991ba01c0013f570d7b091f98d83ef5cdcd3b",
+  "outline_mm": [
+    60,
+    60
+  ],
+  "layers": 4,
+  "through_plated_holes": 265,
+  "nonplated_holes": 8,
+  "plated_slots": 8,
+  "files": {
+    "F_Cu.gbr": "a661006a767493f70bea837f31c175cd71eb7d3b10e87e21b4a4848ae5f4ceeb",
+    "In1_Cu.gbr": "cccdd76366e112429f0fda51ccccb4cc64a6372051931765247960efbd5a2407",
+    "In2_Cu.gbr": "7f57694167c6e96ebdd09bc0cad0846a5444a965a107c53f2cde01afc9fb535c",
+    "B_Cu.gbr": "132b9f11c54a5dd010d2b15c702d73d9c978d50b5373967d93b4ff658c5ba44b",
+    "F_Mask.gbr": "c369acd5693eeffbd4754342963d236fce2ae5346dcddb81e6e3d7dcd6a9bb8e",
+    "B_Mask.gbr": "200a0f19b2fdb638f5f6400df3accc483d13b52d8959f8f4e74dacfccbbff4df",
+    "F_SilkScreen.gbr": "6a93a0e99f3db0b6475c4bba9be2072df6f43d8bd2e1be6f104dfff393996cc4",
+    "B_SilkScreen.gbr": "1ceedeab775d43d88a628a8faa24ee2734c9b5330194fe80c91442760257985e",
+    "Edge_Cuts.gbr": "cd974fc932cb755175ef2da4a358d837505d8d869b30640bb4c58a19b8721ca8",
+    "drill-L1-L4.drl": "6e8931164156da66eecaa31c228d195f9fc4af96bc78b2f4881159a90e49c308",
+    "drill_npth.drl": "4a76582691eeb711636cb1976177fc80151ae6388517ecc3773c066aa82ede56"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "type": "pcb_trace_error",
+    "pcb_trace_error_id": "max_via_count_exceeded_source_trace_59",
+    "error_type": "pcb_trace_error",
+    "message": "PCB trace uses 2 vias, exceeding the 0 maximum",
+    "pcb_trace_id": "source_net_61__source_trace_59__source_trace_100__source_trace_106_mst1_0",
+    "source_trace_id": "source_trace_59",
+    "pcb_component_ids": [
+      "pcb_component_10"
+    ],
+    "pcb_port_ids": [
+      "pcb_port_64"
+    ],
+    "subcircuit_id": "subcircuit_source_group_0"
+  }
+]

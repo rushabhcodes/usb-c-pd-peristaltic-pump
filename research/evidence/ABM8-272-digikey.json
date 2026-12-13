@@ -1,0 +1,41 @@
+{
+  "query": "ABM8-272-T3",
+  "results": [
+    {
+      "digikey_product_number": "535-ABM8-272-T3CT-ND",
+      "supplier_part_number": "535-ABM8-272-T3CT-ND",
+      "mfr": "ABM8-272-T3",
+      "manufacturer": "Abracon LLC",
+      "package": "4-SMD, No Lead",
+      "description": "CRYSTAL 12.0000MHZ 10PF SMD",
+      "detailed_description": "12 MHz ±30ppm Crystal 10pF 50 Ohms 4-SMD, No Lead",
+      "stock": 18176,
+      "price": 0.69,
+      "category": "Crystals, Oscillators, Resonators",
+      "subcategory": "Crystals, Oscillators, Resonators",
+      "product_url": "https://www.digikey.com/en/products/detail/abracon-llc/ABM8-272-T3/22472366",
+      "datasheet_url": "https://abracon.com/datasheets/ABM8-272-T3.pdf",
+      "photo_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/6846/MFG_535%7E4SMD-.80-3.2X2.5%7E%7E4.jpg",
+      "normally_stocking": true,
+      "discontinued": false,
+      "marketplace": false,
+      "parameters": {
+        "Type": "MHz Crystal",
+        "Frequency": "12 MHz",
+        "Frequency Stability": "±30ppm",
+        "Frequency Tolerance": "±30ppm",
+        "Load Capacitance": "10pF",
+        "ESR (Equivalent Series Resistance)": "50 Ohms",
+        "Operating Mode": "Fundamental",
+        "Operating Temperature": "-40°C ~ 85°C",
+        "Ratings": "-",
+        "Mounting Type": "Surface Mount",
+        "Package / Case": "4-SMD, No Lead",
+        "Supplier Device Package": "4-SMD (3.2x2.5)",
+        "Size / Dimension": "0.126\" L x 0.098\" W (3.20mm x 2.50mm)",
+        "Height - Seated (Max)": "0.031\" (0.80mm)"
+      },
+      "source": "digikey"
+    }
+  ]
+}

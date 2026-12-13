@@ -1,0 +1,38 @@
+{
+  "query": "USB4105-GF-A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 3025063,
+      "mfr": "USB4105-GF-A-060",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 12P 48V 5A Black Female Surface Mount, Right Angle Type-C USB 2.0 SMD USB Connectors ROHS",
+      "stock": 3140,
+      "price": 1.0065
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 3020560,
+      "mfr": "USB4105-GF-A",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 12P 48V 5A Black Female Surface Mount, Right Angle Type-C USB 2.0 SMD USB Connectors ROHS",
+      "stock": 1239,
+      "price": 1.0228
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5184243,
+      "mfr": "USB4105-GF-A-120",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 16P 48V 5A Black Female Type-C USB 2.0 SMD USB Connectors ROHS",
+      "stock": 846,
+      "price": 0.916
+    }
+  ]
+}

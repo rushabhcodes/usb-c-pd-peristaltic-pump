@@ -1,0 +1,38 @@
+{
+  "query": "RP2040",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2040,
+      "mfr": "RP2040",
+      "package": "LQFN-56(7x7)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "12bit 133MHz 30 LQFN-56(7x7) Microcontrollers (MCU/MPU/SOC) ROHS",
+      "stock": 44898,
+      "price": 0.9966
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5350143,
+      "mfr": "RP2040-Zero",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "- Development Boards & Kits ROHS",
+      "stock": 111,
+      "price": 6.0731
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5374683,
+      "mfr": "RP2040-LCD-1.28",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "- Development Boards & Kits ROHS",
+      "stock": 6,
+      "price": 19.8348
+    }
+  ]
+}

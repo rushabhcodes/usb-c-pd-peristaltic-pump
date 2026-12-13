@@ -1,0 +1,34 @@
+{
+  "url": "https://www.adafruit.com/product/1150",
+  "checked_utc": "2026-12-12T13:52:55.493062+00:00",
+  "http_status": 200,
+  "public_structured_data": [
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.adafruit.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.adafruit.com/search?g=1&q={search_term}",
+        "query-input": "required name=search_term"
+      }
+    },
+    {
+      "@context": "http://schema.org",
+      "@type": "Product",
+      "name": "Peristaltic Liquid Pump with Silicone Tubing - 12V DC Power",
+      "description": "Move fluid safely from here to there with this very nice little pump. Unlike most liquid pumps, this is a peristaltic type - the pump squishes the silicone tubing that contains the liquid instead of impelling it directly. The upshot? The pump never touches the fluid which makes this an excellent choice for any food/drink/sterile based pumping such as for making drink-bots or gardening robots!The pump is basically a geared down DC motor, so it has a lot of torque. Inside the pump is a &#39;clover&#39; pattern of rollers. As the motor turns, the clover presses on the tube to press the fluid though. The pump does not need to be primed and in fact can self-prime itself with water a half meter with ease. You can PWM the motor to speed up or slow down the flow rate and if you connect the motor the other way it will move fluid the other direction. Works great with either a power transistor (basic on/off) or a motor driver chip such as the L293D.",
+      "sku": 1150,
+      "offers": {
+        "@type": "Offer",
+        "availability": "http://schema.org/InStock",
+        "price": "24.9500",
+        "priceCurrency": "USD",
+        "itemCondition": "http://schema.org/NewCondition",
+        "url": "https://adafruit.com/product/1150",
+        "description": "Move fluid safely from here to there with this very nice little pump. Unlike most liquid pumps, this is a peristaltic type - the pump squishes the silicone tubing that contains the liquid instead of impelling it directly. The upshot? The pump never touches the fluid which makes this an excellent choice for any food/drink/sterile based pumping such as for making drink-bots or gardening robots!The pump is basically a geared down DC motor, so it has a lot of torque. Inside the pump is a &#39;clover&#39; pattern of rollers. As the motor turns, the clover presses on the tube to press the fluid though. The pump does not need to be primed and in fact can self-prime itself with water a half meter with ease. You can PWM the motor to speed up or slow down the flow rate and if you connect the motor the other way it will move fluid the other direction. Works great with either a power transistor (basic on/off) or a motor driver chip such as the L293D.We&#39;ve also got a version that works well with 5V or 6V DC power.Please note The pump comes with a bit of silicone tubing already installed and two 1/2 meter pieces attached on with barbed connectors. However, the silicone tubing is not sterile and might be dirty on its way to you. Before using, the tubing must be sterilized! The included tubing is also not rated FDA or USDA compliant and is only meant for basic testing of the pump. If you need to purchase FDA/USDA compliant tubing for use with your food-hacking project check out McMaster-Carr. &nbsp;They have many types of silicone tubing available by the foot! We also have a meter of silicone tubing you can pick up right nowWikipedia has a great article on peristaltic pumps, please check it out for more details on how these devices work!"
+      }
+    }
+  ],
+  "qualification": "reference only; startup/stall/tubing/flow unmeasured"
+}

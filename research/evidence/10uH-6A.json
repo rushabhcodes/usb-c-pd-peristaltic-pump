@@ -1,0 +1,115 @@
+{
+  "query": "10uH 6A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 167879,
+      "mfr": "FNR4030S100MT",
+      "package": "SMD,4x4mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.6A 10uH 130mΩ 2.4A Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+      "stock": 199969,
+      "price": 0.0514
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 82398,
+      "mfr": "SWPA4020S100MT",
+      "package": "SMD,4x4mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.6A 10uH 215mΩ 900mA ±20% SMD,4x4mm Power Inductors ROHS",
+      "stock": 26213,
+      "price": 0.0535
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2880077,
+      "mfr": "TMPA0605S-100MN-D",
+      "package": "SMD,7.3x6.6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 44mΩ 6A 6A ±20% SMD,7.3x6.6mm Power Inductors ROHS",
+      "stock": 13365,
+      "price": 0.2767
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 20244098,
+      "mfr": "TMS322512ALM-100MTAA",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 5846,
+      "price": 0.3324
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1882517,
+      "mfr": "TFM322512ALVA100MTAA",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.4A 1.6A 10uH 305mΩ ±20% 1210 Inductors (SMD) ROHS",
+      "stock": 2978,
+      "price": 0.9507
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2687402,
+      "mfr": "SRP7028A-100M",
+      "package": "SMD,7.3x6.6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 3.5A 6A 75mΩ ±20% SMD,7.3x6.6mm Power Inductors ROHS",
+      "stock": 2749,
+      "price": 0.8262
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 144391,
+      "mfr": "LQH5BPN100MT0L",
+      "package": "2020",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.6A 106mΩ 10uH 2A ±20% 2020 Power Inductors ROHS",
+      "stock": 2674,
+      "price": 0.7065
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2829000,
+      "mfr": "PSCLAQ0905-100N",
+      "package": "SMD-4P,9.2x6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+105℃ 1.6A 10uH@100kHz 2 200Ω@100kHz 80V 80V 80V 80mΩ SMD-4P,9.2x6mm Common Mode Filters ROHS",
+      "stock": 2114,
+      "price": 0.6327
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2662499,
+      "mfr": "744226S",
+      "package": "SMD-4P,9.2x6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.6A 10uH@1kHz 2 80mΩ 920Ω@110MHz SMD-4P,9.2x6mm Common Mode Filters ROHS",
+      "stock": 1666,
+      "price": 2.1604
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2651140,
+      "mfr": "SRF0905-100Y",
+      "package": "SMD-4P,9.2x6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1.6A 10uH@1kHz 2 200Ω@300MHz 500V 80V 80mΩ SMD-4P,9.2x6mm Common Mode Filters ROHS",
+      "stock": 1038,
+      "price": 1.0278
+    }
+  ]
+}

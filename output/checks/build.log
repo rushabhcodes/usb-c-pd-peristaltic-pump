@@ -1,0 +1,58 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+Wrote debug artifact: dist/autorouter-debug/placement-unrouted.png
+Autorouting <board#1125 /> phase 1/1 start: connections=65, obstacles=328, previous_traces=0, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/dae582a7
+  connections: net.GND, net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.PD_CC1, net.PD_CC2, net.DATA_CC1, net.DATA_CC2, net.USB_DP, net.USB_DM, net.LED_READY_A, net.LED_STATUS_A, net.STATUS_LED_GPIO, net.MCU_DP, net.MCU_DM, net.PD_SENSE, net.PD_DISCH, net.PD_SCL, net.PD_SDA, net.PD_1V2, net.PD_2V7, net.PD_PROG_VIO, net.BUCK_EN, net.BUCK_PG, net.BUCK_FB, net.BUCK_VCC, net.BUCK_BOOT, net.BUCK_SW, net.MOTOR_A, net.MOTOR_B, net.DRV_CPH, net.DRV_CPL, net.DRV_VCP, net.DRV_SLEEP, net.DRV_FAULT_N, net.DRV_VREF, net.IPROPI_LOCAL, net.PWM_FORWARD, net.PWM_REVERSE, net.ENABLE_REQUEST, net.STOP_N, net.PD_QUALIFIED, net.CURRENT_ADC, net.RUN, net.QSPI_CS, net.BOOT_CS, net.QSPI_CLK, net.QSPI_D0, net.QSPI_D1, net.QSPI_D2, net.QSPI_D3, net.XIN, net.XOUT, net.XTAL_OUT, net.SWCLK, net.SWDIO, 
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=2480 elapsed=4.6s
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityRouteSolver steps=12 progress=54% iterations_per_second=0 elapsed=14.7s
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityRepairSolver steps=47 progress=61% iterations_per_second=0 elapsed=24.8s
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=pipeline9JointDrcRepairSolver steps=67 progress=83% iterations_per_second=8192 elapsed=35.0s
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=powerTraceExpansionSolver steps=90 progress=96% iterations_per_second=1062 elapsed=45.9s
+  phase 1/1 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=powerTraceExpansionSolver steps=115 progress=98% iterations_per_second=5444 elapsed=56.0s
+  hardest connections: R_RUN.pin2 -> U_MCU.RUN (1250 iters), C_IO33.pin1 -> U_MCU.IOVDD1 (1233 iters), C_DVDD23.pin1 -> U_MCU.DVDD2 (966 iters), R_STOP.pin2 -> U_MCU.GPIO17 (842 iters), C_DVDD23.pin2 -> Y1.pin4 (544 iters)
+  phase 1/1 done: routed_traces=221, jumpers=0, errors=0, elapsed=67.4s
+Wrote debug artifact: dist/autorouter-debug/phase-0-routed.png
+Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+Wrote debug artifact: dist/autorouter-debug/board.meta.json
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "RP2040, QSPI and clock" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+Port SBU1 on J_DATA is missing a trace
+Port SBU2 on J_DATA is missing a trace
+Port SBU1 on J_PD is missing a trace
+Port DP2 on J_PD is missing a trace
+Port DN1 on J_PD is missing a trace
+Port DP1 on J_PD is missing a trace
+Port DN2 on J_PD is missing a trace
+Port SBU2 on J_PD is missing a trace
+L1 may not have availability from jlcpcb (C2687402).
+chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+chip "U_PD": the courtyard could not be checked because numbered pad positions do not match the STUSB4500QTR reference footprint. Check the selected package and pin layout.
+pushbutton "SW_BOOT": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+pushbutton "SW_RESET": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+chip "U_MCU": the courtyard has 3.32 mm² less area than the RP2040 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+connector "J_PD": the courtyard could not be checked because numbered pad positions do not match the USB4105-GF-A reference footprint. Check the selected package and pin layout.
+connector "J_DATA": the courtyard could not be checked because numbered pad positions do not match the USB4105-GF-A reference footprint. Check the selected package and pin layout.
+chip "U_BUCK": the courtyard has 2.43 mm² less area than the LMR33630ADDAR reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+U_LDO may not have availability from jlcpcb (C51118).
+chip "U_FLASH": the courtyard could not be checked because numbered pad positions do not match the W25Q16JVSSIQ reference footprint. Check the selected package and pin layout.
+connector "J_MOTOR": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C131337 reference footprint. Check the selected package and pin layout.
+U_ESD may not have availability from jlcpcb (C7519).
+U_BUCK may not have availability from jlcpcb (C841384).
+… 61 more supplier_footprint_mismatch_warning not shown
+DRC could not complete (routing): source_net_0_mst34_0: Cannot complete boolean operation
+1 error(s), all written to dist/index/errors.json:
+  1  source_runtime_error
+Generating preview images...
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic PNG...
+[index] Written schematic.png
+
+Build complete
+  Circuits  0 passed 1 failed
+  Options   pcb-png, schematic-png, autorouter-debug, autorouter-timeout
+  Output    dist
+
+⚠ Build completed with errors
+Build exiting with code 1: circuit build errors occurred

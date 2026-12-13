@@ -1,0 +1,115 @@
+{
+  "query": "19-217",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2986060,
+      "mfr": "19-217/R6C-AL1M2VY/6T",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 2.2V 28.5mcd 5mA 60mW 617.5nm~633.5nm 632nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS",
+      "stock": 2771843,
+      "price": 0.0149
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2986058,
+      "mfr": "19-217/BHC-ZL1M2RY/6T",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 28.5mcd 3.1V 40mW 465nm~475nm 468nm 5mA Blue Discrete Diode Water Clear 0603 LED Indication - Discrete ROHS",
+      "stock": 1617541,
+      "price": 0.0171
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2986030,
+      "mfr": "19-217/G7C-AN1P2/6T",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 25mA 2V 569.5nm~577.5nm 575nm 60mW Discrete Diode Water Clear Yellow Green 0603 LED Indication - Discrete ROHS",
+      "stock": 1544367,
+      "price": 0.0157
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2986059,
+      "mfr": "19-217/GHC-YR1S2/6T",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 25mA 3.3V 518nm 520nm~535nm 95mW Discrete Diode Emerald Green Water Clear 0603 LED Indication - Discrete ROHS",
+      "stock": 844834,
+      "price": 0.0169
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2836319,
+      "mfr": "SRV05-4",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 0.6pF 12V 1uA 4.5A@8/20us 5V 60W@8/20us 9V ESD Four channels SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 543592,
+      "price": 0.0259
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7496853,
+      "mfr": "F.1615.00003/P4-1615R1G1TA2-06T-001",
+      "package": "SMD-4P,1.6x1.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 2.1V、2.8V 50mcd、350mcd 517nm、628nm 520nm~525nm、619nm~624nm 5mA 60mW、90mW Discrete Diode Red, Emerald Green SMD-4P,1.6x1.5mm LED Indication - Discrete ROHS",
+      "stock": 145600,
+      "price": 0.0189
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 47023116,
+      "mfr": "RVT35V47M6X8",
+      "package": "SMD,D6.3xL7.7mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 105299,
+      "price": 0.0474
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2962368,
+      "mfr": "HC-PA-T",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100V 22~28 PA Phosphor bronze Tin - Housing Contact ROHS",
+      "stock": 104075,
+      "price": 0.0111
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 962342,
+      "mfr": "ES8311",
+      "package": "QFN-20-EP(3x3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 0uA 1.8V~3.3V QFN-20-EP(3x3) Audio Interface ICs ROHS",
+      "stock": 94519,
+      "price": 0.5573
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2986063,
+      "mfr": "19-217/Y5C-AP1Q2/6T",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 25mA 2V 585.5nm~594.5nm 591nm 60mW Discrete Diode Water Clear Yellow 0603 LED Indication - Discrete ROHS",
+      "stock": 86950,
+      "price": 0.0178
+    }
+  ]
+}

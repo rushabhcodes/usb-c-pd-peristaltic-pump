@@ -1,0 +1,18 @@
+{
+  "query": "C841384",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 841384,
+      "mfr": "LMR33630ADDAR",
+      "package": "ESOP-8",
+      "description": "-40℃~+125℃@(TJ) 1 1V~24V 24uA 3.8V~36V 3A 400kHz Adjustable Buck Buck Built-in Yes ESOP-8 DC-DC Converters ROHS",
+      "is_basic": false,
+      "is_preferred": false,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.7376,
+      "stock_checked_at": "2026-11-11T13:33:59.000Z"
+    }
+  ]
+}

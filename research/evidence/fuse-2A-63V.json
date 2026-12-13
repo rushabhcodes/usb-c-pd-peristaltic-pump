@@ -1,0 +1,115 @@
+{
+  "query": "2A 63V fuse",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 3105,
+      "mfr": "0466002.NRHF",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+90℃ 0.2326 1.6mm 2A 3.2mm 50A 63V 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 38517,
+      "price": 0.0676
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 136345,
+      "mfr": "JFC1206-1200FS",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 0.41 1.6mm 2A 3.2mm 50A 63V 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 35255,
+      "price": 0.0609
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 187611,
+      "mfr": "0468002.NRHF",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+90℃ 0.506 1.6mm 2A 3.2mm 35A、50A 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 24470,
+      "price": 0.0807
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 52988543,
+      "mfr": "LTC0603-1200TS",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 0.126 0.81mm 1.6mm 2A 50A 63V One-time fuse 0603 Disposable fuses ROHS",
+      "stock": 19351,
+      "price": 0.0405
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 354895,
+      "mfr": "1206T2A63V",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 0.6mm 1.036 1.6mm 2A 3.2mm 50A 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 11219,
+      "price": 0.0563
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 3158638,
+      "mfr": "SF-1206S200-2",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-20℃~+105℃ 0.339 1.6mm 2A 3.2mm 50A@63VDC 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 9174,
+      "price": 0.3336
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 163132,
+      "mfr": "CFS12V6T2R0",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-20℃~+105℃ 0.339 1.6mm 2A 3.2mm 50A 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 7931,
+      "price": 0.0435
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 182310,
+      "mfr": "12H1200C",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 0.65mm 1.6mm 2A 3.2mm 50A 63V Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 7877,
+      "price": 0.0422
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 355683,
+      "mfr": "12 100.2",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 0.41 0.6mm 1.6mm 2A 3.2mm 300A Surface Mount Fuse 1206 Disposable fuses ROHS",
+      "stock": 5825,
+      "price": 0.0507
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2838885,
+      "mfr": "0603FA-2HF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 0.1153 0.8mm 1.6mm 2A 50A@63VDC 63V Surface Mount Fuse 0603 Disposable fuses ROHS",
+      "stock": 4618,
+      "price": 0.0597
+    }
+  ]
+}

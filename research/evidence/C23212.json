@@ -1,0 +1,18 @@
+{
+  "query": "C23212",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 23212,
+      "mfr": "0603WAF6801T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 6.8kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.0023,
+      "stock_checked_at": "2026-12-10T18:41:27.000Z"
+    }
+  ]
+}

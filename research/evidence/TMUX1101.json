@@ -1,0 +1,38 @@
+{
+  "query": "TMUX1101",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 47117642,
+      "mfr": "TPTMUX1101DBVR",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 3026,
+      "price": 0.459
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1852057,
+      "mfr": "TMUX1101DBVR",
+      "package": "SOT-23-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.08V~5.5V 1.8Ω 17pF 1:1 300MHz SOT-23-5 Analog Switches, Multiplexers ROHS",
+      "stock": 215,
+      "price": 2.2899
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2673506,
+      "mfr": "TMUX1101DCKR",
+      "package": "SC-70-5",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1 1.08V~5.5V 1.8Ω 17pF 1:1 300MHz Bidirectional analog channel、Fault protection SC-70-5 Analog Switches, Multiplexers ROHS",
+      "stock": 17,
+      "price": 1.5818
+    }
+  ]
+}

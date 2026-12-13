@@ -1,0 +1,27 @@
+{
+  "query": "0603 9.09k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 273754,
+      "mfr": "RC0603FR-07309KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 309kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 25471,
+      "price": 0.0052
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22992,
+      "mfr": "0603WAF3091T5E",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 3.09kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 9418,
+      "price": 0.0023
+    }
+  ]
+}

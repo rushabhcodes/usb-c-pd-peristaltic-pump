@@ -1,0 +1,17 @@
+{
+  "query": "C21122",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 21122,
+      "mfr": "CL10B223KB8NNNC",
+      "package": "0603",
+      "description": "22nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": null,
+      "price": 0.0075,
+      "stock_checked_at": "2026-11-10T09:32:22.000Z"
+    }
+  ]
+}

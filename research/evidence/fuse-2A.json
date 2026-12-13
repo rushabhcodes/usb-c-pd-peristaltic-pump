@@ -1,0 +1,115 @@
+{
+  "query": "0467 2A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 187605,
+      "mfr": "0467002.NRHF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+90℃ 0.1891 0.8mm 1.6mm 2A 32V 32V 35A Surface Mount Fuse 0603 Disposable fuses ROHS",
+      "stock": 16060,
+      "price": 0.0828
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5338474,
+      "mfr": "UF2G",
+      "package": "SMB",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-50℃~+150℃ 10uA@400V 1V@2A 2A 400V 50A 50ns SMB Fast Recovery / High Efficiency Diodes ROHS",
+      "stock": 4605,
+      "price": 0.0676
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 48970305,
+      "mfr": "RYHS6.3V470UF5*8",
+      "package": "插件,D5xL8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1954,
+      "price": 0.0991
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 20599741,
+      "mfr": "ABS210A",
+      "package": "ABS",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1335,
+      "price": 0.0912
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 23397252,
+      "mfr": "WF-1A396A3P-R",
+      "package": "插件,P=3.96mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1007,
+      "price": 0.052
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 48970314,
+      "mfr": "RYHS16V68UF6*5",
+      "package": "插件,D6.3xL5.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 923,
+      "price": 0.1012
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 23397203,
+      "mfr": "WF-1E200A13P",
+      "package": "SMD,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 295,
+      "price": 0.0966
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 498600,
+      "mfr": "640467-1",
+      "package": "插件,P=6.35mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 12A 1x5P 5 5P 6.35mm 600V PA Phosphor bronze Through Hole Tin UL94V-2 插件,P=6.35mm Wire To Board Connector ROHS",
+      "stock": 265,
+      "price": 1.4687
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5441026,
+      "mfr": "HC-XHL-2A",
+      "package": "插件,P=2.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 14.1mm 1x2P 2 2.5mm 250V 2P 3A 5.8mm 7.5mm Brass PA Through Hole Tin White With column Plugin,P=2.5mm Wire To Board Connector ROHS",
+      "stock": 251,
+      "price": 0.0744
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5161090,
+      "mfr": "SMA2Z22A",
+      "package": "SMA",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 Independent 12Ω 20.9V~23.1V 22V 2W 500nA@16.7V 750Ω SMA Zener Diodes ROHS",
+      "stock": 237,
+      "price": 0.1118
+    }
+  ]
+}

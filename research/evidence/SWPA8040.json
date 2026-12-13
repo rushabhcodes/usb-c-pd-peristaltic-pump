@@ -1,0 +1,49 @@
+{
+  "query": "SWPA8040",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 16853,
+      "mfr": "SWPA8040S150MT",
+      "package": "SMD,8x8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "15uH 2.6A 3.4A 47mΩ ±20% SMD,8x8mm Power Inductors ROHS",
+      "stock": 15035,
+      "price": 0.1349
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 83467,
+      "mfr": "SWPA8040S330MT",
+      "package": "SMD,8x8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.8A 126mΩ 2.05A 33uH ±20% SMD,8x8mm Power Inductors ROHS",
+      "stock": 4624,
+      "price": 0.1735
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 84609,
+      "mfr": "SWPA8040S180MT",
+      "package": "SMD,8x8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "18uH 2.4A 2.7A 53mΩ ±20% SMD,8x8mm Power Inductors ROHS",
+      "stock": 790,
+      "price": 0.1323
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5363684,
+      "mfr": "APSWPA8040S180MTF",
+      "package": "SMD,8x8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 35,
+      "price": 0.153
+    }
+  ]
+}

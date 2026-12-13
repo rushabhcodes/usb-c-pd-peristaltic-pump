@@ -1,0 +1,14 @@
+bun test v1.4.5 (a7733435c)
+
+tests/usb-layout.test.ts:
+(pass) the exported L2 ground copper covers the long USB trace widths [16.06ms]
+(pass) USB long pair stays on L1 with 0.15 mm coupled gap and bounded skew [11.50ms]
+(pass) flash bypass exposed copper gap is below 1 mm [0.97ms]
+
+tests/mcu-layout.test.ts:
+(pass) RP2040 bypass paths have one explicit barrel and bounded conductor length [22.44ms]
+
+ 4 pass
+ 0 fail
+ 434 expect() calls
+Ran 4 tests across 2 files. [116.00ms]

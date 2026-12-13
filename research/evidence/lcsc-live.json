@@ -1,0 +1,94 @@
+[
+  {
+    "code": "C2678061",
+    "url": "https://www.lcsc.com/product-detail/C2678061.html",
+    "retrieved_utc": "2026-12-12T13:22:42.890786+00:00",
+    "http_status": 200,
+    "mpn": "STUSB4500QTR",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.lcsc.com/product-detail/C2678061.html",
+      "priceCurrency": "USD",
+      "price": 1.6176,
+      "itemCondition": "http://schema.org/NewCondition",
+      "availability": "http://schema.org/InStock",
+      "inventoryLevel": 4013,
+      "seller": {
+        "@type": "Organization",
+        "name": "LCSC Electronics",
+        "url": "https://www.lcsc.com/"
+      },
+      "description": ""
+    },
+    "assembly_eligibility": "unverified"
+  },
+  {
+    "code": "C720477",
+    "url": "https://www.lcsc.com/product-detail/C720477.html",
+    "retrieved_utc": "2026-12-12T13:22:44.154596+00:00",
+    "http_status": 200,
+    "mpn": "TS-1088-AR02016",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.lcsc.com/product-detail/C720477.html",
+      "priceCurrency": "USD",
+      "price": 0.0278,
+      "itemCondition": "http://schema.org/NewCondition",
+      "availability": "http://schema.org/InStock",
+      "inventoryLevel": 919930,
+      "seller": {
+        "@type": "Organization",
+        "name": "LCSC Electronics",
+        "url": "https://www.lcsc.com/"
+      },
+      "description": ""
+    },
+    "assembly_eligibility": "unverified"
+  },
+  {
+    "code": "C2986030",
+    "url": "https://www.lcsc.com/product-detail/C2986030.html",
+    "retrieved_utc": "2026-12-12T13:22:44.856809+00:00",
+    "http_status": 200,
+    "mpn": "19-217/G7C-AN1P2/6T",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.lcsc.com/product-detail/C2986030.html",
+      "priceCurrency": "USD",
+      "price": 0.0075,
+      "itemCondition": "http://schema.org/NewCondition",
+      "availability": "http://schema.org/InStock",
+      "inventoryLevel": 1517000,
+      "seller": {
+        "@type": "Organization",
+        "name": "LCSC Electronics",
+        "url": "https://www.lcsc.com/"
+      },
+      "description": ""
+    },
+    "assembly_eligibility": "unverified"
+  },
+  {
+    "code": "C2986060",
+    "url": "https://www.lcsc.com/product-detail/C2986060.html",
+    "retrieved_utc": "2026-12-12T13:22:45.464247+00:00",
+    "http_status": 200,
+    "mpn": "19-217/R6C-AL1M2VY/6T",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.lcsc.com/product-detail/C2986060.html",
+      "priceCurrency": "USD",
+      "price": 0.0072,
+      "itemCondition": "http://schema.org/NewCondition",
+      "availability": "http://schema.org/InStock",
+      "inventoryLevel": 2666150,
+      "seller": {
+        "@type": "Organization",
+        "name": "LCSC Electronics",
+        "url": "https://www.lcsc.com/"
+      },
+      "description": ""
+    },
+    "assembly_eligibility": "unverified"
+  }
+]
