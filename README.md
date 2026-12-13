@@ -46,7 +46,12 @@ targets usb-c-load-cell PR #2 at cfc676dcc947cdb352d09067daaf5fc1d4779da3.
 
 The product proposal generator adds actual renders and batch estimates to the
 requested handbook form. Unit cost, target price and dependent profit fields
-remain blank. The completed [proposal PDF](proposal/usb-c-pd-pump-product-proposal.pdf) is available for download. Offline estimates are not supplier
+remain blank. The completed [proposal PDF](https://raw.githubusercontent.com/rushabhcodes/usb-c-pd-peristaltic-pump/main/proposal/usb-c-pd-pump-product-proposal.pdf) is available for download. Offline estimates are not supplier
 quotations or purchasing approval.
 
 Source publication and merging do not qualify assembled hardware. No component or board order has been placed.
+
+The hardware package is [published on tsCircuit](https://tscircuit.com/rushabhcodes/usb-c-pd-peristaltic-pump)
+with the GitHub repository linked. The published native build was read back and
+matched the validated board byte for byte. Full firmware, host tools and review
+records remain in this repository.

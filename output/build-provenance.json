@@ -61,7 +61,7 @@
     "routing/route-packet.json": "2dcc188f0d6b12e30fc6bb55fefc2c9d7505fda99ac74f99c97b1aefa9d284a0",
     "routing/router.log": "03cd98bef7ccf83f8dd1506fe4103e9285bebc340bde9a32e62e84be4480d4ee",
     "scripts/audit_power_paths.py": "7359348419a08987b6ed18bc6ab695e0744c403d2cc5e13176d6aef966cc08b0",
-    "scripts/build_proposal.py": "f2dee539b8ce2a7243f361a88e16c2ef33c42053d5aea9b366c202fe6ecd5958",
+    "scripts/build_proposal.py": "4c7b9327af00b806bd020b07155f89d78d0751bf3c19f3d147f624c4d0a4ba52",
     "scripts/estimate_batches.py": "517a35c4bd2af96fb495c21ae55a6b233c03c209d1c08bbdc1f8ace40c9bd484",
     "scripts/export_fabrication.py": "689899f00b18ac0b900cc8df4412cd008eb27a39383fe2911d33297f1311b21c",
     "scripts/fetch_models.py": "2361b60e19844b605f834b9792ec6bf8ae9492a1b4b962b04c7385bce606c1ed",

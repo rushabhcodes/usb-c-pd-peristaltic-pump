@@ -1,0 +1,28 @@
+{
+  "revision_date": "13 Dec 2026",
+  "price_checked_date": "12 Dec 2026",
+  "fields": {
+    "product_name": "USB-C PD Peristaltic Pump Controller",
+    "proposer": "rushabhcodes",
+    "proposal_date": "13 Dec 2026",
+    "product_description": "One assembled 60 x 60 mm controller board for an external 12 V DC peristaltic pump. A USB-C PD charger supplies pump power; a separate USB-C port connects to a PC for Python-controlled runs and telemetry. The board combines motor drive, power protection and a local STOP switch. Pump, tubing, charger, cables and load-cell controller are not included.",
+    "buyer_and_workaround": "Engineers building PC-controlled liquid dispensers around an existing 12 V peristaltic pump. Today they wire a USB microcontroller to a motor-driver module and a separate 12 V supply, then write the command, fault-recovery and scale-integration software. This board is intended to bring that power and control wiring together with a documented Python interface.",
+    "demand_evidence": "The project owner requested a USB-C PD pump controller that works with the companion USB-C load-cell controller (owner's development request, 12 Dec 2026). The Python adapter now follows that controller's actual protocol and passes automated tests. This establishes a specific integration need. Independent buyer demand and willingness to pay still need validation.",
+    "sales_channel": "Start with the GitHub project and tsCircuit listing; recruit bench-automation users for prototype feedback. Sales channels are not yet validated.",
+    "currency": "USD",
+    "concept_caption": "One board brings together USB-C PD power, motor drive and local STOP. The two USB-C ports separate charger power from PC data. This is the actual tsci render of the routed 60 x 60 mm design; the proposed unit includes the assembled controller only.",
+    "concept_image": "output/views/pump-controller-angled.png (native tsci 3D render)",
+    "detail_caption": "Connect the charger to PD IN, the PC to USB DATA and the pump to MOTOR A/B. The Python client provides bounded runs, calibration and telemetry. For mass feedback, connect the companion load-cell controller separately to the same PC. Prototype testing must establish physical dosing performance.",
+    "detail_image": "output/pump-controller.pcb.svg (actual routed PCB)",
+    "cost_sources": "Unit cost and target price remain blank at the owner's request. The batch-estimate appendix separates fabrication, assembly and parts, identifies the crystal allowance, and lists unpriced items. These are offline planning estimates, not a supplier checkout or landed-cost quotation.",
+    "cost_breakdown_largest": "Per-unit cost lines and chart are deferred with unit pricing. Obtain an assembly quotation that covers crystal placement, testing, packaging and the delivery destination before setting commercial pricing.",
+    "cost_breakdown_source": "proposal/batch-estimates.json; raw tsci estimate outputs and exclusions accompany the project.",
+    "competitive_case": "Pico RP2040 + TB6612 is the strongest price baseline among the three researched DIY pairs: $10.95 for the modules, before supply, wiring and software work. Our reason to buy is integration: PD power, motor drive and hardware STOP/rearm on one board, plus a tested Python client for the pump and separate load-cell controller. No price advantage or acceptable premium has been established.",
+    "decision_reason": "Revise before a sales decision: assemble and test the prototype, finish assembly sourcing, and ask target users whether the integrated power/control workflow is worth paying for. Keep unit cost, target price and first-100 economics open until the delivered configuration and supplier quotation are complete. The routed design is ready for engineering review; market and physical performance claims remain unproven."
+  },
+  "alternative_tradeoffs": {
+    "1": "Lowest module subtotal; good for builders who prefer to wire the driver and supply and write control software. Our proposed benefit is combining PD power, motor control and STOP/rearm with a documented Python client.",
+    "2": "Stackable boards reduce some module wiring. The $31.90 subtotal excludes the supply and application software. Our proposed difference is PD power/protection plus Python support for the pump and separate load-cell controller.",
+    "3": "The Metro format suits builders who want a separate controller and driver. Its $21.90 subtotal excludes the supply and control software; Metro was out of stock when checked. Our focus is integrated pump power and control."
+  }
+}
