@@ -12,3 +12,10 @@ checks the template SHA256 and reads the finished PDF back to assert all twelve
 unit-cost, target-price and dependent calculation fields are blank. It downloads
 the public template only if the local file is missing. The completed product proposal PDF is published in this directory for download.
 The upstream template PDF and review PNGs stay local. No submission, purchase or publication is performed.
+
+The proposal narrative is maintained in `copy.json`: a specific buyer and
+workaround, one sellable unit, separate demand evidence, distinct alternative
+trade-offs, and an explicit prototype decision. The current revision uses the
+supplied RP2350 Duo proposal as a reference for specificity, without copying its
+product claims, quotations or financial assumptions. The reference PDF is not
+redistributed. Price-source dates remain 12 Dec 2026; copy revision is 13 Dec 2026.

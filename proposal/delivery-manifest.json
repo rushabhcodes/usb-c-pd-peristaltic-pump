@@ -1,8 +1,8 @@
 {
   "files": {
     "proposal/usb-c-pd-pump-product-proposal.pdf": {
-      "bytes": 395985,
-      "sha256": "700b86abcd79924c4b2aefb0084a31ab707b15bcf39d2ad348ee33f8c44c2b92"
+      "bytes": 398327,
+      "sha256": "937c5b5081a82ae9bde065b8c04f9092ea955ddc4e45c825cd247e996ab68ce5"
     },
     "output/pump-controller-bare-pcb.zip": {
       "bytes": 188668,
@@ -19,5 +19,7 @@
   },
   "pdf_pages": 11,
   "requested_blank_fields": 12,
-  "unit_cost_or_target_price_decided": false
+  "unit_cost_or_target_price_decided": false,
+  "copy_revision": "13 Dec 2026",
+  "proposal_copy_sha256": "93e65dc7ecb2a2fc2395d5517c0df8b0945f716b17cd9e142d941a00adba863c"
 }

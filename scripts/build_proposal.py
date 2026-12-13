@@ -19,26 +19,9 @@ BLANK = {
     'cogs100_total', 'target_price', 'proposed_price', 'cogs_budget',
     'cost_breakdown_lines', 'selling_cost_per_sale', 'launch_cost', 'first100_result',
 }
-DATE = '12 Dec 2026'
-FIELDS = {
-    'product_name': 'USB-C PD Peristaltic Pump Controller',
-    'proposer': 'rushabhcodes - engineering proposal',
-    'proposal_date': DATE,
-    'product_description': 'Engineering proposal. Proposed unit: assembled controller PCB for an external 12 V brushed-DC peristaltic pump. Separate USB-C PD power and USB CDC control, RP2040 and DRV8876. Routed bare-PCB package prepared for review; assembly and bench qualification pending. Pump, tubing, charger and cables excluded.',
-    'buyer_and_workaround': 'Automation developers and small labs transferring benign liquids on a supervised bench. Today they combine a USB microcontroller, motor-driver modules, a separate 12 V supply and custom control software.',
-    'demand_evidence': 'The project owner explicitly requested this controller and integration with the companion USB-C load-cell controller. This is one engineering demand signal; no independent sales, purchase orders or market-size evidence has been collected.',
-    'sales_channel': 'GitHub project and maker/automation communities; channels not yet validated.',
-    'currency': 'USD',
-    'concept_caption': 'Proposed sellable unit: assembled controller PCB. Actual tsCircuit 3D snapshot of the routed editable design; no pump, cables, enclosure or charger included. See the engineering appendix for validation status.',
-    'concept_image': 'output/__snapshots__/pump-controller.circuit-3d.snap.png (native tsci)',
-    'detail_caption': 'Real PCB layout and separate PD / USB DATA ports. A host controls the pump; an optional second USB device supplies calibrated mass readings. The load-cell board is not electrically connected or bundled.',
-    'detail_image': 'output/pump-controller.pcb.svg; source: index.circuit.tsx',
-    'cost_sources': 'Unit-cost and target-price fields are intentionally blank, as requested. The appendix reports separate batch estimates and their limitations. Offline models are not manufacturer quotations. Do not order from this proposal.',
-    'cost_breakdown_largest': 'Unit-cost breakdown and chart deferred as requested. Confirm the final BOM, assembly service and logistics before commercial pricing.',
-    'cost_breakdown_source': 'Separate batch estimate: proposal/batch-estimates.json; see appendix.',
-    'competitive_case': 'Among the researched DIY options, Feather RP2040 + Motor FeatherWing has a $31.90 module subtotal. Headers, power supply, cabling and integration work are extra. Our intended differences are integrated PD conversion, stop/rearm logic and the Python/load-cell interface. No price advantage is claimed.',
-    'decision_reason': 'Revise: complete and review the engineering release gates, validate an assembled prototype, and gather buyer evidence. Unit cost, target price, selling fees and first-100 profit remain deliberately undecided. This form is not manufacturing or purchasing approval.',
-}
+COPY = json.loads((OUT / 'copy.json').read_text())
+DATE = COPY['revision_date']
+FIELDS = dict(COPY['fields'])
 
 
 def svg_page(svg):
@@ -74,7 +57,7 @@ def append_page(doc, title, paragraphs):
         result=page.insert_textbox(rect,text,fontsize=10.5,lineheight=1.4,fontname='helv',color=(0.12,0.17,0.23))
         if result < 0: raise RuntimeError('Appendix text overflow: '+text[:50])
         y += 115-result+20
-    page.insert_text((42,758),'Engineering proposal | '+DATE+' | No purchasing approval',fontsize=8,color=(0.35,0.4,0.45))
+    page.insert_text((42,758),'Engineering proposal | '+DATE+' | Prototype proposal',fontsize=8,color=(0.35,0.4,0.45))
 
 
 def main():
@@ -97,8 +80,8 @@ def main():
         FIELDS.update({f'alt{n}_name':f'DIY: {cpu} + {driver}',
             f'alt{n}_price':f'${price:.2f} modules; extras unpriced'+extra,
             f'alt{n}_source':f'https://adafruit.com/product/{a} ; https://adafruit.com/product/{b}',
-            f'alt{n}_date':DATE,f'alt{n}_image':'Original DIY configuration sketch; listing prices sourced above.',
-            f'alt{n}_tradeoff':'Module subtotal only. Reuses existing bench wiring, cables, pump and 12 V supply; headers, labor and integration are extra. No PD conversion or equivalent hardware stop/current telemetry is assumed.'})
+            f'alt{n}_date':COPY['price_checked_date'],f'alt{n}_image':'Original DIY configuration sketch; listing prices sourced above.',
+            f'alt{n}_tradeoff':COPY['alternative_tradeoffs'][str(n)]})
         drawing=svg_page(alternative_diagram(cpu,driver,f'Module subtotal USD {price:.2f}; additional items/work not quoted.'))
         doc[5+n].show_pdf_page(fitz.Rect(47,300,565,585),drawing,0)
         drawing.close()
@@ -128,7 +111,7 @@ def main():
         'Checks: '+status['checks'],
         'Open gates: '+status['blockers'],
         'Sources: rushabhcodes/usb-c-pd-peristaltic-pump; canonical editable source index.circuit.tsx. Build hashes, command exits and logs accompany the repository. Images on pages 2 and 3 are genuine tsCircuit outputs. No board, dose accuracy or liquid compatibility has been physically validated.',
-        'This PDF follows the supplied handbook template. It does not authorize Slack submission, merging, fabrication, purchases, package publication or a release. Unit-cost and target-price fields, and profit calculations dependent on them, remain blank at the owner\'s request.',
+        'The source is published on GitHub and tsCircuit. This proposal describes an engineering prototype, not a tested product. Unit-cost and target-price fields, and the profit calculations that depend on them, remain blank at the owner\'s request.',
     ])
     estimates=json.loads((OUT/'batch-estimates.json').read_text())
     append_page(doc,'Separate batch estimate - no unit pricing',estimates['paragraphs'])
@@ -141,7 +124,7 @@ def main():
         values={w.field_name:w.field_value for p in checked for w in p.widgets() or []}
         assert all(not values.get(name) for name in BLANK), 'Requested blank field was filled'
         assert values['product_name']==FIELDS['product_name']
-        for i in [0,1,3,6,9,10]:
+        for i in [0,1,2,3,5,6,7,8,9,10]:
             checked[i].get_pixmap(matrix=fitz.Matrix(1,1)).save(OUT/f'review-page-{i+1}.png')
         print(f'Created and read back {len(checked)} pages; all {len(BLANK)} requested/dependent cost fields blank: {output}')
 

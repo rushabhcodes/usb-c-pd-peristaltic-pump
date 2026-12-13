@@ -1,0 +1,19 @@
+{
+  "published_utc": "2026-12-13T13:45:38Z",
+  "package": "rushabhcodes/usb-c-pd-peristaltic-pump",
+  "version": "1.0.2",
+  "url": "https://tscircuit.com/rushabhcodes/usb-c-pd-peristaltic-pump",
+  "is_public": true,
+  "github_repo_full_name": "rushabhcodes/usb-c-pd-peristaltic-pump",
+  "source_git_commit": "807e0437acb8be4661cf42e857b02ad5885381c7",
+  "build_source": "local",
+  "package_files": 48,
+  "circuit_json_readback_sha256": "29df8d1db9358dc6425a21add9c991ba01c0013f570d7b091f98d83ef5cdcd3b",
+  "readback_matches_validated_board": true,
+  "commands": [
+    "tsci registry packages create --package-name rushabhcodes/usb-c-pd-peristaltic-pump --public",
+    "tsci registry packages update --package-name rushabhcodes/usb-c-pd-peristaltic-pump --github-repo rushabhcodes/usb-c-pd-peristaltic-pump --enable-public-dist",
+    "tsci push index.circuit.tsx --include-dist"
+  ],
+  "packaging": "Hardware runtime source and byte-identical native build staged from the merged Git tree. Full source/evidence/software remain on GitHub; excluded to respect registry upload size limit. No vendor CAD binaries or local credentials uploaded."
+}
