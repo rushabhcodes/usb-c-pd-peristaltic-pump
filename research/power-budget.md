@@ -1,3 +1,5 @@
+> Historical A0 notes. Current A1 source and open issues: [a1-design-review.md](a1-design-review.md).
+
 # Preliminary calculations — not measured
 
 Reference pump: Adafruit #1150, external 12 V brushed DC, vendor 200–300 mA

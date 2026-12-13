@@ -1,0 +1,71 @@
+{
+  "query": "LTV-817S",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 109227,
+      "mfr": "LTV-817S-TA1-C",
+      "package": "SMD-4P",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-30℃~+110℃ 1 1.2V 100mV@1mA,20mA 35V 3us 4us@2mA,100Ω 50% 50mA 50mA 5kV 600% 6V DC Phototransistor SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 321658,
+      "price": 0.0794
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 109226,
+      "mfr": "LTV-817S-TA1-B",
+      "package": "SMD-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-30℃~+110℃ 1 1.2V 100mV@1mA,20mA 35V 3us 4us@2mA,100Ω 50% 50mA 50mA 5kV 600% 6V DC Phototransistor SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 94223,
+      "price": 0.0812
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 114603,
+      "mfr": "LTV-817S-TA1-D",
+      "package": "SMD-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-50℃~+110℃ 1 1.2V 100mV@20mA,1mA 200mW 35V 3us 4us 50% 50mA 50mA 5kV 600% 6V DC Phototransistor SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 19530,
+      "price": 0.0856
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 125121,
+      "mfr": "LTV-817S-TA1",
+      "package": "SMD-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+110℃ 1 1.2V 100mV@20mA,1mA 200mW 35V 3us 4us 50% 50mA 50mA 5kV 600% 6V DC Phototransistor SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 6220,
+      "price": 0.0961
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22113,
+      "mfr": "LTV-817S-TA1-A",
+      "package": "SMD-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-50℃~+110℃ 1 1.2V 100mV@20mA,1mA 200mW 35V 3us 4us 50% 50mA 50mA 5kV 600% 6V DC SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 6185,
+      "price": 0.0794
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5124517,
+      "mfr": "LTV817S1TA1-V-C",
+      "package": "SMD-4P",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-30℃~+110℃ 1 1.2V 100mV@20mA,1mA 200mW 35V 3us 4us 50% 50mA 50mA 5kV 600% 6V DC Phototransistor SMD-4P Transistor, Photovoltaic Output Optoisolators ROHS",
+      "stock": 3,
+      "price": 0.2314
+    }
+  ]
+}

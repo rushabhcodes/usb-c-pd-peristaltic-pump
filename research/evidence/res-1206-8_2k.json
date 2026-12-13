@@ -1,0 +1,115 @@
+{
+  "query": "1206 8.2k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 9196,
+      "mfr": "1206B102K202NT",
+      "package": "1206",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 2065260,
+      "price": 0.0228
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 23631,
+      "mfr": "CC1206KKX7RDBB102",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 768706,
+      "price": 0.0205
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 282813,
+      "mfr": "TCC1206X7R102K202DTS",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 730603,
+      "price": 0.0158
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 9192,
+      "mfr": "1206B472K102NT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1kV 4.7nF X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 188702,
+      "price": 0.02
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 17948,
+      "mfr": "1206W4F2201T5E",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 2.2kΩ 200V 250mW Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS",
+      "stock": 140901,
+      "price": 0.0053
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 41017,
+      "mfr": "1206B472K202NT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "2kV 4.7nF X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 52235,
+      "price": 0.065
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 144500,
+      "mfr": "AC1206FR-072KL",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 200V 250mW 2kΩ Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS",
+      "stock": 26298,
+      "price": 0.0135
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 282815,
+      "mfr": "TCC1206X7R102K202FT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 18787,
+      "price": 0.023
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 541498,
+      "mfr": "CC1206JKX7RDBB102",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±5% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 16384,
+      "price": 0.0491
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 173242,
+      "mfr": "202R18W102KV4E",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1nF 2kV X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 16363,
+      "price": 0.0971
+    }
+  ]
+}

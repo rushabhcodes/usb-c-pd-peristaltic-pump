@@ -1,0 +1,27 @@
+{
+  "query": "0603 130k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22795,
+      "mfr": "0603WAF1303T5E",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "-55℃~+155℃ 100mW 130kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 315574,
+      "price": 0.0014
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2984322,
+      "mfr": "AR03BTCX1303",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 130kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 396,
+      "price": 0.031
+    }
+  ]
+}

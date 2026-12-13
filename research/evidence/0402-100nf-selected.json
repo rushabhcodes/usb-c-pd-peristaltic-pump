@@ -1,0 +1,16 @@
+{
+  "query": "CC0402JRX7R7BB104",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 541464,
+      "mfr": "CC0402JRX7R7BB104",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V X7R ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 210085,
+      "price": 0.0081
+    }
+  ]
+}

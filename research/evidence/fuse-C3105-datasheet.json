@@ -1,0 +1,15 @@
+{
+  "mpn": "0466002.NRHF",
+  "supplier_code": "C3105",
+  "source_product_url": "https://www.lcsc.com/product-detail/C3105.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6219a627c4d940b38430cad44a96cd77.pdf?productCode=C3105",
+  "sha256": "33f71340c39d8991607a0be589732a29bb11fbfcae8565bc52f849703dfb0276",
+  "verified": {
+    "rated_A": 2,
+    "rated_VDC": 63,
+    "interrupting_A_at_63VDC": 50,
+    "nominal_cold_resistance_ohm": 0.031,
+    "nominal_melting_I2t_A2s": 0.2326
+  },
+  "qualification": "Nominal ratings only. Fuse coordination, ambient derating and surge tests remain."
+}

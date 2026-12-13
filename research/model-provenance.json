@@ -142,5 +142,125 @@
     "format": "step",
     "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2986060.step?uuid=5a35a09f1e9a4a79b96322f1882e949b",
     "sha256": "cc7d86e20a2fac14158dca5c02072530afeac4fe520aa7b80de11d91c86f2a80"
+  },
+  {
+    "part": "TPS26600PWPR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C544399.obj?uuid=d4db5918918043f092f303406a6e9440",
+    "sha256": "2fd68cf2ac9a535e81abfe0d9d6a1b5ec9f4b779f895684692053cf78695321f"
+  },
+  {
+    "part": "TPS26600PWPR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C544399.step?uuid=d4db5918918043f092f303406a6e9440",
+    "sha256": "0c3b10b3d363e08da6ba8882e37ecd91df82767c5a383fcc2d6d92be2d550a60"
+  },
+  {
+    "part": "SN74LVC1G74DCUR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C70285.obj?uuid=8d74239684c249c491a8d7817d4618b2",
+    "sha256": "bc1c909dc32e9d8487babae98f3b9adf6a570143d4857fc4704ed571c811117d"
+  },
+  {
+    "part": "SN74LVC1G74DCUR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C70285.step?uuid=8d74239684c249c491a8d7817d4618b2",
+    "sha256": "0b7acec31e97512163aa07c8b352d75e1e783ee1ce9c9820dab5e851e9088f2d"
+  },
+  {
+    "part": "SMBJ24A_13_F",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C135060.obj?uuid=892cc756ed79448ab4afad0e5bfcdfa6",
+    "sha256": "565546147546de7e82b90e8ba3952d34afd1159ab10f365c8544a6b0398ad1a7"
+  },
+  {
+    "part": "SMBJ24A_13_F",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C135060.step?uuid=892cc756ed79448ab4afad0e5bfcdfa6",
+    "sha256": "9a572ec7399ed6740af619c68f13d01e3e15d38569c274b6d9f69ce0b77f4837"
+  },
+  {
+    "part": "SMBJ13A",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C404130.obj?uuid=892cc756ed79448ab4afad0e5bfcdfa6",
+    "sha256": "565546147546de7e82b90e8ba3952d34afd1159ab10f365c8544a6b0398ad1a7"
+  },
+  {
+    "part": "SMBJ13A",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C404130.step?uuid=892cc756ed79448ab4afad0e5bfcdfa6",
+    "sha256": "9a572ec7399ed6740af619c68f13d01e3e15d38569c274b6d9f69ce0b77f4837"
+  },
+  {
+    "part": "TMUX1511PWR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2866750.obj?uuid=5377177da492449fa1a3111d646cac17",
+    "sha256": "115b99db6d1656651beb8619478e04fc22b7bd93204d2f46adb9f6e1a7e128e5"
+  },
+  {
+    "part": "TMUX1511PWR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C2866750.step?uuid=5377177da492449fa1a3111d646cac17",
+    "sha256": "c41a15887dcc1977f474b339e5ee04d2572bf0a9e069db38758ff587c7f89826"
+  },
+  {
+    "part": "LTV_817S_TA1_C",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C109227.obj?uuid=d6cda2de884741da97ac8a4b11e9c725",
+    "sha256": "023ed522356b04732809d5e6492cb7a3f2f35935b667fbdc81f0f18e2b9cd739"
+  },
+  {
+    "part": "LTV_817S_TA1_C",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C109227.step?uuid=d6cda2de884741da97ac8a4b11e9c725",
+    "sha256": "f56341f2600d5d8000b4a1527a75091ddf414deef9503286f0ba2a5a77b98031"
+  },
+  {
+    "part": "SN74LVC2G08DCTR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C352973.obj?uuid=a7ccb90f6a304167a6c539a7aba01c0a",
+    "sha256": "e24f9d9baaad0128fa32231bea4a2c18c27c85a0527484cee2492bd037122e6e"
+  },
+  {
+    "part": "SN74LVC2G08DCTR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C352973.step?uuid=a7ccb90f6a304167a6c539a7aba01c0a",
+    "sha256": "dd6bd453cf6965d0c4b138684df9653a1185aa1a1c186c489d6d640e8d2ae055"
+  },
+  {
+    "part": "SN74LVC1G11DBVR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22046.obj?uuid=229b69761e2c45dba6a83d8866dec72d",
+    "sha256": "b4a68fd1399fd2ab9e7baf51fd4bb6dd8b2a8be45c2b632e1f2c84723c5d7e45"
+  },
+  {
+    "part": "SN74LVC1G11DBVR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C22046.step?uuid=229b69761e2c45dba6a83d8866dec72d",
+    "sha256": "53901e8dbe77366e4c00f90fd3613933fd2db1f1453ddc9eee51d8a18d44dbff"
+  },
+  {
+    "part": "TPS3839G33DBZR",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485802.obj?uuid=d777607a152f4f3aac9bb0d0c14ed6fd",
+    "sha256": "b579ed36991ffc8657e2b5bba0fd00fea2f2aa889925092ca9c543ce88ba8199"
+  },
+  {
+    "part": "TPS3839G33DBZR",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C485802.step?uuid=d777607a152f4f3aac9bb0d0c14ed6fd",
+    "sha256": "404e2c1e10e1ebdc38126eb298c04d95ad998039e4ddaf854293dcb8b285a876"
+  },
+  {
+    "part": "A_0466002_NRHF",
+    "format": "obj",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C3105.obj?uuid=7dbd95a5ee9a45949b72cb8147e267ff",
+    "sha256": "7f652ff9b987e033ef552622dd4ef71a97b39b66faa187478954ad1e0fc6b4b2"
+  },
+  {
+    "part": "A_0466002_NRHF",
+    "format": "step",
+    "url": "https://modelcdn.tscircuit.com/easyeda_models/assets/C3105.step?uuid=7dbd95a5ee9a45949b72cb8147e267ff",
+    "sha256": "cdd7646443645a6960f2845902593ab07a9e7b365f5c1f44403b6356ac0b8d83"
   }
 ]

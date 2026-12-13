@@ -1,0 +1,71 @@
+{
+  "query": "0402 100nF 16V X7R",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 5137468,
+      "mfr": "FCC0402B104K160AT",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 11294368,
+      "price": 0.0041
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 541464,
+      "mfr": "CC0402JRX7R7BB104",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V X7R ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 210085,
+      "price": 0.0081
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1870407,
+      "mfr": "CA0508KRX7R7BB104",
+      "package": "0402x4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V 4 Isolation X7R ±10% 0402x4 Capacitor Networks, Arrays ROHS",
+      "stock": 6190,
+      "price": 0.184
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2181836,
+      "mfr": "GCM155R71C104JA55D",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V X7R ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 981,
+      "price": 0.0217
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 106994,
+      "mfr": "GRM155R71C104KA88J",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 8,
+      "price": 0.01
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 169842,
+      "mfr": "C0402C104K4RACTU",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 2,
+      "price": 0.0192
+    }
+  ]
+}

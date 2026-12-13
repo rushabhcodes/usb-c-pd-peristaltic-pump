@@ -1,0 +1,271 @@
+{
+  "status": "ROUTED A1 \u2014 BARE PCB FABRICATION CHECKS PASS; assembly/prototype qualification pending",
+  "scope": "Bare PCB fabrication review candidate, not PCBA/production approval or ordering authorization",
+  "checked_utc": "2026-12-12T21:01:42.554685+00:00",
+  "circuit_json_sha256": "29df8d1db9358dc6425a21add9c991ba01c0013f570d7b091f98d83ef5cdcd3b",
+  "toolchain": {
+    "tscircuit": "0.0.3341",
+    "@tscircuit/cli": "0.1.2505",
+    "@tscircuit/core": "0.0.2526",
+    "@tscircuit/capacity-autorouter": "0.0.1176"
+  },
+  "build": {
+    "command": "bunx --no-install tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 600s --autorouter-debug",
+    "exit_status": 0,
+    "log": "output/checks/final-build.log",
+    "errors_by_type": {}
+  },
+  "geometry": {
+    "source_component": 132,
+    "pcb_component": 380,
+    "pcb_trace": 557,
+    "pcb_via": 248,
+    "pcb_copper_pour": 4,
+    "pcb_hole": 8,
+    "pcb_plated_hole": 17
+  },
+  "preflight": [
+    {
+      "name": "typecheck",
+      "exit_status": 0,
+      "log": "output/checks/final-typecheck.log"
+    },
+    {
+      "name": "netlist",
+      "exit_status": 0,
+      "log": "output/checks/final-netlist.log"
+    },
+    {
+      "name": "placement",
+      "exit_status": 0,
+      "log": "output/checks/final-placement.log"
+    }
+  ],
+  "checks": {
+    "source": {
+      "name": "source",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "source",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 4.36,
+      "log": "output/checks/final-source.log"
+    },
+    "pin_specification": {
+      "name": "pin_specification",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "pin_specification",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 4.32,
+      "log": "output/checks/final-pin_specification.log"
+    },
+    "shorts": {
+      "name": "shorts",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "shorts",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 16.96,
+      "log": "output/checks/final-shorts.log"
+    },
+    "pcb-style": {
+      "name": "pcb-style",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "pcb-style",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 4.74,
+      "log": "output/checks/final-pcb-style.log"
+    },
+    "routing-difficulty": {
+      "name": "routing-difficulty",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "routing-difficulty",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 40.76,
+      "log": "output/checks/final-routing-difficulty.log"
+    },
+    "schematic-placement": {
+      "name": "schematic-placement",
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "check",
+        "schematic-placement",
+        "output/pump-controller.circuit.json"
+      ],
+      "exit_status": 0,
+      "seconds": 4.12,
+      "log": "output/checks/final-schematic-placement.log"
+    },
+    "circuit_tests": {
+      "exit_status": 0,
+      "passed": 20,
+      "failed": 0,
+      "assertions": 11942,
+      "log": "output/checks/final-circuit-tests.log"
+    },
+    "snapshots": {
+      "exit_status": 0,
+      "log": "output/checks/final-snapshot-test.log",
+      "scope": "Native schematic, PCB and default 3D snapshot comparison; second genuine top-down 3D view retained"
+    },
+    "power_paths": {
+      "exit_status": 0,
+      "passed": 14,
+      "log": "output/checks/final-power-paths.log"
+    },
+    "firmware_core_hal": {
+      "exit_status": 0,
+      "passed": 2,
+      "scope": "C core/HAL sanitizer tests; real Pico SDK firmware build also passes",
+      "log": "output/checks/final-firmware-native-tests.log"
+    },
+    "host": {
+      "exit_status": 0,
+      "passed": 16,
+      "log": "output/checks/final-host-tests.log"
+    },
+    "pd_nvm": {
+      "exit_status": 0,
+      "passed": 3,
+      "log": "output/checks/final-pd-nvm-tests.log"
+    },
+    "native_input_reproduction": {
+      "exit_status": 78,
+      "expected_exit_status": 78,
+      "exact_packet_input_sha256_matched": true,
+      "scope": "Capture-only pass; not a routing or DRC pass",
+      "log": "output/checks/final-native-input-capture.log"
+    },
+    "firmware_build": {
+      "exit_status": 0,
+      "command": "cmake --build firmware/build",
+      "log": "output/checks/final-firmware-build.log"
+    }
+  },
+  "fabrication_review_gates": [
+    {
+      "name": "complete_routing",
+      "passed": true,
+      "evidence": "Native build zero errors; real FreeRouting session zero opens/violations; source/shorts/style pass",
+      "remaining": ""
+    },
+    {
+      "name": "usb_clock_geometry",
+      "passed": true,
+      "evidence": "Final USB pair/reference, clock/flash and MCU bypass guards pass; JLC impedance model 86.08 ohms on specified stackup",
+      "remaining": ""
+    },
+    {
+      "name": "power_bypass_layout",
+      "passed": true,
+      "evidence": "14 current path audits pass at specified main widths; local loop/bypass tests pass; internal buck VCC unloaded except bypass",
+      "remaining": ""
+    },
+    {
+      "name": "fabrication_outputs",
+      "passed": true,
+      "evidence": "11 unchanged native layer/drill files; all 265 plated features including 8 slots and 8 NPTHs reconcile to final native JSON; 60 x 60 outline",
+      "remaining": ""
+    }
+  ],
+  "separate_assembly_and_prototype_gates": [
+    "Assembler review of rotations/polarity/paste/thermal pads; Y1 manual/consigned placement and supplier pin-1 rotation",
+    "Supplier CAM, stackup and impedance acceptance before any future order",
+    "Public USB identity; live PD NVM programming and readback",
+    "Assembled USB/PD/backfeed/STOP/watchdog/stall/regen/thermal and dosing validation; firmware remains disabled"
+  ],
+  "prototype_qualification": "Not performed; no assembled hardware or physical performance claim",
+  "orders_or_merges": false,
+  "exports": [
+    {
+      "format": "gerbers",
+      "exit_status": 0,
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "gerbers",
+        "-o",
+        "pump-controller-gerbers.zip"
+      ]
+    },
+    {
+      "format": "pcb-svg",
+      "exit_status": 0,
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "pcb-svg",
+        "-o",
+        "pump-controller.pcb.svg"
+      ]
+    },
+    {
+      "format": "schematic-svg",
+      "exit_status": 0,
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "schematic-svg",
+        "-o",
+        "pump-controller.schematic.svg"
+      ]
+    },
+    {
+      "format": "readable-netlist",
+      "exit_status": 0,
+      "command": [
+        "bunx",
+        "--no-install",
+        "tsci",
+        "export",
+        "output/pump-controller.circuit.json",
+        "-f",
+        "readable-netlist",
+        "-o",
+        "pump-controller.netlist.txt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "query": "SMBJ24A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 123819,
+      "mfr": "SMBJ24A",
+      "package": "DO-214AA(SMB)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+150℃ 15.5A@10/1000us 1uA 24V 29.5V 38.9V 600W@10/1000us TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 43153,
+      "price": 0.0609
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 135060,
+      "mfr": "SMBJ24A-13-F",
+      "package": "SMB",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 15.4A 24V 30.7V 38.9V 5uA 600W TVS Unidirectional SMB ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 4795,
+      "price": 0.4339
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2926828,
+      "mfr": "SMBJ24A/TR13",
+      "package": "SMB(DO-214AA)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "15.5A 1uA 24V 26.7V 38.9V 600W IEC 61000-4-2 TVS Unidirectional SMB(DO-214AA) ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 2964,
+      "price": 0.0543
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 133668,
+      "mfr": "SMBJ24A-TR",
+      "package": "SMB(DO-214AA)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1uA 24V 28.1V 4kW@8/20us 50V 80A@8/20us IEC 61000-4-2、IEC 61000-4-5 TVS Unidirectional SMB(DO-214AA) ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 920,
+      "price": 0.2218
+    }
+  ]
+}

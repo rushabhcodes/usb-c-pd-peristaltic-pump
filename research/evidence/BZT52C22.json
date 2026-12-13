@@ -1,0 +1,115 @@
+{
+  "query": "BZT52C22",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22375295,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "-55℃~+150℃ 1 Independent 100nA@15.4V 20.9V~23.1V 22V 250Ω 350mW 55Ω SOD-123 Zener Diodes ROHS",
+      "stock": 708978,
+      "price": 0.0176
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22375288,
+      "mfr": "BZT52C22S",
+      "package": "SOD-323",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "-55℃~+150℃ 1 Independent 100nA 20.8V~23.3V 200mW 22V 250Ω 55Ω SOD-323 Zener Diodes ROHS",
+      "stock": 28801,
+      "price": 0.0178
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 173423,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 Independent 100nA 20.9V~23.1V 22V 500mW 55Ω SOD-123 Zener Diodes ROHS",
+      "stock": 19181,
+      "price": 0.016
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49023513,
+      "mfr": "BZT52C22 WN",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 14746,
+      "price": 0.0137
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7544585,
+      "mfr": "BZT52C22S",
+      "package": "SOD-323",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 10520,
+      "price": 0.014
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2932749,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 Independent 100nA@15.4V 20.8V~23.3V 22V 250Ω 500mW 55Ω SOD-123 Zener Diodes ROHS",
+      "stock": 10333,
+      "price": 0.0152
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 727041,
+      "mfr": "BZT52C22S",
+      "package": "SOD-323",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 Independent 100nA 20.8V~23.3V 200mW 22V 250Ω 55Ω SOD-323 Zener Diodes ROHS",
+      "stock": 8990,
+      "price": 0.0146
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2108,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 Independent 100nA@15.4V 20.8V~23.3V 22V 250Ω 500mW 55Ω SOD-123 Zener Diodes ROHS",
+      "stock": 5482,
+      "price": 0.0261
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22469039,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 5295,
+      "price": 0.0173
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 727010,
+      "mfr": "BZT52C22",
+      "package": "SOD-123",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 Independent 10.1uA 20.8V~23.3V 22V 500mW 55Ω SOD-123 Zener Diodes ROHS",
+      "stock": 5040,
+      "price": 0.0152
+    }
+  ]
+}

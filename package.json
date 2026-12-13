@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "dev": "tsci dev",
-    "build": "tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 180s",
+    "build": "tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 600s",
     "snapshot": "tsci snapshot output/pump-controller.circuit.json",
     "snapshot:update": "tsci snapshot --update output/pump-controller.circuit.json",
     "start": "tsci dev",
@@ -33,6 +33,7 @@
   "private": true,
   "packageManager": "bun@1.4.5",
   "patchedDependencies": {
-    "@tscircuit/cli@0.1.2505": "patches/@tscircuit%2Fcli@0.1.2505.patch"
+    "@tscircuit/cli@0.1.2505": "patches/@tscircuit%2Fcli@0.1.2505.patch",
+    "@tscircuit/capacity-autorouter@0.0.1176": "patches/@tscircuit%2Fcapacity-autorouter@0.0.1176.patch"
   }
 }

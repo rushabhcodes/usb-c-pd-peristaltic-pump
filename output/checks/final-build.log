@@ -1,0 +1,76 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+Wrote debug artifact: dist/autorouter-debug/placement-unrouted.png
+Autorouting <board#1948 /> phase 1/1 start: connections=92, obstacles=713, previous_traces=109, router=custom, version=beta_pipeline9, effort=5x, cache=disabled(custom_algorithm)
+  connections: , net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.PD_CC1, net.PD_CC2, net.DATA_CC1, net.DATA_CC2, net.USB_DP, net.USB_DM, net.LED_READY_A, net.LED_STATUS_A, net.STATUS_LED_GPIO, net.MCU_DP, net.MCU_DM, net.PD_SENSE, net.PD_DISCH, net.PD_SCL, net.PD_SDA, net.PD_OK2_N, net.PD_EN_N, net.PD_1V2, net.PD_2V7, net.PD_PROG_VIO, net.BUCK_EN, net.BUCK_PG, net.BUCK_FB, net.BUCK_VCC, net.BUCK_BOOT, net.BUCK_SW, net.MOTOR_A, net.MOTOR_B, net.DRV_CPH, net.DRV_CPL, net.DRV_VCP, net.DRV_SLEEP, net.DRV_FAULT_N, net.DRV_VREF, net.IPROPI_LOCAL, net.PWM_FORWARD, net.PWM_REVERSE, net.ENABLE_REQUEST, net.STOP_N, net.PD_QUALIFIED, net.CURRENT_ADC, net.VOLTAGE_ADC, net.PD_CONNECTOR, net.PD_VDD, net.CONTRACT_LED, net.ATTACH_LED, net.PERMIT_TOP, net.PERMIT_MID, net.PD_PERMIT, net.FUSE_UVLO, net.FUSE_OVP, net.FUSE_MODE, net.FUSE_ILIM, net.FUSE_SLEW, net.HOST_POR_OK, net.INTERLOCK_OK, net.LATCH_CLEAR_N, net.ARM_LATCH, net.IPROPI_DIV, net.VM_DIV, net.RUN, net.QSPI_CS, net.BOOT_CS, net.QSPI_CLK, net.QSPI_D0, net.QSPI_D1, net.QSPI_D2, net.QSPI_D3, net.XIN, net.XOUT, net.XTAL_OUT, net.SWCLK, net.SWDIO
+  phase 1/1 done: routed_traces=448, jumpers=0, errors=0, elapsed=128.8s
+Wrote debug artifact: dist/autorouter-debug/phase-0-routed.png
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Wrote debug artifact: dist/autorouter-debug/board.meta.json
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "RP2040, QSPI and clock" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+The "F" prefix is being used with a <chip />, try using it with a <fuse />
+Port SBU1 on J_DATA is missing a trace
+Port SBU2 on J_DATA is missing a trace
+Port SBU1 on J_PD is missing a trace
+Port DP2 on J_PD is missing a trace
+Port DN1 on J_PD is missing a trace
+Port DP1 on J_PD is missing a trace
+Port DN2 on J_PD is missing a trace
+Port SBU2 on J_PD is missing a trace
+F_INPUT has no pin with requires_power=true
+F_INPUT has no pin with requires_ground=true
+All pins on F_INPUT are underspecified (no pinAttributes set)
+D_INPUT has no pin with requires_power=true
+D_INPUT has no pin with requires_ground=true
+All pins on D_INPUT are underspecified (no pinAttributes set)
+U_CONTRACT has no pin with requires_power=true
+U_CONTRACT has no pin with requires_ground=true
+All pins on U_CONTRACT are underspecified (no pinAttributes set)
+U_ATTACH has no pin with requires_power=true
+U_ATTACH has no pin with requires_ground=true
+All pins on U_ATTACH are underspecified (no pinAttributes set)
+U_EFUSE has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_ground=true
+All pins on U_POWER_GOOD are underspecified (no pinAttributes set)
+D_REGEN has no pin with requires_power=true
+D_REGEN has no pin with requires_ground=true
+All pins on D_REGEN are underspecified (no pinAttributes set)
+R_CS may not have availability from jlcpcb (C25804).
+R_RUN may not have availability from jlcpcb (C25804).
+R_SLEEP may not have availability from jlcpcb (C25804).
+R_FAULT may not have availability from jlcpcb (C25804).
+R_VREF_BOTTOM may not have availability from jlcpcb (C25804).
+R_STOP may not have availability from jlcpcb (C25804).
+R_FUSE_UV_BOTTOM may not have availability from jlcpcb (C25804).
+R_FUSE_OV_BOTTOM may not have availability from jlcpcb (C25804).
+R_ENABLE_OFF may not have availability from jlcpcb (C25804).
+R_LATCH_CLEAR may not have availability from jlcpcb (C25804).
+capacitor "C_IO22" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_IO10" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_IO49" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_ADC" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_DVDD50" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_IO33" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+capacitor "C_DVDD23" footprint "0402" does not match supplier footprint jlcpcb:C541464 (copper IoU 0.7249).
+chip "U_FLASH": the courtyard could not be checked because numbered pad positions do not match the W25Q16JVSSIQ reference footprint. Check the selected package and pin layout.
+chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+chip "U_MCU": the courtyard has 3.32 mm² less area than the RP2040 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+Datasheet information for chip "D_REGEN" could not be fetched: Datasheet lookup failed (500) for smbj13a. Pin attributes may not be populated.
+… 86 more source_component_availability_warning not shown
+… 90 more supplier_footprint_mismatch_warning not shown
+Generating preview images...
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic PNG...
+[index] Written schematic.png
+
+Build complete
+  Circuits  1 passed
+  Options   pcb-png, schematic-png, autorouter-debug, autorouter-timeout
+  Output    dist
+
+✓ Done
+Build exiting with code 0: build finished successfully

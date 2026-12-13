@@ -1,0 +1,71 @@
+{
+  "query": "SN74LVC2G08",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 352973,
+      "mfr": "SN74LVC2G08DCTR",
+      "package": "SM-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.65V~5.5V 1.7V~2V 10uA 2 2 2.3V~3.8V 24mA 24mA 4.7ns@3.3V 400mV~550mV 700mV~800mV 74LVC AND Gate SM-8 Logic Gates ROHS",
+      "stock": 14202,
+      "price": 0.3412
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 91875,
+      "mfr": "SN74LVC2G08DCUR",
+      "package": "VSSOP-8-0.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 2 2 3.8ns@5V,50pF 300mV、400mV、450mV、550mV 32mA 32mA 700mV~800mV 74LVC Series AND Gate Overvoltage-tolerant input、Rear drive protection、Level shifting、Local shutdown mode、Live insertion protection VSSOP-8-0.5mm Logic Gates ROHS",
+      "stock": 6430,
+      "price": 0.3872
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22469960,
+      "mfr": "SN74LVC2G08DCU(LX)",
+      "package": "VSSOP-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1591,
+      "price": 0.2125
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 18150,
+      "mfr": "SN74LVC2G08MDCUREP",
+      "package": "VSON-8(2.3x2.3)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 1.2V、1.9V、2.3V、2.4V 1.65V~5.5V 1.7V~2V 100mV、300mV、400mV、450mV、550mV 10uA 2 2 24mA 24mA 4.8ns@5V,50pF 700mV~800mV 74LVC Series AND Gate Local shutdown mode VSON-8(2.3x2.3) Logic Gates ROHS",
+      "stock": 1534,
+      "price": 2.5685
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 134114,
+      "mfr": "SN74LVC2G08IDCTRQ1",
+      "package": "MSOP-8-2.8mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1.2V、1.9V、2.4V、3.8V 1.65V~5.5V 1.7V~2V 10uA 2 2 3.8ns@5V,50pF 300mV、400mV、450mV、550mV 32mA 32mA 700mV~800mV 74LVC Series AND Gate MSOP-8-2.8mm Logic Gates ROHS",
+      "stock": 1013,
+      "price": 0.7786
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 91872,
+      "mfr": "SN74LVC2G08DCUT",
+      "package": "VSSOP-8-0.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.2V、1.9V、3.8V 1.65V~5.5V 1.7V、2V 10uA 2 2 3.8ns@5V,50pF 300mV、450mV、550mV 32mA 32mA 700mV、800mV 74LVC Series AND Gate Overvoltage-tolerant input、Rear drive protection、Level shifting、Local shutdown mode、Live insertion protection VSSOP-8-0.5mm Logic Gates ROHS",
+      "stock": 13,
+      "price": 1.1638
+    }
+  ]
+}

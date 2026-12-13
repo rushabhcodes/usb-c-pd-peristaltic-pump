@@ -10,7 +10,7 @@
 
 typedef enum { DISARMED, ARMED, RUNNING, FAULT } pump_state;
 typedef struct {
-    bool usb_connected, stop_released, pd_ok, driver_ok, feedback_ok, board_qualified;
+    bool usb_connected, stop_released, pd_ok, driver_ok, feedback_ok, board_qualified, gate_ack;
 } pump_inputs;
 typedef void (*pump_output)(void *context, bool enable, unsigned duty_pct);
 typedef struct {

@@ -13,19 +13,21 @@ with (out/'bom-preliminary.csv').open('w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['reference','mpn','supplier','qualification'])
  for c in source.values():
   if c['source_component_id'] in dnp:continue
-  w.writerow([c['name'],c.get('manufacturer_part_number','UNSELECTED'),json.dumps(c.get('supplier_part_numbers',{})),'UNQUALIFIED — do not order'])
+  if not any(p['type']=='pcb_component' and p.get('source_component_id')==c['source_component_id'] for p in circuit):continue
+  w.writerow([c['name'],c.get('manufacturer_part_number','UNSELECTED'),json.dumps(c.get('supplier_part_numbers',{})),'SELECTED PROTOTYPE MPN — PCBA DFM/bench qualification pending; no order approval'])
 with (out/'cpl-preliminary.csv').open('w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['reference','center_x_mm','center_y_mm','rotation_deg','side','status'])
  for c in circuit:
   if c['type']!='pcb_component' or c.get('source_component_id') not in source or c.get('do_not_place'):continue
-  w.writerow([source[c['source_component_id']]['name'],c['center']['x'],c['center']['y'],c['rotation'],c['layer'],'RAW TSCI CENTRES — supplier rotation/origin not qualified'])
+  w.writerow([source[c['source_component_id']]['name'],c['center']['x'],c['center']['y'],c['rotation'],c['layer'],'NATIVE TSCI CENTRES — assembly pickup/orientation DFM required, including Y1'])
 # The file is copied byte-for-byte. TSX remains the editable design.
 (out/'pump-controller.circuit.json').write_bytes(src.read_bytes())
 (out/'build-provenance.json').write_text(json.dumps({
- 'status':'PRELIMINARY — DO NOT FABRICATE',
- 'tsci_version':'0.0.3341',
+ 'status':'ROUTED A1 PCB REVIEW CANDIDATE — see a1-validation.json and fabrication/README.md; no order authorized',
+ 'toolchain_packages':{name:json.loads((Path('node_modules')/name/'package.json').read_text())['version'] for name in ['tscircuit','@tscircuit/cli','@tscircuit/core','@tscircuit/capacity-autorouter']},
+ 'dependency_patch_sha256':{str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path('patches').glob('*.patch'))},
  'circuit_json_sha256':hashlib.sha256(src.read_bytes()).hexdigest(),
- 'source_sha256':{str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path('index.circuit.tsx'),*Path('src').glob('*.tsx'),*Path('imports').glob('*/*.tsx')]},
- 'errors':json.loads(Path('dist/index/errors.json').read_text()),
+ 'source_sha256':{str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path('index.circuit.tsx'),Path('package.json'),Path('bun.lock'),Path('scripts/export_review.py'),*sorted(Path('src').rglob('*.ts')),*sorted(Path('src').rglob('*.tsx')),*sorted(Path('imports').rglob('*.tsx')),*sorted(Path('routing').glob('*')),*sorted(Path('scripts').glob('*.py')),*sorted(Path('scripts').glob('*.ts'))] if p.is_file()},
+ 'errors':json.loads(Path('dist/index/errors.json').read_text()) if Path('dist/index/errors.json').exists() else [e for e in circuit if e['type'].endswith('_error')],
 },indent=2)+'\n')
 print('Exported genuine preliminary Circuit JSON, BOM, CPL and source hashes')

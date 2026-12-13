@@ -12,11 +12,12 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e ./host
       - run: ./firmware/tests/run.sh
+      - run: python scripts/test_pd_nvm.py -v
       - run: cc -std=c11 -Wall -Wextra -Werror -Ifirmware/src firmware/src/pump.c firmware/tests/sim_server.c -o firmware/build-native/sim_server
       - run: python -m unittest discover -s host/tests -v
       - run: pumpctl simulate-mass
       - run: ./firmware/bootstrap.sh
-      - name: Compile A0 without a USB identity
+      - name: Compile candidate without a USB identity
         run: |
           export PICO_SDK_PATH="$PWD/.tools/pico-sdk"
           export PICO_TOOLCHAIN_PATH="$PWD/.tools/xpack-arm-none-eabi-gcc-15.2.1-1.1"

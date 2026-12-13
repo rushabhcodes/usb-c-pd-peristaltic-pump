@@ -15,7 +15,7 @@ endif()
 # No default USB identity. A private test build may use the explicitly licensed
 # pid.codes test PID via -DPUMP_PRIVATE_USB_TEST=ON; NEVER redistribute that UF2.
 option(PUMP_PRIVATE_USB_TEST "Enable non-unique 1209:0001 for private testing only" OFF)
-add_executable(pump_controller src/main.c src/pump.c src/usb_descriptors.c)
+add_executable(pump_controller src/main.c src/pump.c src/drive.c src/usb_descriptors.c)
 target_include_directories(pump_controller PRIVATE src)
 target_compile_options(pump_controller PRIVATE -Wall -Wextra -Werror)
 target_compile_definitions(pump_controller PRIVATE PUMP_PRIVATE_USB_TEST=$<BOOL:${PUMP_PRIVATE_USB_TEST}>)

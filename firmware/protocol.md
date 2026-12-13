@@ -22,8 +22,9 @@ Commands other than `run` permit exactly those three fields:
 Run additionally requires direction `forward`, integer duty 1–90 and integer
 duration 10–30000 ms. It requires armed state, a heartbeat younger than 1000 ms
 and every hardware interlock. Heartbeat is normally sent every 250 ms. No queued
-motion and no automatic arming/retries/reconnect resume. A0 always rejects arming
-because hardware qualification is false.
+motion and no automatic arming/retries/reconnect resume. The default A1 build rejects arming because hardware/feedback qualification
+is still false. A hardware latch acknowledgement is required after the wake
+period; a lost latch faults even if a short external fault pulse was missed.
 
 Accepted run IDs must strictly increase within one boot. Any run ID ≤ the last
 accepted ID returns `duplicate_run` and cannot begin or extend a dose, including

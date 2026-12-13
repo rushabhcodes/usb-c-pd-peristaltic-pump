@@ -1,8 +1,9 @@
 # RP2040 development firmware
 
-The A0 board definition **cannot enable the motor**. Its qualified power/feedback
-inputs are absent and its hardware has no active sleep/enable path. This is a
-compiled development implementation, not a hardware-validated pump controller.
+The default A1 board definition **cannot enable the motor** until the revised
+hardware and feedback are qualified. A1 captures a hardware stop/rearm latch and
+reads its acknowledgement on GPIO20; these circuits are not physically validated.
+Repeated PWM updates preserve the enable level instead of creating rearm edges.
 
 ## Build and recovery
 
@@ -42,7 +43,7 @@ Private-test UF2s are not committed or published.
 
 Initial programming/recovery requires BOOTSEL held during reset or power-up,
 then copying a genuinely built UF2 to the RP2040 ROM volume, or SWD. This procedure
-has not been tested on an assembled A0. The Pico board build supplies RP2040,
+has not been tested on an assembled A1. The Pico board build supplies RP2040,
 12 MHz and 2 MB Winbond-compatible boot defaults; A0 GPIO mapping is explicit in
 `src/board.h`, independent of Pico board connector numbering.
 
@@ -59,7 +60,7 @@ driver fault, watchdog/reset and TX backpressure inhibit operation. Faults latch
 normal completion also disarms. Explicit clear and a separate explicit arm are
 required after a fault. An interrupt immediately drops GPIO/PWM on local stop
 and queues the latched state transition; output application checks that flag.
-The A0 hardware independently remains permanently inhibited.
+The firmware qualification flags remain false; A1 hardware requires separate review.
 
 The ready LED indicates host logic power, not a valid PD contract. Status LED is
 on during a simulated/qualified run and blinks on fault. Current/voltage are null;
@@ -75,3 +76,5 @@ with this actual C core through a test-only process with simulated inputs.
 No USB enumeration, suspend current, watchdog-to-output latency, fault response,
 clock/flash recovery, motor operation or dose accuracy was physically measured.
 Do not treat host or simulated tests as hardware acceptance.
+
+PD NVM preparation and readback comparison: [pd-programming.md](pd-programming.md).
