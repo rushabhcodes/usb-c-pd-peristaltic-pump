@@ -1,0 +1,41 @@
+[
+  {
+    "name": "netlist",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "netlist",
+      "index.circuit.tsx"
+    ],
+    "exit_status": 0,
+    "log": "output/checks/a1-netlist.log"
+  },
+  {
+    "name": "schematic-placement",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "schematic-placement",
+      "index.circuit.tsx"
+    ],
+    "exit_status": 0,
+    "log": "output/checks/a1-schematic-placement.log"
+  },
+  {
+    "name": "placement",
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "check",
+      "placement",
+      "index.circuit.tsx"
+    ],
+    "exit_status": 0,
+    "log": "output/checks/a1-placement.log"
+  }
+]

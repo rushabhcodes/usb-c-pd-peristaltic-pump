@@ -1,0 +1,3 @@
+Errors: 0
+Warnings: 1
+- source_property_ignored_warning: Datasheet information for chip "D_REGEN" could not be fetched: Datasheet lookup failed (500) for smbj13a. Pin attributes may not be populated.

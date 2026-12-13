@@ -1,0 +1,40 @@
+bun test v1.4.5 (a7733435c)
+
+tests/plane-via.test.ts:
+(pass) native router crosses a reserved inner plane with a legal through via [12162.49ms]
+
+tests/quote-inner-plane.test.ts:
+(pass) offline quote accepts a native inner copper plane [10303.63ms]
+
+tests/usb-layout.test.ts:
+(pass) the exported L2 ground copper covers the long USB trace widths [57.33ms]
+(pass) USB long pair stays on L1 with 0.15 mm coupled gap and bounded skew [12.99ms]
+(pass) flash bypass exposed copper gap is below 1 mm [0.99ms]
+
+tests/power-layout.test.ts:
+(pass) buck internal VCC supplies only its rated local capacitor [122.80ms]
+(pass) buck bypass, bootstrap and driver charge-pump loops stay on top copper [5.06ms]
+(pass) USB physical lands preserve contact mapping and clear locating holes [3.35ms]
+(pass) motor and protected supply feeds retain deliberate power widths [5.88ms]
+
+tests/connectivity.test.ts:
+(pass) electrical review invariants (not a fabrication approval) > review JSON and source provenance are fresh [11.08ms]
+(pass) electrical review invariants (not a fabrication approval) > PD and host connector VBUS are separate domains in both cable orientations [371.09ms]
+(pass) electrical review invariants (not a fabrication approval) > RP2040 power, core regulator, TESTEN and QSPI match manufacturer pin numbers [371.05ms]
+(pass) electrical review invariants (not a fabrication approval) > PD dead-battery connections have no parallel discrete Rd resistors [447.23ms]
+(pass) electrical review invariants (not a fabrication approval) > A1 switched power requires both contract and attachment, with local UV/OV/current protection [1066.87ms]
+(pass) electrical review invariants (not a fabrication approval) > hardware STOP/fault/POR clear a rearm latch independently of firmware [1347.85ms]
+(pass) electrical review invariants (not a fabrication approval) > both ADC channels cross a powered-off protected switch with grounded unused channels [1010.27ms]
+(pass) electrical review invariants (not a fabrication approval) > every connected source pin has real copper, including exposed pads and explicit vias [233.61ms]
+
+tests/imported-routing.test.ts:
+(pass) native copper preserves the real session wires and through-via geometry [107.81ms]
+(pass) existing-via traversals contact actual connected L2 ground copper [36.95ms]
+
+tests/mcu-layout.test.ts:
+(pass) RP2040 bypass paths have one explicit barrel and bounded conductor length [31.29ms]
+
+ 20 pass
+ 0 fail
+ 11942 expect() calls
+Ran 20 tests across 7 files. [28.00s]

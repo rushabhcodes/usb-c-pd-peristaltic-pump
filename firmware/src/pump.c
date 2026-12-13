@@ -91,6 +91,7 @@ void pump_tick(pump *p, uint32_t now, pump_inputs inputs) {
     if (p->state == RUNNING) {
         uint32_t elapsed=now-p->started_ms;
         if (elapsed >= p->duration_ms) pump_stop(p,"completed",false);
+        else if (elapsed >= PUMP_WAKE_MS && !inputs.gate_ack) pump_stop(p,"hardware_gate",true);
         else p->output(p->context,true,elapsed < PUMP_WAKE_MS ? 0 : p->duty_pct);
     }
 }
@@ -103,7 +104,7 @@ static void respond(pump *p, const request *r, const char *error, uint32_t now,
         "\"state\":\"%s\",\"reason\":\"%s\",\"sequence\":%lu,\"uptime_ms\":%lu,"
         "\"last_run_id\":%lu,\"elapsed_ms\":%lu,\"pd_ok\":%s,\"qualified\":%s,"
         "\"current_ma\":null,\"motor_mv\":null,\"device_id\":\"%s\","
-        "\"firmware\":\"0.1.0\",\"hardware\":\"A0\",\"max_run_ms\":30000}",
+        "\"firmware\":\"0.2.0\",\"hardware\":\"A1\",\"max_run_ms\":30000}",
         id,error?"false":"true",error?error:"",pump_state_name(p->state),p->reason,
         (unsigned long)p->sequence,(unsigned long)now,(unsigned long)p->last_run_id,
         (unsigned long)(p->state==RUNNING ? (uint32_t)(now-p->started_ms) : 0),

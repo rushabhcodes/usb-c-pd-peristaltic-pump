@@ -1,0 +1,23 @@
+{
+  "manufacturer": "Ckmtw",
+  "mpns": [
+    "B-2100S03P-A110",
+    "B-2100S04P-A110"
+  ],
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/219f7e7eb5f34457895b2c164313179f.pdf?productCode=C124376",
+  "datasheet_sha256": "53219f777f842b9c4552c9b0cebe7a9b0d3cd4359781e84dc912006c6c6606af",
+  "reviewed_dimensions_mm": {
+    "pitch": 2.54,
+    "square_pin_nominal": 0.64,
+    "square_pin_tolerance": 0.02,
+    "insulator_height": 2.54,
+    "mating_pin_length": 6.0,
+    "tail_length": 3.0
+  },
+  "pcb": {
+    "finished_hole_diameter": 1.1,
+    "pad_diameter": 1.8,
+    "pin1": "square pad; logical assignment follows PCB silk/schematic",
+    "note": "1.1 mm finished hole leaves clearance over the 0.933 mm diagonal of a maximum 0.66 mm square pin, including a conservative -0.08 mm hole tolerance. Assembly quote/orientation review remains."
+  }
+}

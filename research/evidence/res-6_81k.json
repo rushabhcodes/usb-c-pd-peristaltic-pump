@@ -1,0 +1,49 @@
+{
+  "query": "0603 6.81k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 1630,
+      "mfr": "0603B681K500NT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "50V 680pF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 170643,
+      "price": 0.0052
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 177899,
+      "mfr": "RCT036K81FLF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 6.81kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 11949,
+      "price": 0.0014
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 137687,
+      "mfr": "RC0603FR-076K81L",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 6.81kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 9943,
+      "price": 0.0044
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 103782,
+      "mfr": "RTT036811FTP",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 6.81kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 725,
+      "price": 0.0018
+    }
+  ]
+}

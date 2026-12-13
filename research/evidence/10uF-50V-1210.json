@@ -1,0 +1,115 @@
+{
+  "query": "10uF 50V 1210",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 386166,
+      "mfr": "UMK325AB7106KMHP",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 82722,
+      "price": 0.2725
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 126612,
+      "mfr": "GCM32EC71H106KA03L",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7S ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 54928,
+      "price": 0.3695
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 381467,
+      "mfr": "FS32X106K500EGG",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 46300,
+      "price": 0.2415
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 596319,
+      "mfr": "CC1210KKX7R9BB106",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 45864,
+      "price": 0.6049
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 116808,
+      "mfr": "1210B106K500NT",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 41504,
+      "price": 0.2746
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 432929,
+      "mfr": "C3225X7R1H106KT000E",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 14409,
+      "price": 0.2798
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 92856,
+      "mfr": "UMK325BJ106KM-T",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X5R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 8019,
+      "price": 0.3357
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49309235,
+      "mfr": "DHG050M106C110S1AA",
+      "package": "插件,D5xL11mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1580,
+      "price": 0.0176
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 412619,
+      "mfr": "UMJ325KB7106KMHP",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 1002,
+      "price": 0.4354
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 161279,
+      "mfr": "GCM32EC71H106MA03L",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uF 50V X7S ±20% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 938,
+      "price": 0.2634
+    }
+  ]
+}

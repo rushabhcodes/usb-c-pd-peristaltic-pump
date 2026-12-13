@@ -1,0 +1,13 @@
+Building 1 file(s)...
+Building debug/freerouting-import.circuit.tsx...
+Generating circuit JSON...
+Each child in a list should have a unique "key" prop.
+
+Check the render method of `board`. It was passed a child from default. See https://react.dev/link/warning-keys for more information.
+Each child in a list should have a unique "key" prop.
+
+Check the render method of `default`. See https://react.dev/link/warning-keys for more information.
+Wrote debug artifact: dist/autorouter-debug/placement-unrouted.png
+Autorouting <board#1948 /> phase 1/1 start: connections=92, obstacles=713, previous_traces=109, router=custom, version=beta_pipeline9, effort=5x, cache=disabled(custom_algorithm)
+  connections: , net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.PD_CC1, net.PD_CC2, net.DATA_CC1, net.DATA_CC2, net.USB_DP, net.USB_DM, net.LED_READY_A, net.LED_STATUS_A, net.STATUS_LED_GPIO, net.MCU_DP, net.MCU_DM, net.PD_SENSE, net.PD_DISCH, net.PD_SCL, net.PD_SDA, net.PD_OK2_N, net.PD_EN_N, net.PD_1V2, net.PD_2V7, net.PD_PROG_VIO, net.BUCK_EN, net.BUCK_PG, net.BUCK_FB, net.BUCK_VCC, net.BUCK_BOOT, net.BUCK_SW, net.MOTOR_A, net.MOTOR_B, net.DRV_CPH, net.DRV_CPL, net.DRV_VCP, net.DRV_SLEEP, net.DRV_FAULT_N, net.DRV_VREF, net.IPROPI_LOCAL, net.PWM_FORWARD, net.PWM_REVERSE, net.ENABLE_REQUEST, net.STOP_N, net.PD_QUALIFIED, net.CURRENT_ADC, net.VOLTAGE_ADC, net.PD_CONNECTOR, net.PD_VDD, net.CONTRACT_LED, net.ATTACH_LED, net.PERMIT_TOP, net.PERMIT_MID, net.PD_PERMIT, net.FUSE_UVLO, net.FUSE_OVP, net.FUSE_MODE, net.FUSE_ILIM, net.FUSE_SLEW, net.HOST_POR_OK, net.INTERLOCK_OK, net.LATCH_CLEAR_N, net.ARM_LATCH, net.IPROPI_DIV, net.VM_DIV, net.RUN, net.QSPI_CS, net.BOOT_CS, net.QSPI_CLK, net.QSPI_D0, net.QSPI_D1, net.QSPI_D2, net.QSPI_D3, net.XIN, net.XOUT, net.XTAL_OUT, net.SWCLK, net.SWDIO
+Native routing input captured: /workspace/scratch/verify-capture-exit.json

@@ -7,19 +7,21 @@
 #include "tusb.h"
 #include "pump.h"
 #include "board.h"
+#include "drive.h"
 
 static pump controller;
 static volatile bool stop_pending;
+static void write_drive(void *context,drive_signal signal,unsigned value) {
+ (void)context;
+ if(signal==DRIVE_ENABLE)gpio_put(PIN_ENABLE_REQUEST,value);
+ else if(signal==DRIVE_PWM)pwm_set_gpio_level(PIN_IN1,(uint16_t)(6250u*value/100u));
+ else gpio_put(PIN_IN2,false);
+}
+static pump_drive drive={.write=write_drive};
 static void output(void *context,bool enable,unsigned duty) {
  (void)context;
  uint32_t interrupt_state=save_and_disable_interrupts();
- // Sleep/gate goes off BEFORE either PWM pin can change. Never drive reverse in V1.
- gpio_put(PIN_ENABLE_REQUEST,false);
- pwm_set_gpio_level(PIN_IN1,0);gpio_put(PIN_IN2,false);
- if(BOARD_ACTUATION_QUALIFIED && enable && !stop_pending && gpio_get(PIN_STOP_N)) {
-  gpio_put(PIN_ENABLE_REQUEST,true);
-  pwm_set_gpio_level(PIN_IN1,(uint16_t)(6250u*duty/100u)); // 125 MHz / 6250 = 20 kHz
- }
+ pump_drive_apply(&drive,BOARD_ACTUATION_QUALIFIED,enable,gpio_get(PIN_STOP_N),stop_pending,duty);
  restore_interrupts(interrupt_state); // A pending stop edge runs before returning to the loop.
 }
 static pump_inputs inputs(void) {
@@ -27,7 +29,7 @@ static pump_inputs inputs(void) {
   .usb_connected=PUMP_PRIVATE_USB_TEST && tud_mounted() && !tud_suspended() && tud_cdc_connected(),
   .stop_released=gpio_get(PIN_STOP_N),.driver_ok=gpio_get(PIN_FAULT_N),
   .pd_ok=gpio_get(PIN_PD_QUALIFIED),.feedback_ok=BOARD_FEEDBACK_QUALIFIED,
-  .board_qualified=BOARD_ACTUATION_QUALIFIED
+  .board_qualified=BOARD_ACTUATION_QUALIFIED,.gate_ack=gpio_get(PIN_ARM_LATCH)
  };
 }
 static void trip(const char *reason) { pump_stop(&controller,reason,true); }
@@ -41,8 +43,8 @@ static void stop_irq(uint gpio,uint32_t events) {
 int main(void) {
  const unsigned outputs[]={PIN_ENABLE_REQUEST,PIN_IN1,PIN_IN2,PIN_STATUS_LED};
  for(unsigned i=0;i<4;i++){gpio_init(outputs[i]);gpio_put(outputs[i],false);gpio_set_dir(outputs[i],GPIO_OUT);}
- const unsigned ins[]={PIN_STOP_N,PIN_FAULT_N,PIN_PD_QUALIFIED};
- for(unsigned i=0;i<3;i++){gpio_init(ins[i]);gpio_set_dir(ins[i],GPIO_IN);gpio_pull_down(ins[i]);}
+ const unsigned ins[]={PIN_STOP_N,PIN_FAULT_N,PIN_PD_QUALIFIED,PIN_ARM_LATCH};
+ for(unsigned i=0;i<4;i++){gpio_init(ins[i]);gpio_set_dir(ins[i],GPIO_IN);gpio_pull_down(ins[i]);}
  // STOP_N/nFAULT use external pullups; PD qualification retains its pulldown.
  gpio_disable_pulls(PIN_STOP_N);gpio_disable_pulls(PIN_FAULT_N);
  gpio_set_function(PIN_IN1,GPIO_FUNC_PWM);

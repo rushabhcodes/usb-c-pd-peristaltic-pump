@@ -1,0 +1,18 @@
+{
+  "query": "C23260",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 23260,
+      "mfr": "0603WAF9101T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 75V 9.1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.0029,
+      "stock_checked_at": "2026-12-12T02:39:10.000Z"
+    }
+  ]
+}

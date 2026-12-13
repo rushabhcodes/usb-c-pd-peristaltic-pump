@@ -1,0 +1,23 @@
+{
+  "files": {
+    "proposal/usb-c-pd-pump-product-proposal.pdf": {
+      "bytes": 395985,
+      "sha256": "700b86abcd79924c4b2aefb0084a31ab707b15bcf39d2ad348ee33f8c44c2b92"
+    },
+    "output/pump-controller-bare-pcb.zip": {
+      "bytes": 188668,
+      "sha256": "63d15b24cf3c3f9c4edfe715c6ac0b981db43baec9f4c372758a5476ca327b9e"
+    },
+    "output/views/pump-controller-angled.png": {
+      "bytes": 40847,
+      "sha256": "38a0971e01936c022a9664afd18f7ec53dde12f1be8153cb2130d119f2389d80"
+    },
+    "output/views/pump-controller-top-down.png": {
+      "bytes": 35910,
+      "sha256": "4b735c6e6bc94a4df6e5f857058acb8bd4ddd8055cc0fea31da247523ace2c34"
+    }
+  },
+  "pdf_pages": 11,
+  "requested_blank_fields": 12,
+  "unit_cost_or_target_price_decided": false
+}

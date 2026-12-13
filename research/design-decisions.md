@@ -1,3 +1,5 @@
+> Historical A0 notes. Current A1 source and open issues: [a1-design-review.md](a1-design-review.md).
+
 # A0 electrical review
 
 A0 is a **disabled development capture**, not a functioning controller or a

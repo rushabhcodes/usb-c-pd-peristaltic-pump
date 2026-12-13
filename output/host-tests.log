@@ -16,6 +16,6 @@ test_simulated_50g_target (test_host.HostTests.test_simulated_50g_target) ... ok
 test_stop_available_after_id_exhaustion (test_host.HostTests.test_stop_available_after_id_exhaustion) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.382s
+Ran 16 tests in 0.376s
 
 OK

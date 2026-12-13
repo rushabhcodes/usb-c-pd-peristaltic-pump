@@ -1,0 +1,82 @@
+{
+  "query": "22uF 25V 1210",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2918511,
+      "mfr": "CS3225X7R226K250NRL",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 119933,
+      "price": 0.1504
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49118556,
+      "mfr": "TCC1210X7R226K250MT",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 55265,
+      "price": 0.19
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 337451,
+      "mfr": "TMK325B7226KM-PR",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 7028,
+      "price": 0.3751
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 386098,
+      "mfr": "TMK325B7226KMHP",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 6092,
+      "price": 0.3475
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2803395,
+      "mfr": "CL32Y226KAVVPNE",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7S ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 3173,
+      "price": 0.636
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2168048,
+      "mfr": "TMK325B7226KMHT",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 193,
+      "price": 1.431
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 515687,
+      "mfr": "1210B226K250CT",
+      "package": "1210",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "22uF 25V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 10,
+      "price": 0.5508
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+2026-12-12 20:38:01.060 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-12 20:38:01.386 INFO   Hardware: 4 CPU cores, 385 CPU score, 2500 MB RAM
+2026-12-12 20:38:01.391 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-12 20:38:01.396 INFO   Configured network proxy: proxy:8080
+2026-12-12 20:38:02.974 INFO   Using the KiCad project '/workspace/scratch/final-oriented-routing/pump.kicad_pro': minimum track width 200.0 um, minimum connection width not set: default neck width is 200.0 um (unless overridden).
+2026-12-12 20:38:03.028 INFO   Using the 4 copper zones of the KiCad board '/workspace/scratch/final-oriented-routing/pump.kicad_pcb'.
+2026-12-12 20:38:03.167 INFO   [EE91B1\484E51] Loading board file 'pump.dsn'...
+2026-12-12 20:38:03.534 INFO   Layer 'In1.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-12-12 20:38:03.536 INFO   [EE91B1\484E51] KiCad project: no automatic narrowing below the minimum track width of 200.0 um.
+2026-12-12 20:38:03.544 INFO   [EE91B1\484E51] KiCad board 'pump.kicad_pcb': zone clearance and minimum width applied to 4 of 4 planes, pad connection to 452 pads.
+2026-12-12 20:38:03.591 INFO   Applied drill-hole clearance override: 200.0 um (2000 board units), 32 hole keepouts reclassified.
+2026-12-12 20:38:03.630 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-12 20:38:03.630 INFO   Auto-detected differential pair: MCU (MCU_DP, MCU_DM)
+2026-12-12 20:38:03.640 INFO   [EE91B1\484E51] Job 'EE91B1\484E51' started at 2026-12-12T20:38:03.640210935Z.
+2026-12-12 20:38:03.932 INFO   [EE91B1\484E51] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=2.
+2026-12-12 20:38:04.085 INFO   [EE91B1\484E51] Fanout stage started on board '53b33f9a4ffd0f7c13c080fe1eb1296b' with 359 of 435 SMD pins needing fanout (36 already connected, 40 netless, 0 ignored).
+2026-12-12 20:38:04.091 INFO   BGA detector: evaluated 129 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-12 20:38:04.091 INFO   [EE91B1\484E51] BGA detector: evaluated 129 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-12 20:38:10.603 INFO   [EE91B1\484E51] Fanout pass #1 on board 'f64f0537214a9307febdfb1e54ae4cc5' completed in 6.42 seconds with 277 SMD pins fanouted, 6 not routed, 0 insert errors, +167 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-12-12 20:38:11.383 INFO   [EE91B1\484E51] Fanout pass #2 on board '1a4263e4779811ccad0184478161e081' completed in 0.75 seconds with 22 SMD pins fanouted, 0 not routed, 0 insert errors, +13 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-12-12 20:38:11.844 INFO   [EE91B1\484E51] Fanout pass #3 on board 'a50626b01671a7c38fde45f20e2b9b72' completed in 0.44 seconds with 7 SMD pins fanouted, 1 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-12-12 20:38:12.112 INFO   [EE91B1\484E51] Fanout pass #4 on board 'aed93014add5ff60055f0a2362d7fc19' completed in 0.23 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-12-12 20:38:12.389 INFO   [EE91B1\484E51] Fanout pass #5 on board '5e816595fa79edaceed5173e7b4be41a' completed in 0.26 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-12-12 20:38:12.633 INFO   [EE91B1\484E51] Fanout pass #6 on board '2bbefeb9862b2b49be84454a7c97a79b' completed in 0.23 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-12-12 20:38:12.923 INFO   [EE91B1\484E51] Fanout pass #7 on board '81e22d6b2e26b67f75f9628e4609759c' completed in 0.28 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=700).
+2026-12-12 20:38:13.162 INFO   [EE91B1\484E51] Fanout pass #8 on board 'bc5352ab33dd31c199e358454315803f' completed in 0.23 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=800).
+2026-12-12 20:38:13.411 INFO   [EE91B1\484E51] Fanout pass #9 on board '5e4e7db54bfac4f858cb6f6eb24f14d5' completed in 0.24 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-12-12 20:38:13.724 INFO   [EE91B1\484E51] Fanout pass #10 on board 'bf851f01a903ef41b80da669fe458874' completed in 0.30 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1000).
+2026-12-12 20:38:13.993 INFO   [EE91B1\484E51] Fanout pass #11 on board '8aaf2eb6a6135519f5fd1ed8c99a3915' completed in 0.26 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1100).
+2026-12-12 20:38:14.223 INFO   [EE91B1\484E51] Fanout pass #12 on board '8741f5fe9bc0d71d25a62ac8ae94f442' completed in 0.22 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1200).
+2026-12-12 20:38:14.480 INFO   [EE91B1\484E51] Fanout pass #13 on board 'f0eb35b61bef945ac76f682980bc0bf6' completed in 0.24 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1300).
+2026-12-12 20:38:14.723 INFO   [EE91B1\484E51] Fanout pass #14 on board '2b5e20cb6eb69c69377a2c7803f242cf' completed in 0.23 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1400).
+2026-12-12 20:38:14.963 INFO   [EE91B1\484E51] Fanout pass #15 on board '3b20ea3676d3d5e7c6f79972bf7543a0' completed in 0.23 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1500).
+2026-12-12 20:38:15.190 INFO   [EE91B1\484E51] Fanout pass #16 on board '86ae98ebe9c3b878e5a715e0a8795794' completed in 0.22 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1600).
+2026-12-12 20:38:15.432 INFO   [EE91B1\484E51] Fanout pass #17 on board '4dbd8e0026c5806fff3492ed67502ccc' completed in 0.23 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1700).
+2026-12-12 20:38:15.688 INFO   [EE91B1\484E51] Fanout pass #18 on board '00d2d69692cddf5e45427eb128b43ec6' completed in 0.23 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1800).
+2026-12-12 20:38:16.020 INFO   [EE91B1\484E51] Fanout pass #19 on board '388ec20788cd76f165406043aa71a387' completed in 0.29 seconds with 3 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1900).
+2026-12-12 20:38:16.270 INFO   [EE91B1\484E51] Fanout pass #20 on board '54498f554bd9ebbaab106f542eac72a2' completed in 0.24 seconds with 4 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=2000).
+2026-12-12 20:38:16.302 INFO   [EE91B1\484E51] Fanout stage completed: started with 395 total SMD pins, completed in 12.15 seconds, escaped pins: 388/395 (98.2%), using 11.95 total CPU seconds, 5.40 GB total allocated, and 205.2 MB peak heap usage.
+2026-12-12 20:38:16.414 INFO   [EE91B1\484E51] Auto-routing stage started on board '54498f554bd9ebbaab106f542eac72a2' with baseline score 619.05 for 96 unrouted items.
+2026-12-12 20:38:25.610 INFO   [EE91B1\484E51] Auto-routing pass #1 on board '54498f554bd9ebbaab106f542eac72a2' was completed in 9.14 seconds with score 936.51 (16 unrouted and 0 violations), using 20.41 CPU seconds and the job allocated 9.31 GB of memory so far.
+2026-12-12 20:38:27.190 INFO   [EE91B1\484E51] Auto-routing pass #2 on board '7de245963f9213a8d4b6bbdd7fca07d0' was completed in 1.49 seconds with score 988.10 (3 unrouted and 0 violations), using 22.36 CPU seconds and the job allocated 10.42 GB of memory so far.
+2026-12-12 20:38:27.784 INFO   [EE91B1\484E51] Auto-routing pass #3 on board 'a809a8a162aef1bc939a0f62721b8aa5' was completed in 0.51 seconds with score 1000.00 (0 unrouted and 0 violations), using 23.33 CPU seconds and the job allocated 10.99 GB of memory so far.
+2026-12-12 20:38:27.914 INFO   [EE91B1\484E51] Auto-routing pass #4 on board '40f1b9aa83883dd32a1b121907506621' was completed in 0.05 seconds with score 1000.00 (0 unrouted and 0 violations), using 23.33 CPU seconds and the job allocated 10.99 GB of memory so far.
+2026-12-12 20:38:28.047 INFO   [EE91B1\484E51] Start necked: 37 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 1 did not route.
+2026-12-12 20:38:28.164 INFO   [EE91B1\484E51] Auto-routing stage completed: started with 244 unrouted nets, completed in 24.18 seconds, final score: 1000.00 (0 unrouted and 0 violations), using 23.33 total CPU seconds, 10.99 GB total allocated, and 261.1 MB peak heap usage.
+2026-12-12 20:38:28.206 INFO   [EE91B1\484E51] Job 'EE91B1\484E51' finished with state: COMPLETED (elapsed: 24.56 seconds, finished at UTC: 2026-12-12T20:38:28.204847947Z).
+2026-12-12 20:38:28.223 INFO   Saving output file '/workspace/scratch/final-oriented-routing/pump.ses' (SES)...
+2026-12-12 20:38:28.226 INFO   Successfully saved output file '/workspace/scratch/final-oriented-routing/pump.ses' (97580 bytes).
