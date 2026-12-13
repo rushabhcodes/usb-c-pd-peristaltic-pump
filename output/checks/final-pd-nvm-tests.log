@@ -1,0 +1,8 @@
+test_all_unrelated_factory_bits_are_preserved (test_pd_nvm.NvmTests.test_all_unrelated_factory_bits_are_preserved) ... ok
+test_reference_and_required_negotiation (test_pd_nvm.NvmTests.test_reference_and_required_negotiation) ... ok
+test_reject_truncated_wrong_policy_and_readback_corruption (test_pd_nvm.NvmTests.test_reject_truncated_wrong_policy_and_readback_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK

@@ -1,0 +1,38 @@
+{
+  "query": "SMBJ13A",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 404130,
+      "mfr": "SMBJ13A",
+      "package": "DO-214AA(SMB)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+150℃ 13V 15.9V 1uA 21.5V 28A 600W TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 10457,
+      "price": 0.0569
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 726822,
+      "mfr": "SMBJ13A",
+      "package": "DO-214AA(SMB)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+150℃ 13V 15.9V 1uA 21.5V 28A 390pF 600W@10/1000us IEC 61000-4-2 TVS Unidirectional DO-214AA(SMB) ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 2844,
+      "price": 0.04
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 151252,
+      "mfr": "SMBJ13A",
+      "package": "DO-214AA",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+150℃ 14V 17.2V 1uA 23.2V 25.9A@10/1000us 600W@10/1000us IEC 61000-4-2 TVS Unidirectional DO-214AA ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 467,
+      "price": 0.1427
+    }
+  ]
+}

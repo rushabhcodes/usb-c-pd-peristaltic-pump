@@ -1,0 +1,115 @@
+{
+  "query": "150kΩ 0603",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22807,
+      "mfr": "0603WAF1503T5E",
+      "package": "0603",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 150kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 867942,
+      "price": 0.0015
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 115417,
+      "mfr": "RC0603JR-07150KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 150kΩ 75V Thick Film Resistor ±100ppm/℃ ±5% 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 106573,
+      "price": 0.003
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 394963,
+      "mfr": "CMI160808J150KT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "15uH Multilayer inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 25121,
+      "price": 0.0228
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 6364707,
+      "mfr": "AHW1608FE150KTF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "14 15uH 220mA 29MHz 3.38Ω Wire-wound chip inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 9154,
+      "price": 0.0422
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2983044,
+      "mfr": "PWCWAQ1608F-150KTT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "15uH 200mA 3.38Ω 30MHz Wire-wound chip inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 3878,
+      "price": 0.0764
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2885870,
+      "mfr": "MLI1608F-150KT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.7Ω 14MHz 15uH 1mA 20@1MHz ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 3578,
+      "price": 0.0276
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 917346,
+      "mfr": "CWCI0603F-150KT",
+      "package": "SMD,1.8x1.2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "14@2.5MHz 15uH 2.6Ω 240mA 29MHz Wire-wound chip inductor ±10% SMD,1.8x1.2mm Inductors (SMD) ROHS",
+      "stock": 3278,
+      "price": 0.0394
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5339209,
+      "mfr": "YWLD1608-150K",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "14@2.5MHz 15uH 220mA 29MHz 3.38Ω ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 2505,
+      "price": 0.0648
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 19633976,
+      "mfr": "AHW1608F-150KTF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "15uH 170mA 23MHz 8.5Ω Wire-wound chip inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 2342,
+      "price": 0.0397
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22447719,
+      "mfr": "YWIF3225-150K",
+      "package": "SMD,3.5x2.9mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1615,
+      "price": 0.1354
+    }
+  ]
+}

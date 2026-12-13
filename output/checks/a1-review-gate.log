@@ -1,0 +1,3414 @@
+{
+  "manufacturing_ready": false,
+  "blockers": [
+    {
+      "type": "pcb_autorouting_error",
+      "pcb_autorouting_error_id": "pcb_autorouting_error_0",
+      "pcb_error_id": "pcb_autorouter_error_subcircuit_subcircuit_source_group_0",
+      "error_type": "pcb_autorouting_error",
+      "message": "CK ran out of iterations (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)"
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_0",
+      "message": "Port [SW_RESET.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_201"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_37"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_1",
+      "message": "Port [R_FB_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_435"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_101"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_2",
+      "message": "Port [J_DATA.EH1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_72"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_3",
+      "message": "Port [J_DATA.EH2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_73"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_4",
+      "message": "Port [J_DATA.EH3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_74"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_5",
+      "message": "Port [J_DATA.EH4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_75"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_6",
+      "message": "Port [J_DATA.GND1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_76"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_7",
+      "message": "Port [J_DATA.GND2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_77"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_8",
+      "message": "Port [J_DATA.VBUS1] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_78"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_9",
+      "message": "Port [J_DATA.VBUS2] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_79"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_10",
+      "message": "Port [J_DATA.VBUS3] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_88"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_11",
+      "message": "Port [J_DATA.VBUS4] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_89"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_12",
+      "message": "Port [J_DATA.GND3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_90"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_13",
+      "message": "Port [J_DATA.GND4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_91"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_18"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_14",
+      "message": "Port [R_CC1.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_93"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_19"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_15",
+      "message": "Port [R_CC2.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_95"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_20"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_16",
+      "message": "Port [U_ESD.pin5] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_100"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_21"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_17",
+      "message": "Port [C_ESD.pin1] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_102"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_22"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_18",
+      "message": "Port [C_ESD.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_103"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_22"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_19",
+      "message": "Port [U_LDO.VIN] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_108"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_20",
+      "message": "Port [U_LDO.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_109"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_21",
+      "message": "Port [U_LDO.EN] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_110"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_25"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_22",
+      "message": "Port [C_LDO_IN.pin1] is not connected to net [HOST_5V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_113"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_26"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_23",
+      "message": "Port [C_LDO_IN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_114"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_26"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_24",
+      "message": "Port [C_LDO_OUT.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_116"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_27"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_25",
+      "message": "Port [U_MCU.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_173"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_26",
+      "message": "Port [U_MCU.SWCLK] is not connected to net [SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_140"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_27",
+      "message": "Port [U_MCU.SWD] is not connected to net [SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_141"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_28",
+      "message": "Port [U_MCU.RUN] is not connected to net [RUN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_142"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_29",
+      "message": "Port [U_MCU.GPIO20] is not connected to net [ARM_LATCH] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_147"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_30",
+      "message": "Port [R_BOOT.pin2] is not connected to net [BOOT_CS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_195"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_34"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_31",
+      "message": "Port [SW_BOOT.pin1] is not connected to net [BOOT_CS] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_196"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_35"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_32",
+      "message": "Port [SW_BOOT.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_197"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_35"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_33",
+      "message": "Port [R_RUN.pin2] is not connected to net [RUN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_199"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_36"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_34",
+      "message": "Port [SW_RESET.pin1] is not connected to net [RUN] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_200"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_37"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_35",
+      "message": "Port [SW_RESET.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_201"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_37"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_36",
+      "message": "Port [Y1.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_204"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_38"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_37",
+      "message": "Port [Y1.pin4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_203"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_38"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_38",
+      "message": "Port [C_XIN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_209"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_40"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_39",
+      "message": "Port [C_XOUT.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_211"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_41"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_40",
+      "message": "Port [J_SWD.SWCLK] is not connected to net [SWCLK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_344"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_81"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_41",
+      "message": "Port [J_SWD.SWDIO] is not connected to net [SWDIO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_345"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_81"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_42",
+      "message": "Port [J_SWD.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_346"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_81"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_43",
+      "message": "Port [J_PD.EH1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_347"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_44",
+      "message": "Port [J_PD.EH2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_348"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_45",
+      "message": "Port [J_PD.EH3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_349"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_46",
+      "message": "Port [J_PD.EH4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_350"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_47",
+      "message": "Port [J_PD.GND1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_351"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_48",
+      "message": "Port [J_PD.GND2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_352"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_49",
+      "message": "Port [J_PD.VBUS1] is not connected to net [PD_CONNECTOR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_353"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_50",
+      "message": "Port [J_PD.VBUS2] is not connected to net [PD_CONNECTOR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_354"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_51",
+      "message": "Port [J_PD.VBUS3] is not connected to net [PD_CONNECTOR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_363"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_52",
+      "message": "Port [J_PD.VBUS4] is not connected to net [PD_CONNECTOR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_364"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_53",
+      "message": "Port [J_PD.GND3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_365"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_54",
+      "message": "Port [J_PD.GND4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_366"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_82"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_55",
+      "message": "Port [U_PD.RESET] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_372"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_56",
+      "message": "Port [U_PD.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_376"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_57",
+      "message": "Port [U_PD.ADDR0] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_378"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_58",
+      "message": "Port [U_PD.ADDR1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_379"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_59",
+      "message": "Port [U_PD.VSYS] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_388"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_60",
+      "message": "Port [U_PD.EP] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_391"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_83"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_61",
+      "message": "Port [C_PD_IN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_393"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_84"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_62",
+      "message": "Port [C_PD_1V2.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_395"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_85"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_63",
+      "message": "Port [C_PD_2V7.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_397"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_86"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_64",
+      "message": "Port [R_PD_SENSE.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_398"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_87"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_65",
+      "message": "Port [R_PD_DISCH.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_400"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_88"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_66",
+      "message": "Port [J_PD_PROG.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_402"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_89"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_67",
+      "message": "Port [U_BUCK.PGND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_410"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_92"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_68",
+      "message": "Port [U_BUCK.VIN] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_411"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_92"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_69",
+      "message": "Port [U_BUCK.EP] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_418"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_92"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_70",
+      "message": "Port [R_BUCK_EN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_420"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_93"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_71",
+      "message": "Port [C_BUCK_IN.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_421"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_94"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_72",
+      "message": "Port [C_BUCK_IN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_422"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_94"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_73",
+      "message": "Port [C_BUCK_HF.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_423"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_95"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_74",
+      "message": "Port [C_BUCK_HF.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_424"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_95"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_75",
+      "message": "Port [C_BUCK_IN2.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_425"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_96"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_76",
+      "message": "Port [C_BUCK_IN2.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_426"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_96"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_77",
+      "message": "Port [C_INPUT_BULK.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_428"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_97"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_78",
+      "message": "Port [C_INPUT_BULK.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_427"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_97"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_79",
+      "message": "Port [C_BUCK_VCC.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_430"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_98"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_80",
+      "message": "Port [L1.pin2] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_434"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_100"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_81",
+      "message": "Port [R_FB_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_435"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_101"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_82",
+      "message": "Port [R_FB_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_438"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_102"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_83",
+      "message": "Port [C_BUCK_OUT1.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_439"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_103"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_84",
+      "message": "Port [C_BUCK_OUT1.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_440"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_103"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_85",
+      "message": "Port [C_BUCK_OUT2.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_441"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_104"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_86",
+      "message": "Port [C_BUCK_OUT2.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_442"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_104"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_87",
+      "message": "Port [U_DRV.OUT1] is not connected to net [MOTOR_A] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_450"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_88",
+      "message": "Port [U_DRV.PGND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_451"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_89",
+      "message": "Port [U_DRV.OUT2] is not connected to net [MOTOR_B] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_452"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_90",
+      "message": "Port [U_DRV.VM] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_453"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_91",
+      "message": "Port [U_DRV.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_457"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_92",
+      "message": "Port [U_DRV.EP] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_459"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_93",
+      "message": "Port [R_SLEEP.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_461"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_106"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_94",
+      "message": "Port [R_IN1.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_463"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_107"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_95",
+      "message": "Port [R_IN2.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_465"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_108"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_96",
+      "message": "Port [R_VREF_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_471"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_111"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_97",
+      "message": "Port [R_IPROPI.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_473"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_112"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_98",
+      "message": "Port [C_IPROPI.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_475"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_113"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_99",
+      "message": "Port [C_DRV_VCP.pin2] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_479"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_115"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_100",
+      "message": "Port [C_DRV_HF.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_480"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_116"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_101",
+      "message": "Port [C_DRV_HF.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_481"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_116"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_102",
+      "message": "Port [C_DRV_BULK.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_483"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_117"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_103",
+      "message": "Port [C_DRV_BULK.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_482"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_117"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_104",
+      "message": "Port [J_MOTOR.A] is not connected to net [MOTOR_A] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_484"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_118"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_105",
+      "message": "Port [J_MOTOR.B] is not connected to net [MOTOR_B] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_485"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_118"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_106",
+      "message": "Port [SW_STOP.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_487"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_119"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_107",
+      "message": "Port [R_PD_SAFE.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_491"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_121"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_108",
+      "message": "Port [R_ADC_SAFE.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_493"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_122"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_109",
+      "message": "Port [TP_PD.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_494"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_123"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_110",
+      "message": "Port [TP_PROT.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_495"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_124"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_111",
+      "message": "Port [TP_12V.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_496"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_125"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_112",
+      "message": "Port [TP_GND.pin1] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_498"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_127"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_113",
+      "message": "Port [LED_READY.cathode] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_505"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_132"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_114",
+      "message": "Port [LED_STATUS.cathode] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_509"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_134"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_115",
+      "message": "Port [F_INPUT.pin1] is not connected to net [PD_CONNECTOR] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_515"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_136"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_116",
+      "message": "Port [F_INPUT.pin2] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_514"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_136"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_117",
+      "message": "Port [D_INPUT.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_516"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_137"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_118",
+      "message": "Port [D_INPUT.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_517"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_137"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_119",
+      "message": "Port [R_PD_VDD.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_518"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_138"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_120",
+      "message": "Port [D_PD_VDD.anode] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_521"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_139"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_121",
+      "message": "Port [D_PD_SENSE.anode] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_523"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_140"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_122",
+      "message": "Port [R_PERMIT_TOP.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_536"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_145"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_123",
+      "message": "Port [R_PERMIT_OFF.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_539"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_146"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_124",
+      "message": "Port [U_EFUSE.IN1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_540"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_125",
+      "message": "Port [U_EFUSE.IN2] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_541"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_126",
+      "message": "Port [U_EFUSE.UVLO] is not connected to net [FUSE_UVLO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_542"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_127",
+      "message": "Port [U_EFUSE.OVP] is not connected to net [FUSE_OVP] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_544"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_128",
+      "message": "Port [U_EFUSE.MODE] is not connected to net [FUSE_MODE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_545"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_129",
+      "message": "Port [U_EFUSE.RTN] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_547"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_130",
+      "message": "Port [U_EFUSE.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_548"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_131",
+      "message": "Port [U_EFUSE.ILIM] is not connected to net [FUSE_ILIM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_550"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_132",
+      "message": "Port [U_EFUSE.dVdT] is not connected to net [FUSE_SLEW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_551"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_133",
+      "message": "Port [U_EFUSE.OUT2] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_554"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_134",
+      "message": "Port [U_EFUSE.OUT1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_555"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_135",
+      "message": "Port [U_EFUSE.EP] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_556"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_147"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_136",
+      "message": "Port [R_FUSE_UV_TOP.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_557"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_148"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_137",
+      "message": "Port [R_FUSE_UV_TOP.pin2] is not connected to net [FUSE_UVLO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_558"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_148"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_138",
+      "message": "Port [R_FUSE_UV_BOTTOM.pin1] is not connected to net [FUSE_UVLO] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_559"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_149"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_139",
+      "message": "Port [R_FUSE_UV_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_560"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_149"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_140",
+      "message": "Port [R_FUSE_OV_TOP.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_561"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_150"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_141",
+      "message": "Port [R_FUSE_OV_TOP.pin2] is not connected to net [FUSE_OVP] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_562"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_150"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_142",
+      "message": "Port [R_FUSE_OV_BOTTOM.pin1] is not connected to net [FUSE_OVP] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_563"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_151"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_143",
+      "message": "Port [R_FUSE_OV_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_564"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_151"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_144",
+      "message": "Port [R_FUSE_ILIM.pin1] is not connected to net [FUSE_ILIM] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_565"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_152"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_145",
+      "message": "Port [R_FUSE_ILIM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_566"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_152"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_146",
+      "message": "Port [R_FUSE_MODE.pin1] is not connected to net [FUSE_MODE] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_567"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_153"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_147",
+      "message": "Port [R_FUSE_MODE.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_568"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_153"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_148",
+      "message": "Port [C_FUSE_SLEW.pin1] is not connected to net [FUSE_SLEW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_569"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_149",
+      "message": "Port [C_FUSE_SLEW.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_570"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_154"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_150",
+      "message": "Port [C_FUSE_IN.pin1] is not connected to net [PD_RAW] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_571"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_151",
+      "message": "Port [C_FUSE_IN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_572"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_155"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_152",
+      "message": "Port [R_BUCK_START.pin1] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_573"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_156"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_153",
+      "message": "Port [U_POWER_GOOD.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_578"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_158"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_154",
+      "message": "Port [D_REGEN.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_582"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_159"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_155",
+      "message": "Port [D_REGEN.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_581"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_159"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_156",
+      "message": "Port [D_BUCK_REVERSE.cathode] is not connected to net [PD_PROTECTED] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_583"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_160"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_157",
+      "message": "Port [D_BUCK_REVERSE.anode] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_584"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_160"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_158",
+      "message": "Port [U_POR.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_585"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_161"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_159",
+      "message": "Port [U_POR.N_RESET] is not connected to net [HOST_POR_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_586"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_161"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_160",
+      "message": "Port [U_INTERLOCK.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_589"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_162"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_161",
+      "message": "Port [U_INTERLOCK.Y] is not connected to net [INTERLOCK_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_591"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_162"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_162",
+      "message": "Port [U_ENABLE_GATE.1A] is not connected to net [INTERLOCK_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_594"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_163"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_163",
+      "message": "Port [U_ENABLE_GATE.1B] is not connected to net [HOST_POR_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_595"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_163"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_164",
+      "message": "Port [U_ENABLE_GATE.1Y] is not connected to net [LATCH_CLEAR_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_600"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_163"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_165",
+      "message": "Port [U_ENABLE_GATE.2B] is not connected to net [ARM_LATCH] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_599"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_163"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_166",
+      "message": "Port [U_ENABLE_GATE.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_597"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_163"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_167",
+      "message": "Port [U_ARM_LATCH.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_605"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_164"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_168",
+      "message": "Port [U_ARM_LATCH.Q] is not connected to net [ARM_LATCH] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_606"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_164"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_169",
+      "message": "Port [U_ARM_LATCH.N_CLR] is not connected to net [LATCH_CLEAR_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_607"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_164"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_170",
+      "message": "Port [R_ENABLE_OFF.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_611"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_165"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_171",
+      "message": "Port [R_LATCH_CLEAR.pin1] is not connected to net [LATCH_CLEAR_N] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_612"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_166"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_172",
+      "message": "Port [R_LATCH_CLEAR.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_613"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_166"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_173",
+      "message": "Port [C_POR.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_615"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_167"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_174",
+      "message": "Port [C_INTERLOCK.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_617"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_168"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_175",
+      "message": "Port [C_ENABLE_GATE.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_619"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_169"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_176",
+      "message": "Port [C_ARM_LATCH.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_621"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_170"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_177",
+      "message": "Port [U_ADC_ISOLATION.SEL1] is not connected to net [HOST_POR_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_622"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_178",
+      "message": "Port [U_ADC_ISOLATION.S1] is not connected to net [IPROPI_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_623"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_179",
+      "message": "Port [U_ADC_ISOLATION.SEL2] is not connected to net [HOST_POR_OK] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_625"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_180",
+      "message": "Port [U_ADC_ISOLATION.S2] is not connected to net [VM_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_626"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_181",
+      "message": "Port [U_ADC_ISOLATION.GND] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_628"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_182",
+      "message": "Port [U_ADC_ISOLATION.D3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_629"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_183",
+      "message": "Port [U_ADC_ISOLATION.S3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_630"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_184",
+      "message": "Port [U_ADC_ISOLATION.SEL3] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_631"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_185",
+      "message": "Port [U_ADC_ISOLATION.D4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_632"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_186",
+      "message": "Port [U_ADC_ISOLATION.S4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_633"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_187",
+      "message": "Port [U_ADC_ISOLATION.SEL4] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_634"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_171"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_188",
+      "message": "Port [C_ADC_ISOLATION.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_637"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_172"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_189",
+      "message": "Port [R_CURRENT_TOP.pin2] is not connected to net [IPROPI_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_639"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_173"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_190",
+      "message": "Port [R_CURRENT_BOTTOM.pin1] is not connected to net [IPROPI_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_640"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_174"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_191",
+      "message": "Port [R_CURRENT_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_641"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_174"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_192",
+      "message": "Port [C_CURRENT_FILTER.pin1] is not connected to net [IPROPI_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_642"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_175"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_193",
+      "message": "Port [C_CURRENT_FILTER.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_643"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_175"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_194",
+      "message": "Port [R_VOLTAGE_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_644"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_176"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_195",
+      "message": "Port [R_VOLTAGE_TOP.pin2] is not connected to net [VM_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_645"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_176"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_196",
+      "message": "Port [R_VOLTAGE_BOTTOM.pin1] is not connected to net [VM_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_646"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_177"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_197",
+      "message": "Port [R_VOLTAGE_BOTTOM.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_647"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_177"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_198",
+      "message": "Port [C_VOLTAGE_FILTER.pin1] is not connected to net [VM_DIV] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_648"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_178"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_199",
+      "message": "Port [C_VOLTAGE_FILTER.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_649"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_178"
+      ]
+    },
+    {
+      "type": "pcb_port_not_connected_error",
+      "pcb_port_not_connected_error_id": "pcb_port_not_connected_error_200",
+      "message": "Port [R_VM_ADC_OFF.pin2] is not connected to net [GND] by a PCB trace.",
+      "error_type": "pcb_port_not_connected_error",
+      "pcb_port_ids": [
+        "pcb_port_651"
+      ],
+      "pcb_component_ids": [
+        "pcb_component_179"
+      ]
+    },
+    {
+      "type": "pcb_trace_too_long_error",
+      "pcb_trace_too_long_error_id": "pcb_trace_too_long_error_0",
+      "error_type": "pcb_trace_too_long_error",
+      "message": "PCB trace is 27.09mm long, exceeding the 2.1mm maximum",
+      "pcb_trace_id": "source_net_5_mst16_0",
+      "source_trace_id": "source_trace_90",
+      "source_net_id": "source_net_5",
+      "actual_trace_length": 27.0919841403798,
+      "maximum_trace_length": 2.1,
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_0",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .SW_STOP > .pin1 to net.STOP_N is too close to .U_DRV > .pin2 to net.PWM_REVERSE (gap: 0.137mm)",
+      "pcb_trace_id": "source_net_50_mst0_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": -0.3509421443976144,
+        "y": 18.421487950154138
+      },
+      "pcb_port_ids": [
+        "pcb_port_486",
+        "pcb_port_489",
+        "pcb_port_444",
+        "pcb_port_464"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_1",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .R_PD_SCL > .pin1 to net.PD_PROG_VIO is too close to .R_PD_VDD > .pin2 to net.PD_VDD (gap: 0.036mm)",
+      "pcb_trace_id": "source_net_31_mst0_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": -17.796112538994763,
+        "y": -17.519230539542654
+      },
+      "pcb_port_ids": [
+        "pcb_port_406",
+        "pcb_port_408",
+        "pcb_port_519",
+        "pcb_port_530"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_2",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .R_CS > .pin1 to net.HOST_3V3 is too close to .R_CS > .pin2 to net.QSPI_CS (gap: 0.066mm)",
+      "pcb_trace_id": "source_net_5_mst20_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 11.659999,
+        "y": 7.6669717055200515
+      },
+      "pcb_port_ids": [
+        "pcb_port_192",
+        "pcb_port_296",
+        "pcb_port_193",
+        "pcb_port_194"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_3",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_BUCK > .pin8 to net.BUCK_SW is too close to .R_PD_SAFE > .pin1 to net.PD_QUALIFIED (gap: 0.112mm)",
+      "pcb_trace_id": "source_net_37_mst1_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": -7.477966697943717,
+        "y": 7.621571746937833
+      },
+      "pcb_port_ids": [
+        "pcb_port_417",
+        "pcb_port_432",
+        "pcb_port_490",
+        "pcb_port_579"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_4",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .J_PD_PROG > .pin4 to net.PD_PROG_VIO is too close to .R_PD_VDD > .pin2 to net.PD_VDD (gap: 0.065mm)",
+      "pcb_trace_id": "source_net_31_mst1_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": -17.846234529834124,
+        "y": -17.795163037075866
+      },
+      "pcb_port_ids": [
+        "pcb_port_405",
+        "pcb_port_406",
+        "pcb_port_519",
+        "pcb_port_530"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_5",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .R_CS > .pin2 to net.QSPI_CS overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "source_net_73_mst1_0",
+      "center": {
+        "x": 11.526969897732714,
+        "y": 6.756469903328004
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_193",
+        "pcb_port_194"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_6",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_PD > .pin7 to net.PD_SCL is too close to .U_MCU > .pin28 to net.STOP_N (gap: 0.120mm)",
+      "pcb_trace_id": "source_net_20_mst1_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 13.101103524003275,
+        "y": -4.751065454904845
+      },
+      "pcb_port_ids": [
+        "pcb_port_373",
+        "pcb_port_403",
+        "pcb_port_144",
+        "pcb_port_590"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_7",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_MCU > .pin37 to net.STATUS_LED_GPIO is too close to .U_MCU > .pin27 to net.ENABLE_REQUEST (gap: 0.131mm)",
+      "pcb_trace_id": "source_net_15_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 15.883522636067028,
+        "y": -10.305470539636525
+      },
+      "pcb_port_ids": [
+        "pcb_port_153",
+        "pcb_port_506",
+        "pcb_port_143",
+        "pcb_port_610"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_8",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_MCU > .pin17 to net.PWM_FORWARD overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "center": {
+        "x": 6.100114188784846,
+        "y": -4.666698247477084
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_133",
+        "pcb_port_443"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_9",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_MCU > .pin17 to net.PWM_FORWARD overlaps with pcb_smtpad \"U_MCU.GND\" (accidental contact)",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "center": {
+        "x": 6.4500031,
+        "y": -2.857
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_28"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_133",
+        "pcb_port_443",
+        "pcb_port_173"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_10",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with pcb_smtpad \"U_DRV.VREF\" (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "center": {
+        "x": 3.4843104,
+        "y": 13.667
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_447"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_11",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with pcb_smtpad \"U_DRV.nFAULT\" (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "center": {
+        "x": 2.8458174,
+        "y": 13.674
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_446"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_12",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with pcb_smtpad \"U_DRV.nSLEEP\" (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "center": {
+        "x": 2.1531974,
+        "y": 13.674
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_445"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_13",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL is too close to .U_MCU > .pin18 to net.PWM_REVERSE (gap: 0.143mm)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 1.5834904997983474,
+        "y": 13.681623397073158
+      },
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_134",
+        "pcb_port_444"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_14",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with .U_DRV > .pin2 to net.PWM_REVERSE (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "center": {
+        "x": 1.3782198860810015,
+        "y": 13.992080182817892
+      },
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_444",
+        "pcb_port_464"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_15",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with pcb_smtpad \"U_DRV.PH\" (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "center": {
+        "x": 1.3347530380793078,
+        "y": 13.927270656166481
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_444"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_16",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin6 to net.IPROPI_LOCAL overlaps with pcb_smtpad \"U_DRV.EN\" (accidental contact)",
+      "pcb_trace_id": "source_net_46_mst2_0",
+      "center": {
+        "x": 0.8717113999999999,
+        "y": 13.674
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_105"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_448",
+        "pcb_port_472",
+        "pcb_port_443"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_17",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_MCU > .pin29 to net.DRV_FAULT_N overlaps with pcb_plated_hole \"J_PD_PROG.SDA\" (accidental contact)",
+      "pcb_trace_id": "source_net_44_mst2_0",
+      "center": {
+        "x": 18.544767060168432,
+        "y": -2.7719361779010367
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [
+        "pcb_component_89"
+      ],
+      "pcb_port_ids": [
+        "pcb_port_145",
+        "pcb_port_467",
+        "pcb_port_404"
+      ]
+    },
+    {
+      "type": "pcb_trace_error",
+      "pcb_trace_error_id": "pcb_trace_error_18",
+      "error_type": "pcb_trace_error",
+      "message": "PCB trace .U_DRV > .pin3 to net.DRV_SLEEP overlaps with pcb_via \"unnamed via\" (accidental contact)",
+      "pcb_trace_id": "source_net_43_mst1_0",
+      "center": {
+        "x": 9.317056568963531,
+        "y": 8.202577453893545
+      },
+      "source_trace_id": "",
+      "pcb_component_ids": [],
+      "pcb_port_ids": [
+        "pcb_port_445",
+        "pcb_port_596"
+      ]
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_0",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad R_DM.pin1 and trace .U_FLASH > .pin7 to net.QSPI_D3 are too close (clearance: 0.092mm, minimum: 0.15mm)",
+      "pcb_pad_id": "pcb_smtpad_30",
+      "pcb_trace_id": "source_net_79_mst0_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.09206141811855045,
+      "center": {
+        "x": 10.394789991290459,
+        "y": 4.08344061572613
+      }
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_1",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad C_PD_IN.pin2 and trace .U_PD > .pin7 to net.PD_SCL are too close (clearance: 0.056mm, minimum: 0.15mm)",
+      "pcb_pad_id": "pcb_smtpad_194",
+      "pcb_trace_id": "source_net_20_mst0_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.05600000000000058,
+      "center": {
+        "x": -14.677,
+        "y": -11.497
+      }
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_2",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad U_MCU.GPIO13 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.104mm, minimum: 0.15mm)",
+      "pcb_pad_id": "pcb_smtpad_82",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.10414820000000055,
+      "center": {
+        "x": 5.9519259,
+        "y": -5.097
+      }
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_3",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad C_DVDD50.pin1 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.132mm, minimum: 0.15mm)",
+      "pcb_pad_id": "pcb_smtpad_150",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.1320000000000002,
+      "center": {
+        "x": 6.6739999999999995,
+        "y": -0.9199999999999999
+      }
+    },
+    {
+      "type": "pcb_pad_trace_clearance_error",
+      "pcb_pad_trace_clearance_error_id": "pcb_pad_trace_clearance_error_4",
+      "error_type": "pcb_pad_trace_clearance_error",
+      "message": "Pad C_DVDD50.pin2 and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.078mm, minimum: 0.15mm)",
+      "pcb_pad_id": "pcb_smtpad_151",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.0781526193463618,
+      "center": {
+        "x": 6.287631123553652,
+        "y": -0.9476311235536516
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_0",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.014mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_21",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.013587678559106114,
+      "center": {
+        "x": 5.576569404316192,
+        "y": -3.186457290957898
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_1",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace U_MCU.pin22 to V_MCU_IO22.top are too close (clearance: 0.128mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_35",
+      "pcb_trace_id": "source_net_5_mst11_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.12824478959477317,
+      "center": {
+        "x": 5.62211807548379,
+        "y": -0.37788192451621017
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_2",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .R_ATTACH_LED > .pin2 to net.ATTACH_LED are too close (clearance: 0.14mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_75",
+      "pcb_trace_id": "source_net_57_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.13998845621440445,
+      "center": {
+        "x": -19.44471389583574,
+        "y": -20.799264091166286
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_3",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .R_PD_SAFE > .pin1 to net.PD_QUALIFIED are too close (clearance: 0.001mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_80",
+      "pcb_trace_id": "source_net_51_mst2_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.0010000000000000842,
+      "center": {
+        "x": -7.53392565186432,
+        "y": 7.624966270377176
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_4",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin30 to net.PD_QUALIFIED are too close (clearance: 0.127mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_102",
+      "pcb_trace_id": "source_net_51_mst0_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.12653177936444168,
+      "center": {
+        "x": 12.289534341829519,
+        "y": -4.033763996394585
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_5",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin30 to net.PD_QUALIFIED are too close (clearance: 0.119mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_105",
+      "pcb_trace_id": "source_net_51_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11872685855881357,
+      "center": {
+        "x": 19.303363429279408,
+        "y": -11.96437353036913
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_6",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_FLASH > .pin6 to net.QSPI_CLK are too close (clearance: 0.115mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_111",
+      "pcb_trace_id": "source_net_75_mst0_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11457745256705434,
+      "center": {
+        "x": 9.775227739599858,
+        "y": 7.993640716022887
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_7",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin39 to net.VOLTAGE_ADC are too close (clearance: 0.008mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_153",
+      "pcb_trace_id": "source_net_53_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.008178454889617465,
+      "center": {
+        "x": 19.108272714792083,
+        "y": 3.1364662540255845
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_8",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_ADC_ISOLATION > .pin14 to net.HOST_3V3 are too close (clearance: 0.104mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_197",
+      "pcb_trace_id": "source_net_5_mst19_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.10355958756273367,
+      "center": {
+        "x": 21.639203360289024,
+        "y": -10.785678311739947
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_9",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_DRV > .pin3 to net.DRV_SLEEP are too close (clearance: 0.059mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_209",
+      "pcb_trace_id": "source_net_43_mst0_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.05909508648109593,
+      "center": {
+        "x": -0.971452456759452,
+        "y": 14.550102999999998
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_10",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.074mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_212",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.07393045652311045,
+      "center": {
+        "x": 5.798131825451863,
+        "y": -3.6914627516791922
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_11",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_PD > .pin7 to net.PD_SCL are too close (clearance: 0.116mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_213",
+      "pcb_trace_id": "source_net_20_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11589819538579624,
+      "center": {
+        "x": 5.7241044565184716,
+        "y": -2.37852784725773
+      }
+    },
+    {
+      "type": "pcb_via_trace_clearance_error",
+      "pcb_via_trace_clearance_error_id": "pcb_via_trace_clearance_error_12",
+      "error_type": "pcb_via_trace_clearance_error",
+      "message": "Via unnamed via and trace .U_MCU > .pin17 to net.PWM_FORWARD are too close (clearance: 0.125mm, minimum: 0.15mm)",
+      "pcb_via_id": "pcb_via_216",
+      "pcb_trace_id": "source_net_47_mst1_0",
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.1252963140417334,
+      "center": {
+        "x": 3.2380756319549313,
+        "y": -1.2890756319549315
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_0",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_LDO.NC are too close (clearance: 0mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_104",
+        "pcb_smtpad_32"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0,
+      "center": {
+        "x": 16.693210006194512,
+        "y": -11.252478
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_1",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad R_DM.pin1 are too close (clearance: 0.103mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_110",
+        "pcb_smtpad_30"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.10296999999999912,
+      "center": {
+        "x": 10.426485,
+        "y": 4.414
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_2",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_FLASH.CS are too close (clearance: 0.086mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_112",
+        "pcb_smtpad_98"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.08612897041630635,
+      "center": {
+        "x": 6.636937414791847,
+        "y": 6.224074641184796
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_3",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_ATTACH.pin2 are too close (clearance: 0mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_136",
+        "pcb_smtpad_324"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0,
+      "center": {
+        "x": -18.174,
+        "y": -19.139
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_4",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad J_PD_PROG.SCL are too close (clearance: 0.065mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_140",
+        "pcb_plated_hole_12"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.06519065979775807,
+      "center": {
+        "x": 19.075172444619827,
+        "y": -5.694203511553059
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_5",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_CONTRACT.pin2 are too close (clearance: 0.005mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_146",
+        "pcb_smtpad_318"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.004740234299983825,
+      "center": {
+        "x": -18.50237711714999,
+        "y": -13.278956348172416
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_6",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad R_PD_SDA.pin2 are too close (clearance: 0.13mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_147",
+        "pcb_smtpad_206"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.13003289331319634,
+      "center": {
+        "x": -19.225855405516214,
+        "y": -19.540010819232286
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_7",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad C_DVDD50.pin2 are too close (clearance: 0.058mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_157",
+        "pcb_smtpad_151"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.058123850110900654,
+      "center": {
+        "x": 6.283391105268734,
+        "y": -0.26275321240823035
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_8",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_MCU.GND are too close (clearance: 0.103mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_157",
+        "pcb_smtpad_41"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.10273207339754775,
+      "center": {
+        "x": 6.508000000000001,
+        "y": -0.3985100633012261
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_9",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad C_DVDD50.pin1 are too close (clearance: 0.045mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_157",
+        "pcb_smtpad_150"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.045398556203588736,
+      "center": {
+        "x": 6.722172450037343,
+        "y": -0.2659488189581245
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_10",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad J_PD_PROG.GND are too close (clearance: 0.013mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_182",
+        "pcb_plated_hole_11"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.013050695912738774,
+      "center": {
+        "x": 18.29347465204363,
+        "y": -7.349830464219885
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_11",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_BUCK.BOOT are too close (clearance: 0.11mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_202",
+        "pcb_smtpad_213"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11010830000000027,
+      "center": {
+        "x": -7.59505415,
+        "y": 6.376
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_12",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad C_BUCK_VCC.pin2 are too close (clearance: 0mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_202",
+        "pcb_smtpad_227"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0,
+      "center": {
+        "x": -7.2250000000000005,
+        "y": 6.376
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_13",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad C_BOOT.pin1 are too close (clearance: 0.015mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_202",
+        "pcb_smtpad_228"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.01499999999999968,
+      "center": {
+        "x": -7.032500000000001,
+        "y": 6.376
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_14",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad C_IO10.pin1 are too close (clearance: 0.115mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_212",
+        "pcb_smtpad_130"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11500000000000021,
+      "center": {
+        "x": 5.777500000000001,
+        "y": -3.684
+      }
+    },
+    {
+      "type": "pcb_pad_pad_clearance_error",
+      "pcb_pad_pad_clearance_error_id": "pcb_pad_pad_clearance_error_15",
+      "error_type": "pcb_pad_pad_clearance_error",
+      "message": "Via unnamed via and pad U_MCU.GND are too close (clearance: 0.139mm, minimum: 0.15mm)",
+      "pcb_pad_ids": [
+        "pcb_via_212",
+        "pcb_smtpad_41"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.1388677753885238,
+      "center": {
+        "x": 6.384830344998287,
+        "y": -3.573819362746084
+      }
+    },
+    {
+      "type": "pcb_via_clearance_error",
+      "pcb_via_clearance_error_id": "pcb_via_clearance_error_0",
+      "pcb_error_id": "different_net_vias_close_pcb_via_105_pcb_via_196",
+      "message": "Vias unnamed via and unnamed via from different nets are too close together (gap: 0.113mm)",
+      "error_type": "pcb_via_clearance_error",
+      "pcb_via_ids": [
+        "pcb_via_105",
+        "pcb_via_196"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.11342310300426595,
+      "pcb_center": {
+        "x": 19.839556671496474,
+        "y": -12.170820162183531
+      }
+    },
+    {
+      "type": "pcb_via_clearance_error",
+      "pcb_via_clearance_error_id": "pcb_via_clearance_error_1",
+      "pcb_error_id": "different_net_vias_close_pcb_via_109_pcb_via_125",
+      "message": "Vias unnamed via and unnamed via from different nets are too close together (gap: 0.137mm)",
+      "error_type": "pcb_via_clearance_error",
+      "pcb_via_ids": [
+        "pcb_via_109",
+        "pcb_via_125"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.13692737040032144,
+      "pcb_center": {
+        "x": 10.473988753158476,
+        "y": 9.551878872603023
+      }
+    },
+    {
+      "type": "pcb_via_clearance_error",
+      "pcb_via_clearance_error_id": "pcb_via_clearance_error_2",
+      "pcb_error_id": "different_net_vias_close_pcb_via_111_pcb_via_176",
+      "message": "Vias unnamed via and unnamed via from different nets are too close together (gap: 0.083mm)",
+      "error_type": "pcb_via_clearance_error",
+      "pcb_via_ids": [
+        "pcb_via_111",
+        "pcb_via_176"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.08285764624594971,
+      "pcb_center": {
+        "x": 9.322978819814683,
+        "y": 8.382932244338248
+      }
+    },
+    {
+      "type": "pcb_via_clearance_error",
+      "pcb_via_clearance_error_id": "pcb_via_clearance_error_3",
+      "pcb_error_id": "different_net_vias_close_pcb_via_167_pcb_via_204",
+      "message": "Vias unnamed via and unnamed via from different nets are too close together (gap: 0.131mm)",
+      "error_type": "pcb_via_clearance_error",
+      "pcb_via_ids": [
+        "pcb_via_167",
+        "pcb_via_204"
+      ],
+      "minimum_clearance": 0.15,
+      "actual_clearance": 0.13139932621131267,
+      "pcb_center": {
+        "x": 12.240614172926065,
+        "y": -5.323625581709198
+      }
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "pcb_placement_error_0",
+      "error_type": "pcb_placement_error",
+      "message": "Via unnamed via violates copper-to-board-edge clearance (measured 0.200mm, required 0.300mm)"
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "pcb_placement_error_1",
+      "error_type": "pcb_placement_error",
+      "message": "Via hole at (-18.17mm, -19.14mm) overlaps SMD pad U_ATTACH.pin2 at (-17.00mm, -18.73mm)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "pcb_placement_error",
+      "pcb_placement_error_id": "pcb_placement_error_2",
+      "error_type": "pcb_placement_error",
+      "message": "Via hole at (-7.29mm, 6.38mm) overlaps SMD pad C_BUCK_VCC.pin2 at (-6.83mm, 6.00mm)",
+      "subcircuit_id": "subcircuit_source_group_0"
+    },
+    {
+      "type": "complete_routing",
+      "message": "179 traces / 226 vias; 201 disconnected ports, native CK iteration exhaustion, and 61 other DRC findings. Native autorouting result is invalid."
+    },
+    {
+      "type": "usb_clock_geometry",
+      "message": "Authored USB pair has 0.27 mm width / 0.15 mm gap; manufacturer model is 86.08 ohms on JLC04161H-7628. Autorouted vias break its L2 reference; the final exported-copper guard fails. Clock fixed routes retained."
+    },
+    {
+      "type": "power_bypass_layout",
+      "message": "Twelve explicit RP2040 bypass paths and the flash copper-gap guard pass. Buck/driver loops still need final review; power-good optocoupler must stop drawing from the buck internal VCC rail per TI. A low-input-current replacement is being verified."
+    },
+    {
+      "type": "assembly_components",
+      "message": "M2 head keepouts pass native placement. Header MPNs and 1.1 mm drills verified; 0402 bypass MPNs stocked. Crystal assembly sourcing and final assembly rotations/footprint warnings remain."
+    },
+    {
+      "type": "manufacturing_outputs",
+      "message": "Current genuine Gerbers/BOM/CPL are diagnostic only. Final short-free routed copper, drill/stackup and assembly DFM review are not released."
+    }
+  ]
+}

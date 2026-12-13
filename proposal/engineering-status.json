@@ -1,0 +1,5 @@
+{
+  "summary": "A1 is a fully routed 60 x 60 mm, four-layer PCB review candidate: 557 traces and 248 through vias. The native tsci build has zero error records; FreeRouting reports zero open connections and zero violations. The bare-PCB fabrication package is prepared with unchanged native Gerbers and separate plated/NPTH drills.",
+  "checks": "TypeScript, netlist, placement, source, pin specification, schematic placement, routing difficulty, shorts and PCB style pass. All 20 circuit tests pass (11,942 assertions), including USB ground reference, MCU bypass paths and exact routing import. All 14 high-current path audits pass. Firmware core/HAL sanitizer checks, 16 Python host tests and 3 NVM tests pass.",
+  "blockers": "PCBA still requires supplier rotation/paste/thermal-pad DFM, including Y1 manual or consigned assembly. Public USB identity, live PD NVM/readback, USB/PD/STOP/watchdog/stall/regen/thermal and dosing tests require an assembled prototype. Firmware actuation and public USB enumeration remain disabled. Supplier CAM/stackup/impedance acceptance is required before a future order; no order is authorized."
+}

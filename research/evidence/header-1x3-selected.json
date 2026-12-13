@@ -1,0 +1,115 @@
+{
+  "query": "1x3 2.54 pin header",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2937625,
+      "mfr": "PZ254V-11-03P",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 724680,
+      "price": 0.02
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 49257,
+      "mfr": "2.54-1*3P针",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x3P 2.54mm 2.5mm 3A 3P 3mm 6mm Black Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 364274,
+      "price": 0.0284
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 27985188,
+      "mfr": "HC-PZ254-11.5L-1x3PZ",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 46164,
+      "price": 0.0169
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 124376,
+      "mfr": "B-2100S03P-A110",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x3P 2.54mm 2.54mm 3A 3P 3mm 6mm Black Brass Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 43503,
+      "price": 0.0343
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 32713262,
+      "mfr": "HX PZ2.54-1x3P WZ",
+      "package": "弯插,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 25650,
+      "price": 0.0286
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54876668,
+      "mfr": "PZ2.54-1x3PZZ-L11.5",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x3P 2.54mm 2.54mm 2.5mm 250V 3A 3P 3mm 6mm Black Brass Gold Pin Header Through Hole 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 11836,
+      "price": 0.0246
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 180248,
+      "mfr": "77311-102-03LF",
+      "package": "插件,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-65℃~+125℃ 1 1x3P 2.54mm 2.54mm 3.42mm 3A 3P 5.84mm Black Phosphor bronze Pin Header Through Hole Tin 插件,P=2.54mm Pin Headers ROHS",
+      "stock": 10072,
+      "price": 0.2166
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2935928,
+      "mfr": "DZ254W-11-03-65",
+      "package": "弯插,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 1x3P 2.54mm 2.54mm 3A 3P 6mm Black Brass Gold Pin Header Right Angle 弯插,P=2.54mm Pin Headers ROHS",
+      "stock": 6027,
+      "price": 0.0259
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54907653,
+      "mfr": "PZ2.54-1x3PWZ-L13.8-P",
+      "package": "弯插,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x3P 2.54mm 2.54mm 2.5mm 250V 3A 3P 3mm 6mm Black Brass Gold Pin Header Right Angle 弯插,P=2.54mm Pin Headers ROHS",
+      "stock": 4480,
+      "price": 0.0269
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 54907646,
+      "mfr": "PZ2.54-1x3PWZ-L13.8-A",
+      "package": "弯插,P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1x3P 2.54mm 2.54mm 2.5mm 250V 3A 3P 3mm 6mm Black Brass Gold Pin Header Right Angle 弯插,P=2.54mm Pin Headers ROHS",
+      "stock": 3570,
+      "price": 0.0269
+    }
+  ]
+}

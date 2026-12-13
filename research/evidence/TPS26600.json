@@ -1,0 +1,38 @@
+{
+  "query": "TPS26600",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 2155767,
+      "mfr": "TPS26600RHFR",
+      "package": "VQFN-24(5x4)",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃@(Tj) 1 150mΩ 1mm 4.2V~60V 4mm 5mm Integrated FET Surface Mount VQFN-24(5x4) Surge Protection Devices (SPDs) ROHS",
+      "stock": 4393,
+      "price": 3.2127
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 544399,
+      "mfr": "TPS26600PWPR",
+      "package": "HTSSOP-16-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 3157,
+      "price": 1.549
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 202261,
+      "mfr": "TPS26600PWPT",
+      "package": "HTSSOP-16-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "HTSSOP-16-EP Surge Protection Devices (SPDs) ROHS",
+      "stock": 208,
+      "price": 1.8375
+    }
+  ]
+}

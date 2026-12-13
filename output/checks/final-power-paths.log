@@ -1,0 +1,26 @@
+20:38:30: Debug: Adding duplicate image handler for 'PNG file'
+20:38:30: Debug: Adding duplicate image handler for 'JPEG file'
+20:38:30: Debug: Adding duplicate image handler for 'TIFF file'
+20:38:30: Debug: Adding duplicate image handler for 'GIF file'
+20:38:30: Debug: Adding duplicate image handler for 'PNM file'
+20:38:30: Debug: Adding duplicate image handler for 'PCX file'
+20:38:30: Debug: Adding duplicate image handler for 'IFF file'
+20:38:30: Debug: Adding duplicate image handler for 'Windows icon file'
+20:38:30: Debug: Adding duplicate image handler for 'Windows cursor file'
+20:38:30: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+20:38:30: Debug: Adding duplicate image handler for 'TGA file'
+20:38:30: Debug: Adding duplicate image handler for 'XPM file'
+PASS ('J_PD', 7) -> ('F_INPUT', 1)
+PASS ('J_PD', 18) -> ('F_INPUT', 1)
+PASS ('F_INPUT', 2) -> ('U_EFUSE', 1)
+PASS ('F_INPUT', 2) -> ('U_EFUSE', 2)
+PASS ('U_EFUSE', 15) -> ('U_BUCK', 2)
+PASS ('U_EFUSE', 16) -> ('U_BUCK', 2)
+PASS ('L1', 2) -> ('C_BUCK_OUT1', 1)
+PASS ('L1', 2) -> ('C_BUCK_OUT2', 1)
+PASS ('L1', 2) -> ('C_DRV_BULK', 1)
+PASS ('L1', 2) -> ('U_DRV', 11)
+PASS ('L1', 2) -> ('D_REGEN', 1)
+PASS ('F_INPUT', 2) -> ('D_INPUT', 1)
+PASS ('U_DRV', 8) -> ('J_MOTOR', 1)
+PASS ('U_DRV', 10) -> ('J_MOTOR', 2)

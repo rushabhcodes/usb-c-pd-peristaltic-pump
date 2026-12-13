@@ -4,7 +4,7 @@
 #include <string.h>
 static bool enabled; static unsigned duty;
 static void output(void *unused, bool e, unsigned d) { (void)unused; enabled=e; duty=d; }
-static pump_inputs good={true,true,true,true,true,true};
+static pump_inputs good={true,true,true,true,true,true,true};
 static char reply[768];
 static void cmd(pump *p,const char *s,uint32_t t) { pump_handle(p,s,t,good,reply,sizeof reply); }
 static void arm(pump *p,uint32_t t) {
@@ -13,6 +13,9 @@ static void arm(pump *p,uint32_t t) {
 }
 static const char *run="{\"v\":1,\"id\":\"3\",\"cmd\":\"run\",\"direction\":\"forward\",\"duty_pct\":60,\"duration_ms\":500}";
 int main(void) {
+ pump gate;pump_init(&gate,output,NULL,"gate-test");arm(&gate,0);cmd(&gate,run,0);
+ pump_inputs gate_failed=good;gate_failed.gate_ack=false;
+ pump_tick(&gate,2,gate_failed);assert(gate.state==FAULT && !enabled && !strcmp(gate.reason,"hardware_gate"));
  pump p; pump_init(&p,output,NULL,"test"); assert(!enabled && p.state==DISARMED);
  cmd(&p,run,0); assert(p.state==DISARMED && strstr(reply,"not_armed"));
  arm(&p,0); cmd(&p,run,0); assert(enabled && duty==0);

@@ -1,0 +1,115 @@
+{
+  "query": "1206 1k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 4410,
+      "mfr": "1206W4F1001T5E",
+      "package": "1206",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 1kΩ 200V 250mW Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS",
+      "stock": 1773443,
+      "price": 0.0085
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 114929,
+      "mfr": "RC1206FR-071K5L",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 1.5kΩ 200V 250mW Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS",
+      "stock": 220407,
+      "price": 0.0102
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 9192,
+      "mfr": "1206B472K102NT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1kV 4.7nF X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 188702,
+      "price": 0.02
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1469,
+      "mfr": "1206W4J0102T5E",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 1kΩ 200V 250mW Thick Film Resistor ±100ppm/℃ ±5% 1206 Chip Resistor - Surface Mount ROHS",
+      "stock": 115655,
+      "price": 0.0047
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 107191,
+      "mfr": "CC1206KKX7RCBB102",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1kV 1nF X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 103864,
+      "price": 0.021
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 113327,
+      "mfr": "CBW321609U102T",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 1 1kΩ@100MHz 250mΩ 2A ±25% 1206 Ferrite Beads ROHS",
+      "stock": 99494,
+      "price": 0.0391
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 282792,
+      "mfr": "TCC1206COG331J102DT",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1kV 330pF C0G ±5% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 87548,
+      "price": 0.0264
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 1021604,
+      "mfr": "FV31X223K102EEG",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1kV 22nF X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 83987,
+      "price": 0.0768
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2935555,
+      "mfr": "RL1206A391K",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "100A 250V 320V 351V~429V 500mJ 650V 1206 Varistors ROHS",
+      "stock": 47178,
+      "price": 0.1366
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 139169,
+      "mfr": "CBM321609U102T",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 1kΩ@100MHz ±25% 1206 Ferrite Beads ROHS",
+      "stock": 21272,
+      "price": 0.0474
+    }
+  ]
+}

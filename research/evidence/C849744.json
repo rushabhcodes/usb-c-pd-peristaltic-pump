@@ -1,0 +1,18 @@
+{
+  "query": "C849744",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 849744,
+      "mfr": "RT0603BRE07402KL",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 402kΩ 75V Thin Film Resistor ±0.1% ±50ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": false,
+      "is_preferred": false,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.0309,
+      "stock_checked_at": "2026-12-11T13:39:31.000Z"
+    }
+  ]
+}

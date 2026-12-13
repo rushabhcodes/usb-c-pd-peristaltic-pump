@@ -1,0 +1,17 @@
+{
+  "query": "C57112",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 57112,
+      "mfr": "0603B103K500NT",
+      "package": "0603",
+      "description": "10nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": null,
+      "price": 0.0102,
+      "stock_checked_at": "2026-11-04T01:31:29.000Z"
+    }
+  ]
+}

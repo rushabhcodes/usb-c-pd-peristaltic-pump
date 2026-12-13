@@ -1,0 +1,6 @@
+Errors: 0
+Warnings: 4
+- source_property_ignored_warning: Datasheet information for chip "D_REGEN" could not be fetched: Datasheet lookup failed (500) for smbj13a. Pin attributes may not be populated.
+- source_property_ignored_warning: Datasheet information for chip "U_CONTRACT" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
+- source_property_ignored_warning: Datasheet information for chip "U_ATTACH" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.
+- source_property_ignored_warning: Datasheet information for chip "U_POWER_GOOD" could not be fetched: Datasheet lookup failed (500) for ltv-817s-ta1-c. Pin attributes may not be populated.

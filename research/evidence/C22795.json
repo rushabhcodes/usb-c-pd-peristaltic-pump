@@ -1,0 +1,18 @@
+{
+  "query": "C22795",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 22795,
+      "mfr": "0603WAF1303T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 130kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": false,
+      "is_preferred": true,
+      "is_standard_only": false,
+      "stock": null,
+      "price": 0.0016,
+      "stock_checked_at": "2026-12-11T19:38:44.000Z"
+    }
+  ]
+}

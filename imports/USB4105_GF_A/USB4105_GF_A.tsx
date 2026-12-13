@@ -1,14 +1,15 @@
 import type { ConnectorProps } from "@tscircuit/props"
 
+// The GCT drawing has twelve solder lands: each 0.60 mm power/ground
+// land serves two mating contacts. Keep one physical pad/port per land.
+// Rounded ends retain the recommended envelope and clear the 0.65 mm pegs.
 const pinLabels = {
   pin1: ["EH1"],
   pin2: ["EH2"],
   pin3: ["EH3"],
   pin4: ["EH4"],
-  pin5: ["GND1","A12"],
-  pin6: ["GND2","B1"],
-  pin7: ["VBUS1","A9"],
-  pin8: ["VBUS2","B4"],
+  pin5: ["GND1","GND2","A12","B1"],
+  pin7: ["VBUS1","VBUS2","A9","B4"],
   pin9: ["CC2","B5"],
   pin10: ["SBU1","A8"],
   pin11: ["DP2","B6"],
@@ -17,10 +18,8 @@ const pinLabels = {
   pin14: ["DN2","B7"],
   pin15: ["CC1","A5"],
   pin16: ["SBU2","B8"],
-  pin17: ["VBUS3","B9"],
-  pin18: ["VBUS4","A4"],
-  pin19: ["GND3","B12"],
-  pin20: ["GND4","A1"]
+  pin18: ["VBUS3","VBUS4","B9","A4"],
+  pin19: ["GND3","GND4","B12","A1"]
 } as const
 
 const pinAttributes = {
@@ -48,10 +47,8 @@ export const USB4105_GF_A = (props: ConnectorProps) => {
 <platedhole  portHints={["pin2"]} pcbX="4.320032mm" pcbY="1.5444534mm" holeWidth="0.700024mm" holeHeight="1.6999966mm" outerWidth="1.0999978mm" outerHeight="2.0999958mm" shape="pill" />
 <platedhole  portHints={["pin3"]} pcbX="4.320032mm" pcbY="-2.6356246mm" holeWidth="0.700024mm" holeHeight="1.3999972mm" outerWidth="1.0999978mm" outerHeight="1.7999964mm" shape="pill" />
 <platedhole  portHints={["pin4"]} pcbX="-4.320032mm" pcbY="-2.6356246mm" holeWidth="0.700024mm" holeHeight="1.3999972mm" outerWidth="1.0999978mm" outerHeight="1.7999964mm" shape="pill" />
-<smtpad portHints={["pin5"]} pcbX="3.350006mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin6"]} pcbX="3.050032mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin7"]} pcbX="2.549906mm" pcbY="2.1098574mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin8"]} pcbX="2.249932mm" pcbY="2.1098574mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
+<smtpad portHints={["pin5"]} pcbX="3.2mm" pcbY="2.1096034mm" width="0.6mm" height="1.1500104mm" radius="0.3mm" shape="pill" />
+<smtpad portHints={["pin7"]} pcbX="2.4mm" pcbY="2.1096034mm" width="0.6mm" height="1.1500104mm" radius="0.3mm" shape="pill" />
 <smtpad portHints={["pin9"]} pcbX="1.75006mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
 <smtpad portHints={["pin10"]} pcbX="1.24968mm" pcbY="2.1106194mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
 <smtpad portHints={["pin11"]} pcbX="0.750062mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
@@ -60,10 +57,8 @@ export const USB4105_GF_A = (props: ConnectorProps) => {
 <smtpad portHints={["pin14"]} pcbX="-0.750062mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
 <smtpad portHints={["pin15"]} pcbX="-1.249934mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
 <smtpad portHints={["pin16"]} pcbX="-1.75006mm" pcbY="2.1106194mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin17"]} pcbX="-2.249932mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin18"]} pcbX="-2.549906mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin19"]} pcbX="-3.050032mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
-<smtpad portHints={["pin20"]} pcbX="-3.350006mm" pcbY="2.1096034mm" width="0.2999994mm" height="1.1500104mm" shape="rect" />
+<smtpad portHints={["pin18"]} pcbX="-2.4mm" pcbY="2.1096034mm" width="0.6mm" height="1.1500104mm" radius="0.3mm" shape="pill" />
+<smtpad portHints={["pin19"]} pcbX="-3.2mm" pcbY="2.1096034mm" width="0.6mm" height="1.1500104mm" radius="0.3mm" shape="pill" />
 <silkscreenpath route={[{"x":4.4699935999999525,"y":-1.5190659999998388},{"x":4.4699935999999525,"y":0.2778824000001805}]} />
 <silkscreenpath route={[{"x":-4.469993600000066,"y":-3.7522085999999035},{"x":-4.469993600000066,"y":-5.254948799999966},{"x":4.4699935999999525,"y":-5.254948799999966},{"x":4.4699935999999525,"y":-3.7522085999999035}]} />
 <silkscreenpath route={[{"x":-4.469993600000066,"y":0.2778824000001805},{"x":-4.469993600000066,"y":-1.5190659999998388}]} />

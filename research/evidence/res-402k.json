@@ -1,0 +1,27 @@
+{
+  "query": "0603 402k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 422929,
+      "mfr": "0603WAF402KT5E",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 4.02Ω 75V Thick Film Resistor ±1% ±200ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 9479,
+      "price": 0.0037
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 849744,
+      "mfr": "RT0603BRE07402KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 402kΩ 75V Thin Film Resistor ±0.1% ±50ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 352,
+      "price": 0.0309
+    }
+  ]
+}

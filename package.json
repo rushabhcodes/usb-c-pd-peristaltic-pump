@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "dev": "tsci dev",
-    "build": "tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 180s",
+    "build": "tsci build index.circuit.tsx --pcb-png --schematic-png --autorouter-timeout 600s",
     "snapshot": "tsci snapshot output/pump-controller.circuit.json",
     "snapshot:update": "tsci snapshot --update output/pump-controller.circuit.json",
     "start": "tsci dev",

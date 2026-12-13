@@ -1,0 +1,17 @@
+{
+  "query": "C8678",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 8678,
+      "mfr": "SS34",
+      "package": "SMA(DO-214AC)",
+      "description": "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": 1535424,
+      "price": 0.0351,
+      "stock_checked_at": "2026-12-11T15:47:34.000Z"
+    }
+  ]
+}

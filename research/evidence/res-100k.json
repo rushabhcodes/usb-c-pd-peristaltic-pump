@@ -1,0 +1,115 @@
+{
+  "query": "0603 100k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 177608,
+      "mfr": "RCT03100KFLF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 758641,
+      "price": 0.0015
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 5139538,
+      "mfr": "ABD03K1003FT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 731341,
+      "price": 0.0032
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 189597,
+      "mfr": "ERJ3EKF1003V",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 291284,
+      "price": 0.0077
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 144628,
+      "mfr": "AC0603JR-07100KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±5% 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 212917,
+      "price": 0.0043
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 328419,
+      "mfr": "PTFR0603B100KP9",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 100V 100kΩ 100mW Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 176370,
+      "price": 0.0399
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 217682,
+      "mfr": "ARG03FTC1003",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW 75V Thin Film Resistor ±1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 147684,
+      "price": 0.0091
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 6808014,
+      "mfr": "AHW1608FE100KTF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 14 2.4Ω 280mA 36MHz Wire-wound chip inductor ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 93815,
+      "price": 0.0474
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 394537,
+      "mfr": "PTFR0603B100KN9",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 100V 100kΩ 100mW Thin Film Resistor ±0.1% ±10ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 79517,
+      "price": 0.1739
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 217279,
+      "mfr": "CR-03JL7--100K",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±100ppm/℃ ±5% 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 42295,
+      "price": 0.0007
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 127280,
+      "mfr": "FCI1608F-100K",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10uH 15mA 17MHz 2.55Ω 30@2MHz ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 38637,
+      "price": 0.0174
+    }
+  ]
+}

@@ -1,2 +1,15 @@
-[1/2] Building C object CMakeFiles/pump_controller.dir/src/main.c.o
-[2/2] Linking CXX executable pump_controller.elf
+[0/1] Re-running CMake...
+PICO_SDK_PATH is /workspace/tools/pico-sdk
+Target board (PICO_BOARD) is 'pico'.
+Using board configuration from /workspace/tools/pico-sdk/src/boards/include/boards/pico.h
+Pico Platform (PICO_PLATFORM) is 'rp2040'.
+Build type is Release
+TinyUSB available at /workspace/tools/pico-sdk/lib/tinyusb/hw/bsp/rp2040; enabling build support for USB.
+Using picotool from /workspace/usb-c-pd-peristaltic-pump/firmware/build-private/_deps/picotool/picotool
+-- Configuring done (0.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/usb-c-pd-peristaltic-pump/firmware/build-private
+[1/5] Building C object CMakeFiles/pump_controller.dir/src/drive.c.o
+[2/5] Building C object CMakeFiles/pump_controller.dir/src/main.c.o
+[3/5] Building C object CMakeFiles/pump_controller.dir/src/pump.c.o
+[4/5] Linking CXX executable pump_controller.elf
