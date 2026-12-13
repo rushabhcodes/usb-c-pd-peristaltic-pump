@@ -1,0 +1,115 @@
+{
+  "query": "0603 1.05k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 5199872,
+      "mfr": "CL10B105KB8NQNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 2518586,
+      "price": 0.0295
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 59782,
+      "mfr": "CL10B105KO8NNNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "16V 1uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 1093721,
+      "price": 0.0178
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 380328,
+      "mfr": "TCC0603X7R105K250CT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 25V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 407261,
+      "price": 0.0098
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 95843,
+      "mfr": "CL10B105KP8NNNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "10V 1uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 341288,
+      "price": 0.0168
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 126631,
+      "mfr": "GRT188R61H105KE13D",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 148786,
+      "price": 0.0486
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7467138,
+      "mfr": "FCC0603B105K500CT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 68066,
+      "price": 0.0296
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 141872,
+      "mfr": "0603X105K500CT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 60023,
+      "price": 0.0109
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 105524,
+      "mfr": "CL10B105KQ8NNNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1uF 6.3V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 53963,
+      "price": 0.0207
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 108463,
+      "mfr": "0603B105K160CT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "16V 1uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 50393,
+      "price": 0.0157
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 346194,
+      "mfr": "CL10B105KO8VPNC",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "16V 1uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "stock": 31870,
+      "price": 0.0351
+    }
+  ]
+}

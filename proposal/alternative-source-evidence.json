@@ -1,0 +1,116 @@
+[
+  {
+    "url": "https://adafruit.com/product/4864",
+    "title": "Raspberry Pi Pico RP2040 : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "Raspberry Pi Pico RP2040",
+        "sku": 4864,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "price": 4,
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/4864"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  },
+  {
+    "url": "https://adafruit.com/product/2448",
+    "title": "Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board",
+        "sku": 2448,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "price": "6.9500",
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/2448"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  },
+  {
+    "url": "https://adafruit.com/product/4884",
+    "title": "Adafruit Feather RP2040 : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "Adafruit Feather RP2040",
+        "sku": 4884,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "price": "11.9500",
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/4884"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  },
+  {
+    "url": "https://adafruit.com/product/2927",
+    "title": "DC Motor + Stepper FeatherWing Add-on For All Feather Boards : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "DC Motor + Stepper FeatherWing Add-on For All Feather Boards",
+        "sku": 2927,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "price": "19.9500",
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/2927"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  },
+  {
+    "url": "https://adafruit.com/product/1438",
+    "title": "Adafruit Motor/Stepper/Servo Shield for Arduino v3 Kit : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "Adafruit Motor/Stepper/Servo Shield for Arduino v3 Kit",
+        "sku": 1438,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/InStock",
+          "price": "19.9500",
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/1438"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  },
+  {
+    "url": "https://adafruit.com/product/5786",
+    "title": "Adafruit Metro RP2040 : Adafruit Industries, Unique &amp; fun DIY electronics and kits",
+    "product": [
+      {
+        "name": "Adafruit Metro RP2040",
+        "sku": 5786,
+        "offers": {
+          "@type": "Offer",
+          "availability": "http://schema.org/OutOfStock",
+          "price": "14.9500",
+          "priceCurrency": "USD",
+          "itemCondition": "http://schema.org/NewCondition",
+          "url": "https://adafruit.com/product/5786"
+        }
+      }
+    ],
+    "checked_date": "2026-12-12"
+  }
+]

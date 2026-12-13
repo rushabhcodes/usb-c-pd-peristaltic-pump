@@ -1,0 +1,21 @@
+Errors: 0
+Warnings: 19
+- source_component_pins_underspecified_warning: All pins on F_INPUT are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on D_INPUT are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U_CONTRACT are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U_ATTACH are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U_POWER_GOOD are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on D_REGEN are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: F_INPUT has no pin with requires_power=true
+- source_no_power_pin_defined_warning: D_INPUT has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U_CONTRACT has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U_ATTACH has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U_EFUSE has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U_POWER_GOOD has no pin with requires_power=true
+- source_no_power_pin_defined_warning: D_REGEN has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: F_INPUT has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: D_INPUT has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U_CONTRACT has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U_ATTACH has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U_POWER_GOOD has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: D_REGEN has no pin with requires_ground=true

@@ -1,0 +1,73 @@
+{
+  "checked_utc": "2026-12-12T16:06:27.339446+00:00",
+  "native_sanitizer_tests": {
+    "command": "./firmware/tests/run.sh",
+    "result": "passed; parser/interlocks/timing/replay/fuzz plus actual drive HAL stable enable edge and explicit rearm",
+    "log": "output/native-tests.log",
+    "executables": [
+      "test_pump",
+      "test_drive"
+    ]
+  },
+  "host_tests": {
+    "command": ".venv/bin/python -m unittest discover -s host/tests -v",
+    "passed": 16,
+    "log": "output/host-tests.log"
+  },
+  "mass_demo": {
+    "simulation": true,
+    "target_g": 50,
+    "measured_g": 50,
+    "total_run_ms": 5000
+  },
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "tinyusb_commit": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47",
+  "compiler": "xPack ARM GCC 15.2.1-1.1",
+  "default_uf2": {
+    "path": "output/firmware/pump-a1-no-usb.uf2",
+    "bytes": 40960,
+    "sha256": "729a99aaa445f9f686aeae442d960c66b5899c67ab109dd5b76014f1f50c2e89",
+    "usb_identity": "none; USB disconnected",
+    "actuation": "disabled by default; A1 hardware qualification flags are false"
+  },
+  "source_sha256": {
+    "firmware/CMakeLists.txt": "8f9c0f56671b1f04b0ce48431939aae3ba18441ff097d78267fcb6749ded9b0c",
+    "firmware/src/board.h": "ebaaccf995b9a025f22a9aa1f66c0f095ad39be54874a7baf491d54d6f30e4d2",
+    "firmware/src/drive.c": "d3e06ca5f14a21b5ce33152a19156147523cd23f894fe6d6540ad3a9be7b7ad0",
+    "firmware/src/drive.h": "893a3e67091ca4fd9e541ca6fbe4b3a15e830f521c9c5765c10fedf2a4edd3da",
+    "firmware/src/main.c": "7ef501f1434a89d023a6e5591be2e216fb2f4b8f0047b52d0de47f43f7d62ac5",
+    "firmware/src/pump.c": "20b9aff9c291cf489bb021b459141928b36b836e9c1f8c1213da419bde6627d1",
+    "firmware/src/pump.h": "5e5b517445cf40cb18b5f1146be3157af3b729b54875369a559bd10e23ee2bf9",
+    "firmware/src/tusb_config.h": "93a748c0a97899bbbed95489e82fe349877c33f1aa6de6a73a9b5f1746a075c5",
+    "firmware/src/usb_descriptors.c": "cd8f8a90298109ff338578dbfd21aeb1347f42e9655946e56a23d579f54e67b9",
+    "firmware/tests/sim_server.c": "a879980084c9de417ee51332da2da57bb287b79d131eb59f34dd2bc2b5808f71",
+    "firmware/tests/test_drive.c": "53084dc970cc58b61864ffe6971e05554066cd4c81f87045ab9670a06779f18c",
+    "firmware/tests/test_pump.c": "0a03d84655ba34124ba6da8afcb924d91926f4ebcfb86715de20892628b11417",
+    "host/pumpctl/__init__.py": "22c96c18444d098d82e51b313e346d3411b449acfdc5a8f86804fb8dbbd15ca2",
+    "host/pumpctl/calibration.py": "85f4a78c3ea53b4c7819a4eaec001246984bcd08bbb63960444f8df05175530a",
+    "host/pumpctl/cli.py": "4906addab52cde62ba3119836c7e9fdfdefcf3bd2c649188f40b8e2c94546c84",
+    "host/pumpctl/client.py": "2559a6a05c072faec9f94e2196ff1e16fa7269bc155d548dd8df1c34f069230d",
+    "host/pumpctl/companion.py": "ef555af9785d2fb2cf5caef4d7e6d25d8c0d0bbe08ae6f965c4d54afbe3dfd6b",
+    "host/pumpctl/mass.py": "65bfeab141979573d1f7deaf79767446cc8a49274fb1cdd15305a54aa2afd312",
+    "scripts/pd_nvm.py": "77961051a716125534d14058fd271d01f32680b7077babd37a5b7bf4f58ca8d5",
+    "scripts/test_pd_nvm.py": "2664ce8cec7d5d39f0a207fc676310deb80348393afde179c588b1c690c83a2d"
+  },
+  "hardware_validation": "not performed",
+  "companion_protocol_commit": "cfc676dcc947cdb352d09067daaf5fc1d4779da3",
+  "builds": {
+    "default": {
+      "exit_status": 0,
+      "log": "output/firmware-build-default.log"
+    },
+    "private_test": {
+      "exit_status": 0,
+      "log": "output/firmware-build-private.log",
+      "binary": "not redistributed"
+    }
+  },
+  "pd_nvm_offline_tests": {
+    "passed": 3,
+    "log": "output/pd-nvm-tests.log",
+    "hardware_access": false
+  }
+}

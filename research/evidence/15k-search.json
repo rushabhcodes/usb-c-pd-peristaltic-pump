@@ -1,0 +1,115 @@
+{
+  "query": "0603 15k 1%",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 177614,
+      "mfr": "RCT0315KFLF",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 15kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 105257,
+      "price": 0.0014
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 136588,
+      "mfr": "RS-03K1502FT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 15kΩ 50V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 81400,
+      "price": 0.0044
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22783,
+      "mfr": "0603WAF1153T5E",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 115kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 73348,
+      "price": 0.0022
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 163863,
+      "mfr": "WR06X1502FTL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 15kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 45017,
+      "price": 0.0053
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 519086,
+      "mfr": "SP3485EIM/TR",
+      "package": "SOP-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 1 12Mbps 256 3V~3.6V 520uA Half-Duplex Transceiver SOP-8 RS-485 / RS-422 ICs ROHS",
+      "stock": 9344,
+      "price": 0.269
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 25728,
+      "mfr": "4D03WGJ0153T5E",
+      "package": "0603x4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1/16W 15kΩ 4 8 ±200ppm/℃ ±5% 0603x4 Resistor Networks, Arrays ROHS",
+      "stock": 6155,
+      "price": 0.0076
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2885846,
+      "mfr": "MLI1608F-R15KT",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "150nH 15@25MHz 180MHz 50mA 600mΩ ±10% 0603 Inductors (SMD) ROHS",
+      "stock": 5373,
+      "price": 0.016
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 144086,
+      "mfr": "AF0603FR-0715KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 15kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 5343,
+      "price": 0.0084
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 137685,
+      "mfr": "RC0603FR-07715KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 715kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 5220,
+      "price": 0.0051
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 6457826,
+      "mfr": "AC0603FR-7W15KL",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 4605,
+      "price": 0.0029
+    }
+  ]
+}

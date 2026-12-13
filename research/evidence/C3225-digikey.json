@@ -1,0 +1,43 @@
+{
+  "query": "C3225X7R1H106",
+  "results": [
+    {
+      "digikey_product_number": "445-C3225X7R1H106K250ACCT-ND",
+      "supplier_part_number": "445-C3225X7R1H106K250ACCT-ND",
+      "mfr": "C3225X7R1H106K250AC",
+      "manufacturer": "TDK",
+      "package": "1210 (3225 Metric)",
+      "description": "COMMERCIAL GRADE GENERAL PURPOSE",
+      "detailed_description": "10 µF ±10% 50V Ceramic Capacitor X7R 1210 (3225 Metric)",
+      "stock": 449,
+      "price": 1.02,
+      "category": "Capacitors",
+      "subcategory": "Capacitors",
+      "product_url": "https://www.digikey.com/en/products/detail/tdk/C3225X7R1H106K250AC/10413509",
+      "datasheet_url": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf",
+      "photo_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4848/445_1210-%283225-Metric%29-2%2C80mm-C-Series.jpg",
+      "normally_stocking": true,
+      "discontinued": false,
+      "marketplace": false,
+      "parameters": {
+        "Capacitance": "10 µF",
+        "Tolerance": "±10%",
+        "Voltage - Rated": "50V",
+        "Temperature Coefficient": "X7R",
+        "Operating Temperature": "-55°C ~ 125°C",
+        "Features": "-",
+        "Ratings": "-",
+        "Applications": "General Purpose",
+        "Failure Rate": "-",
+        "Mounting Type": "Surface Mount, MLCC",
+        "Package / Case": "1210 (3225 Metric)",
+        "Size / Dimension": "0.126\" L x 0.098\" W (3.20mm x 2.50mm)",
+        "Height - Seated (Max)": "-",
+        "Thickness (Max)": "0.110\" (2.80mm)",
+        "Lead Spacing": "-",
+        "Lead Style": "-"
+      },
+      "source": "digikey"
+    }
+  ]
+}

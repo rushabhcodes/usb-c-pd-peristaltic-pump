@@ -1,0 +1,16 @@
+{
+  "query": "25SVPF100M",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 136279,
+      "mfr": "25SVPF100M",
+      "package": "SMD,D8xL6.9mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+105℃ 100uF 24mΩ@100kHz 25V 3.2A@100kHz 5000hrs@105℃ 6.9mm 8mm Polymer ±20% SMD,D8xL6.9mm Polymer Aluminum Capacitors ROHS",
+      "stock": 791,
+      "price": 0.8021
+    }
+  ]
+}

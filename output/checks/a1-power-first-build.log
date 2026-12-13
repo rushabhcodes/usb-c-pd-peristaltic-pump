@@ -1,0 +1,93 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+Wrote debug artifact: dist/autorouter-debug/placement-unrouted.png
+Autorouting <board#1616 /> phase 1/3 "POWER" start: connections=9, obstacles=487, previous_traces=5, router=tscircuit, version=beta_pipeline9, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=1f301641/f1eac164
+  connections: net.PD_RAW, net.PD_PROTECTED, net.MOTOR_12V, net.HOST_5V, net.HOST_3V3, net.CORE_1V1, net.MOTOR_A, net.MOTOR_B, net.PD_CONNECTOR
+  phase 1/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=topologyPlanningSolver steps=1 progress=18% iterations_per_second=303 elapsed=27.9s
+  phase 1/3 "POWER" progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=edgeSolver steps=6 progress=32% iterations_per_second=256246 elapsed=38.2s
+  phase 1/3 "POWER" error after 42.3s: No path for 4 (net.HOST_3V3_mst4) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+Async effect error in PcbTraceRender "autorouting":
+AutorouterError: No path for 4 (source_net_5_mst4) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+    at runThreadedSolver (/workspace/usb-c-pd-peristaltic-pump/node_modules/@tscircuit/core/dist/index.js:171924:20)
+Wrote debug artifact: dist/autorouter-debug/board.meta.json
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "RP2040, QSPI and clock" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+The "F" prefix is being used with a <chip />, try using it with a <fuse />
+Port SBU1 on J_DATA is missing a trace
+Port SBU2 on J_DATA is missing a trace
+Port SBU1 on J_PD is missing a trace
+Port DP2 on J_PD is missing a trace
+Port DN1 on J_PD is missing a trace
+Port DP1 on J_PD is missing a trace
+Port DN2 on J_PD is missing a trace
+Port SBU2 on J_PD is missing a trace
+F_INPUT has no pin with requires_power=true
+F_INPUT has no pin with requires_ground=true
+All pins on F_INPUT are underspecified (no pinAttributes set)
+D_INPUT has no pin with requires_power=true
+D_INPUT has no pin with requires_ground=true
+All pins on D_INPUT are underspecified (no pinAttributes set)
+U_CONTRACT has no pin with requires_power=true
+U_CONTRACT has no pin with requires_ground=true
+All pins on U_CONTRACT are underspecified (no pinAttributes set)
+U_ATTACH has no pin with requires_power=true
+U_ATTACH has no pin with requires_ground=true
+All pins on U_ATTACH are underspecified (no pinAttributes set)
+U_EFUSE has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_power=true
+U_POWER_GOOD has no pin with requires_ground=true
+All pins on U_POWER_GOOD are underspecified (no pinAttributes set)
+D_REGEN has no pin with requires_power=true
+D_REGEN has no pin with requires_ground=true
+All pins on D_REGEN are underspecified (no pinAttributes set)
+R_DP may not have availability from jlcpcb (C25190).
+R_DM may not have availability from jlcpcb (C25190).
+R_BOOT may not have availability from jlcpcb (C21190).
+R_XOUT may not have availability from jlcpcb (C21190).
+R_IPROPI may not have availability from jlcpcb (C21190).
+R_LED_READY may not have availability from jlcpcb (C21190).
+R_LED_STATUS may not have availability from jlcpcb (C21190).
+C_ESD may not have availability from jlcpcb (C14663).
+C_FLASH may not have availability from jlcpcb (C14663).
+C_IO1 may not have availability from jlcpcb (C14663).
+chip "U_ESD": the courtyard has 0.10 mm² less area than the USBLC6-2SC6 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+pushbutton "SW_RESET": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+pushbutton "SW_BOOT": the courtyard could not be checked because numbered pad positions do not match the TS-1088-AR02016 reference footprint. Check the selected package and pin layout.
+chip "U_MCU": the courtyard has 3.32 mm² less area than the RP2040 reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+chip "U_PD": the courtyard could not be checked because numbered pad positions do not match the STUSB4500QTR reference footprint. Check the selected package and pin layout.
+chip "U_BUCK": the courtyard has 2.43 mm² less area than the LMR33630ADDAR reference courtyard. Numbered pad positions do not match the reference footprint. Check the selected package and pin layout.
+chip "U_FLASH": the courtyard could not be checked because numbered pad positions do not match the W25Q16JVSSIQ reference footprint. Check the selected package and pin layout.
+resistor "R_CC2": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C23186 reference footprint. Check the selected package and pin layout.
+resistor "R_CC1": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C23186 reference footprint. Check the selected package and pin layout.
+capacitor "C_ESD": the courtyard could not be checked because numbered pad positions do not match the jlcpcb:C14663 reference footprint. Check the selected package and pin layout.
+… 84 more source_component_availability_warning not shown
+… 89 more supplier_footprint_mismatch_warning not shown
+No path for 4 (source_net_5_mst4) after allowing movable routes to be rerouted (capacity-autorouter@0.0.1176) (capacity-autorouter@0.0.1176)
+Port [U_MCU.TESTEN] is not connected to net [GND] by a PCB trace.
+Port [SW_RESET.pin2] is not connected to net [GND] by a PCB trace.
+Port [R_FB_TOP.pin1] is not connected to net [MOTOR_12V] by a PCB trace.
+Port [J_DATA.EH1] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH2] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH3] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.EH4] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.GND1] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.GND2] is not connected to net [GND] by a PCB trace.
+Port [J_DATA.VBUS1] is not connected to net [HOST_5V] by a PCB trace.
+… 405 more pcb_port_not_connected_error not shown
+416 error(s), all written to dist/index/errors.json:
+  415  pcb_port_not_connected_error
+    1  pcb_autorouting_error
+Generating preview images...
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic PNG...
+[index] Written schematic.png
+
+Build complete
+  Circuits  0 passed 1 failed
+  Options   pcb-png, schematic-png, autorouter-debug, autorouter-timeout
+  Output    dist
+
+⚠ Build completed with errors
+Build exiting with code 1: circuit build errors occurred

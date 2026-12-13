@@ -12,6 +12,10 @@
       },
     },
   },
+  "patchedDependencies": {
+    "@tscircuit/capacity-autorouter@0.0.1176": "patches/@tscircuit%2Fcapacity-autorouter@0.0.1176.patch",
+    "@tscircuit/cli@0.1.2505": "patches/@tscircuit%2Fcli@0.1.2505.patch",
+  },
   "packages": {
     "@babel/code-frame": ["@babel/code-frame@8.1.5", "", { "dependencies": { "@babel/helper-validator-identifier": "^8.1.5", "js-tokens": "^10.0.0" } }, "sha512-17l1zOyhEd2QopJWkvr3vhg0r5ocqchm3vGfSYx2ehswZe3TWPwggvv/5YymwNWi5ZXwq/9R/PisbCtQDY9v+A=="],
 

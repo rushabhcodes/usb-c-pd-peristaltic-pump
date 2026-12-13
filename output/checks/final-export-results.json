@@ -1,0 +1,62 @@
+[
+  {
+    "format": "gerbers",
+    "exit_status": 0,
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "export",
+      "output/pump-controller.circuit.json",
+      "-f",
+      "gerbers",
+      "-o",
+      "pump-controller-gerbers.zip"
+    ]
+  },
+  {
+    "format": "pcb-svg",
+    "exit_status": 0,
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "export",
+      "output/pump-controller.circuit.json",
+      "-f",
+      "pcb-svg",
+      "-o",
+      "pump-controller.pcb.svg"
+    ]
+  },
+  {
+    "format": "schematic-svg",
+    "exit_status": 0,
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "export",
+      "output/pump-controller.circuit.json",
+      "-f",
+      "schematic-svg",
+      "-o",
+      "pump-controller.schematic.svg"
+    ]
+  },
+  {
+    "format": "readable-netlist",
+    "exit_status": 0,
+    "command": [
+      "bunx",
+      "--no-install",
+      "tsci",
+      "export",
+      "output/pump-controller.circuit.json",
+      "-f",
+      "readable-netlist",
+      "-o",
+      "pump-controller.netlist.txt"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "query": "C1644",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 1644,
+      "mfr": "CL10C150JB8NNNC",
+      "package": "0603",
+      "description": "15pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": null,
+      "price": 0.0114,
+      "stock_checked_at": "2026-11-03T22:33:20.000Z"
+    }
+  ]
+}
